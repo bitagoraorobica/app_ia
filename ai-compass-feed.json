@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-11-28",
+    "title": "ChatGPT ci fa perdere l’abilità di scrivere?",
+    "description": "Clip estratta dall'intervista fatta ad Andrea Muzii su What’s Next, il podcast su tecnologia e innovazione raccontati, con un tocco umano, da chi li vive ogni giorno. Guarda l'intervista completa: https://www.youtube.com/watch?v=1loqIzqiDNk #short",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/0wWTRSqCcck",
+    "source": "YouTube – Raffaele Gaito",
+    "badge": ""
+  },
+  {
     "date": "2026-11-27",
     "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
     "description": "arXiv:2611.33165v1 Announce Type: new Abstract: AI systems are increasingly capable of producing machine-checked Lean proofs of advanced mathematical results. Real mathematical formalization, however, is not isolated theorem proving: it requires building the definitions and intermediate lemmas that…",
@@ -70,6 +79,24 @@
     "link": "https://www.youtube.com/watch?v=vo74dcjtPLE",
     "source": "YouTube - Marco Montemagno",
     "badge": "⭐"
+  },
+  {
+    "date": "2026-11-27",
+    "title": "How Fault Tolerance Supports Reliable AI Workflows",
+    "description": "Fault tolerance can keep a failed API call from derailing an AI workflow. Learn how to plan recovery without repeating actions that already succeeded.",
+    "category": "Automation",
+    "link": "https://blog.n8n.io/fault-tolerance/",
+    "source": "n8n Blog",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-11-27",
+    "title": "Fare la demo al volo è facile. Fare sul serio è un'altra storia.",
+    "description": "Fare la demo al volo è facile. Fare sul serio è un'altra storia. Chiedere il codice all'intelligenza artificiale (AI), il cosiddetto vibe coding, o usare agenti AI, cioè programmi che svolgono compiti da soli: se vuoi giocare, è una roba semplice. Se vuoi una cosa seria, che funziona bene e magari…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/Pi-PhQezoBM",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
   },
   {
     "date": "2026-11-26",
@@ -4155,222 +4182,6 @@
     "category": "News",
     "link": "https://www.youtube.com/watch?v=L6pzlo1QvoM",
     "source": "YouTube – OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-10-28",
-    "title": "Legora is building the agentic operating system for legal work",
-    "description": "See how Legora uses OpenAI models, ChatGPT, and Codex to accelerate legal workflows, expand contract analysis, and free lawyers to focus on higher-value work.",
-    "category": "News",
-    "link": "https://openai.com/index/legora-agentic-operating-system-for-legal-work",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-10-28",
-    "title": "Counting the Bandages: On measuring the time that AI saves",
-    "description": "arXiv:2610.35942v1 Announce Type: new Abstract: I consider what it means for AI assistance to save time. I contrast a stopwatch view, on which time saved is whatever the clock records, with a ledger view, on which it is a counterfactual that has to be read next to the errors the work lets through…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2610.35942",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-10-28",
-    "title": "Skill Dreaming: Evolving Repository Skills through Pull Request Streams",
-    "description": "arXiv:2610.36188v1 Announce Type: new Abstract: Large language model (LLM) agents increasingly rely on reusable skills for complex software engineering tasks, making skill libraries essential for repository development and maintenance. However, repository-specific skills must evolve with changing…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2610.36188",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-10-28",
-    "title": "MARQ: A Modular, LLM-Agnostic Requirement Quality Assessor Infused with Systems Engineering Knowledge",
-    "description": "arXiv:2610.36234v1 Announce Type: new Abstract: Requirements engineering (RE) is foundational to systems engineering (SE), as requirement defects can propagate downstream and adversely affect development outcomes. Although large language models (LLMs) are promising for requirement quality…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2610.36234",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-10-28",
-    "title": "Ontology-guided multi-agent reasoning for explainable differential diagnosis",
-    "description": "arXiv:2610.36325v1 Announce Type: new Abstract: Effective differential diagnosis depends on well structured and unambiguous patient case descriptions, since incomplete or ambiguous clinical information readily leads to diagnostic errors and inconsistent reasoning. Large Language Models (LLMs) have…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2610.36325",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-10-28",
-    "title": "MAREval: A Multi-Agent Framework for Evaluating Natural Language Recommendation Explanations",
-    "description": "arXiv:2610.36389v1 Announce Type: new Abstract: Evaluating natural language explanations in recommender systems is essential for fostering user trust, transparency, and engagement. However, existing evaluation approaches like human evaluations, while accurate, are resource-intensive and impractical…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2610.36389",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-10-28",
-    "title": "Notion AI Pricing 2026: Plans, Costs, Is It Worth It?",
-    "description": "Notion AI pricing offers three tiers with escalating features and costs. Compare them to determine whether the investment suits your workflow.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/notion-ai-pricing-2026-plans-costs-is-it-worth-it",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-10-28",
-    "title": "How to Self-Host DeepSeek R1 for Private Automation",
-    "description": "DeepSeek R1 local deployment strategies help engineers secure private data while maintaining high-speed automated workflows.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/self-host-deepseek-r1-for-private-automation-2026",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-10-28",
-    "title": "Air-Gapped AI Deployment: How to Run Mistral (2026)",
-    "description": "Local LLM deployment ensures sensitive data remains on-premises by eliminating external network dependencies.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/air-gapped-ai-deployment-how-to-run-mistral-2026",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-10-28",
-    "title": "From legal bottleneck to business partner | Legora’s Emma Kadri Bergström",
-    "description": "NDA reviews once took up around 20% of Legora’s legal team’s capacity. Today, that figure is under 1%. General Counsel Emma Kadri Bergström shares how AI is helping her team reclaim time, support a rapidly growing business and take on more complex work, while keeping lawyers responsible for the…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=M2Oa42hF67E",
-    "source": "YouTube – OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-10-28",
-    "title": "Building the future of legal work with AI | Legora CEO Max Junestrand",
-    "description": "Legora co-founder and CEO Max Junestrand wants to make legal expertise available wherever it’s needed. He shares how OpenAI helped turn that ambition into a platform, why staying AI-native matters as the company grows, and what becomes possible when lawyers can take on work that time and capacity…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=UOfmD1fY-i8",
-    "source": "YouTube – OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-10-28",
-    "title": "Faster contract review. Broader legal analysis. | Legora’s Alex Fortescue-Webb",
-    "description": "When deadlines limit how many contracts lawyers can examine, important risks can go unseen. Alex Fortescue-Webb, Global Head of Legal Engineering at Legora, explains how AI powered by OpenAI models helps teams analyse thousands of contracts across multiple questions in minutes, expanding the scope…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=z-WZMjNsg-k",
-    "source": "YouTube – OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-10-28",
-    "title": "How Legora is transforming legal work with OpenAI",
-    "description": "What can lawyers achieve when time is no longer the limit? Discover how Legora uses OpenAI models, ChatGPT and Codex to help legal teams review contracts faster, broaden their analysis and make more room for work that needs human judgment. Part of Intelligence at Work, a series exploring how…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=yJxZef1Ylok",
-    "source": "YouTube – OpenAI",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-10-28",
-    "title": "Quanto si rischia con l'AI?",
-    "description": "Clip estratta dall'intervista fatta ad Alessandro Vercellotti su What’s Next, il podcast su tecnologia e innovazione raccontati, con un tocco umano, da chi li vive ogni giorno. Guarda l'intervista completa: https://www.youtube.com/watch?v=fs6dActC94k #short",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/eHNBH3PYjZ8",
-    "source": "YouTube – Raffaele Gaito",
-    "badge": ""
-  },
-  {
-    "date": "2026-10-28",
-    "title": "Ma non dovevamo lavorare meno? [Talk AIWEEK 2026]",
-    "description": "Sarò speaker anche all'edizione 2027. Prendi il biglietto con il 20% di sconto usando il codice GAITO20 su https://aiweek.it/ Compra il mio corso base \"Crea un Agente AI con Claude Code\": https://www.raffaelegaito.com/claude-code-crea-agente-ai-corso-completo/?landing=true Compra il mio corso…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=OIZOvgmG3Eg",
-    "source": "YouTube – Raffaele Gaito",
-    "badge": ""
-  },
-  {
-    "date": "2026-10-28",
-    "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
-    "description": "OpenAI and ServiceNow expand their partnership to bring OpenAI models and agents into ServiceNow and ServiceNow workflows into ChatGPT and Codex.",
-    "category": "News",
-    "link": "https://openai.com/index/openai-servicenow-partnership-expansion",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-10-28",
-    "title": "Legora is building the agentic operating system for legal work",
-    "description": "See how Legora uses OpenAI models, ChatGPT, and Codex to accelerate legal workflows, expand contract analysis, and free lawyers to focus on higher-value work.",
-    "category": "News",
-    "link": "https://openai.com/index/legora",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-10-28",
-    "title": "Which AI model is best for workflow automation?",
-    "description": "Today, AutomationBench joins Fireworks' Specialized Intelligence Index (SII), bringing business workflow automation to a growing collection of practitioner-built benchmarks that compare AI models on real work. We're one of 32 new partners in this round, alongside teams covering fields like finance…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/automationbench-on-specialized-intelligence-index",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-10-28",
-    "title": "The 9 best Notion alternatives in 2026",
-    "description": "Notion is a special app. Starting from an empty screen, you add notes and documents in a freeform way. Then, when the original page is too crowded, you create your first database and the possibilities explode: you can create a custom productivity system and change it as you evolve. But productivity…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/best-notion-alternatives",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-10-28",
-    "title": "API credits, now in ChatGPT Pro and Business plans",
-    "description": "Starting today, eligible ChatGPT Pro and Business subscribers can claim up to $500 per month in API credits to build apps and agents. Credit amounts depend on the plan. Pro plans get $100, $200 or $500 per month by tier. Business plans get $20 per paid Standard seat or $100 per paid Premium seat…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=ujmyzWSj8IU",
-    "source": "YouTube – OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-10-28",
-    "title": "Merge CEO Shensi Ding: AI fluency starts at the top",
-    "description": "“If you're an executive, you are the ceiling for AI fluency for your organization.” Merge co-founder and CEO Shensi Ding manages the non-R&D side of the business. She also codes. Using Codex, she asked it to help redesign a feature using the product’s existing design system. She describes it…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/kP26OlW5PBk",
-    "source": "YouTube – OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-10-28",
-    "title": "Why Merge CEO Shensi Ding stays hands-on with Codex",
-    "description": "“If you're an executive, you are the ceiling for AI fluency for your organization.” Merge co-founder and CEO Shensi Ding manages the non-R&D side of the business. She also codes. With Codex, she asked for help redesigning a feature without prescribing the solution. It drew on Merge’s existing…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=6ep8Vvm4Bdw",
-    "source": "YouTube – OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-10-28",
-    "title": "Ho Litigato con ChatGPT",
-    "description": "Scopri in 2 minuti quanto sei davvero pronto a usare l’AI nel tuo lavoro: fai il test gratuito → https://spiegamelofacile.com/audit/form-v4 -- Se il video ti è stato utile, iscriviti. Per il resto 👉 https://marcomontemagno.com 👉https://spiegamelofacile.com Ogni sabato mattina, nella tua casella: un…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=IzK6MD15TKk",
-    "source": "YouTube - Marco Montemagno",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-10-28",
-    "title": "Evernote turns AI-driven discovery into paid subscriptions",
-    "description": "Evernote used ChatGPT Ads to introduce its note-taking app to people working with AI. The team tracked how often free trials led to paid subscriptions.",
-    "category": "News",
-    "link": "https://openai.com/ads/customers/evernote",
-    "source": "OpenAI",
     "badge": ""
   },
   {

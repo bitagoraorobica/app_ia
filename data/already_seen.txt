@@ -1937,3 +1937,6 @@ https://www.youtube.com/watch?v=1loqIzqiDNk
 https://www.youtube.com/watch?v=rgQ7sBXuEog
 https://www.youtube.com/shorts/oXZRheMxk2s
 https://www.youtube.com/watch?v=vo74dcjtPLE
+https://blog.n8n.io/fault-tolerance/
+https://www.youtube.com/shorts/0wWTRSqCcck
+https://www.youtube.com/shorts/Pi-PhQezoBM
