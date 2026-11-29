@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-11-29",
+    "title": "DeepSeek-commissioned evaluation finds V4 Pro has limited self-replication, deception ability",
+    "description": "Chinese AI startup DeepSeek commissioned a third-party evaluation by Chinese AI safety consultancy Concordia AI to assess its flagship model V4 Pro. The evaluation found the model showed limited ability to self-replicate or deceive its creators.",
+    "category": "News",
+    "link": "https://picx.dev/news/MC5JcI",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-11-29",
+    "title": "Un grande no nello studio con l'AI",
+    "description": "Clip estratta dall'intervista fatta ad Andrea Muzii su What’s Next, il podcast su tecnologia e innovazione raccontati, con un tocco umano, da chi li vive ogni giorno. Guarda l'intervista completa: https://www.youtube.com/watch?v=1loqIzqiDNk #short",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/dkqnrtEhytI",
+    "source": "YouTube – Raffaele Gaito",
+    "badge": ""
+  },
+  {
+    "date": "2026-11-29",
+    "title": "Come Farti Conoscere Online Partendo Da Zero",
+    "description": "Se vuoi candidarti a Monty da Te questo è il form: https://forms.gle/AGkV54k4UxY1afev9 In questo episodio di Monty da Te, Sara, insegnante di canto da 22 anni, cantante e presentatrice di quiz, vuole far conoscere Revoice, il suo studio sui Navigli a Milano, ma con i social non è mai andata…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=xqEtgIJUKt0",
+    "source": "YouTube - Marco Montemagno",
+    "badge": "⭐"
+  },
+  {
     "date": "2026-11-28",
     "title": "ChatGPT ci fa perdere l’abilità di scrivere?",
     "description": "Clip estratta dall'intervista fatta ad Andrea Muzii su What’s Next, il podcast su tecnologia e innovazione raccontati, con un tocco umano, da chi li vive ogni giorno. Guarda l'intervista completa: https://www.youtube.com/watch?v=1loqIzqiDNk #short",
@@ -4084,105 +4111,6 @@
     "link": "https://www.youtube.com/watch?v=TjMf4YOtlf0",
     "source": "YouTube - Gabry Solutions",
     "badge": "🔥"
-  },
-  {
-    "date": "2026-10-29",
-    "title": "Why We're Moving n8n's Automation Team Beyond the Service Desk Model",
-    "description": "Romina da Costa, head of internal AI and automation at n8n, shares the four principles her team uses to help every team build and own its automations.",
-    "category": "Automation",
-    "link": "https://blog.n8n.io/why-were-moving-n8ns-automation-team-beyond-the-service-desk-model/",
-    "source": "n8n Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-10-29",
-    "title": "Gemini 4 Carbon: Benchmarks, Pricing and Review (2026)",
-    "description": "Gemini 4 Carbon, released as Google's strongest model, affects AI automations. Understand what changed and how it impacts your automation tools.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/gemini-4-carbon-benchmarks-pricing-and-review-2026",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-10-29",
-    "title": "An updated Model Spec for more capable and beneficial AI",
-    "description": "OpenAI’s updated Model Spec outlines five core values to guide more capable AI toward sound judgment, human agency, and faithfulness to human intent.",
-    "category": "News",
-    "link": "https://openai.com/index/updated-model-spec",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-10-29",
-    "title": "How Ropes & Gray is developing AI for transactional diligence",
-    "description": "Ropes & Gray is developing AI for transactional diligence with OpenAI. Lawyers review grouped documents, summaries, and reports before advising clients.",
-    "category": "News",
-    "link": "https://openai.com/index/ropes-gray-ai-diligence",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-10-29",
-    "title": "The 5 best AI project management tools in 2026",
-    "description": "When was the last time you looked at your project management app and didn't get a stress level spike? No matter how much you plan or reprioritize, it always feels like running a sprint on a tightrope. But now that AI is in the game, we can pass that stress over to the robots. With AI being added to…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/best-ai-project-management-tools",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-10-29",
-    "title": "The 6 best AI presentation makers in 2026",
-    "description": "The days of spending hours dragging images to just the right place on a slide are far behind us. You can now create a presentation with AI, giving the robots the job of setting the structure, adding the initial content, and executing on the aesthetics of your deck. All you have to do is tweak it…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/best-ai-presentation-maker",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-10-29",
-    "title": "What is ChatGPT? How it works and what it can do",
-    "description": "I've been writing about AI since before most people knew what it stood for, so a question as simple as \"What is ChatGPT?\" should be a softball. But as OpenAI has kept pushing ChatGPT forward with new models and features, it's gotten surprisingly hard to answer. ChatGPT isn't just a chatbot anymore…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/how-does-chatgpt-work",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-10-29",
-    "title": "How to use the OpenAI playground to tinker with OpenAI models",
-    "description": "ChatGPT can do basically anything you ask, but you really don't have a huge amount of control over its outputs. If you want to do more with OpenAI's models, you need to dig a little deeper. If you really want to see what the models can do and exert some control over how they respond, you need to…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/openai-playground",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-10-29",
-    "title": "AI cost management: How we track and optimize AI spend at Zapier",
-    "description": "Does $5,000 in AI spend equal $5,000 in value? If it does, that's a bad investment. A 1x return wouldn't get approved anywhere else in our budget, and AI doesn't get an exception. As the Chief Operating Officer at Zapier, the question I really care about is whether that investment returned more…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/ai-cost-management",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-10-29",
-    "title": "ChatGPT Enterprise at Zendesk: Putting Company Data to Work",
-    "description": "“We have about 600 applications that have been built by different people in the company.” At Zendesk, teams across sales, marketing, and operations are building applications for their own work. ChatGPT Enterprise is available to every employee, and business users are asking questions about their…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/GNYHDltnwZQ",
-    "source": "YouTube – OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-10-29",
-    "title": "ChatGPT Enterprise at Zendesk: Putting Company Data to Work",
-    "description": "“We have about 600 applications that have been built by different people in the company.” At Zendesk, teams across sales, marketing, and operations are building applications for their own work. ChatGPT Enterprise is available to every employee, and business users are asking questions about their…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=L6pzlo1QvoM",
-    "source": "YouTube – OpenAI",
-    "badge": ""
   },
   {
     "date": "2025-07-30",
