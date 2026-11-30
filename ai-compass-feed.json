@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-11-30",
+    "title": "Apple signs licensing deals with news publishers to improve Siri AI responses",
+    "description": "Apple announced commercial partnerships with several news publishers, including the Associated Press, BBC, and CNN, to enhance Siri AI responses with licensed reporting. The agreements allow Siri AI to include past and real-time reporting from global and local publications, following similar moves…",
+    "category": "News",
+    "link": "https://picx.dev/news/xtL8Jz",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-11-30",
+    "title": "WorldLeague benchmark tests AI robots in simulation; NUS researchers find proprietary models still struggle",
+    "description": "Researchers at the National University of Singapore introduced WorldLeague, a benchmark for evaluating AI systems' ability to operate robots in simulation. The benchmark includes 60 simulated robot tasks across three categories—WorldSeek, WorldShape, and World—and initial results show that today's…",
+    "category": "News",
+    "link": "https://picx.dev/news/dTnmte",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
     "date": "2026-11-29",
     "title": "DeepSeek-commissioned evaluation finds V4 Pro has limited self-replication, deception ability",
     "description": "Chinese AI startup DeepSeek commissioned a third-party evaluation by Chinese AI safety consultancy Concordia AI to assess its flagship model V4 Pro. The evaluation found the model showed limited ability to self-replicate or deceive its creators.",
@@ -23,6 +41,33 @@
     "description": "Se vuoi candidarti a Monty da Te questo è il form: https://forms.gle/AGkV54k4UxY1afev9 In questo episodio di Monty da Te, Sara, insegnante di canto da 22 anni, cantante e presentatrice di quiz, vuole far conoscere Revoice, il suo studio sui Navigli a Milano, ma con i social non è mai andata…",
     "category": "News",
     "link": "https://www.youtube.com/watch?v=xqEtgIJUKt0",
+    "source": "YouTube - Marco Montemagno",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-11-29",
+    "title": "Indian AI coding startup Rocket shuts down after funding round canceled",
+    "description": "Rocket, an Indian AI coding startup backed by Accel and Salesforce Ventures, is shutting down after investors canceled a planned funding round, leaving the company with only months of runway. The startup, which competed with Lovable and Replit, announced its closure.",
+    "category": "News",
+    "link": "https://picx.dev/news/kpWGdY",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-11-29",
+    "title": "Claude Code: Il Tuo Primo Agente AI che Lavora Mentre DORMI (Senza Codice)",
+    "description": "Come creare il tuo primo agente AI con Claude Code in 20 minuti, senza scrivere una riga di codice. Guida per principianti in 5 livelli, aggiornata a novembre 2026: alla fine avrai un agente che lavora per te, anche di notte mentre dormi. 🎁 IN REGALO: il prompt «Il Selezionatore» per creare…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=Oh150KLDpbI",
+    "source": "YouTube - Gabry Solutions",
+    "badge": ""
+  },
+  {
+    "date": "2026-11-29",
+    "title": "Un assistente personale vero non può essere di una grande azienda tecnologica.",
+    "description": "Un assistente personale vero non può essere di una grande azienda tecnologica. Con gli agenti di intelligenza artificiale (AI) non parliamo più di uno strumento come Word: lì va benissimo. Un assistente vero, non a parole, fa cose per te e con te. E per quello hai bisogno di fidarti. Io di OpenAI…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/FeZ8h5Lc30I",
     "source": "YouTube - Marco Montemagno",
     "badge": "⭐"
   },
@@ -3976,141 +4021,6 @@
     "link": "https://arxiv.org/abs/2610.38101",
     "source": "arXiv AI",
     "badge": "📜"
-  },
-  {
-    "date": "2026-10-30",
-    "title": "IFTTT.ai: What It Is and How to Connect It (2026)",
-    "description": "ifttt.ai is IFTTT's new AI automation platform. Understand how its features compare to existing tools and what this launch means for automation.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/iftttai-what-it-is-and-how-to-connect-it-2026",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-10-30",
-    "title": "Suno MCP: How to Connect It to AI Tools (2026 Guide)",
-    "description": "Suno MCP connects music generation to automation systems via a standard protocol. You can decide if it's better than integrating Suno's API separately.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/suno-mcp-how-to-connect-it-to-ai-tools-2026-guide",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-10-30",
-    "title": "Smetti di affidarti alla fortuna quando usi l'AI [Lucia Cenetiempo]",
-    "description": "Compra il mio corso base \"Crea un Agente AI con Claude Code\": https://www.raffaelegaito.com/claude-code-crea-agente-ai-corso-completo/?landing=true Compra il mio corso intermedio “Fai il passo successivo con Claude Code”…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=yeKhG1OclFM",
-    "source": "YouTube – Raffaele Gaito",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-10-30",
-    "title": "È possibile fare una startup in 90 giorni?",
-    "description": "Utilizza il codice MONTY per avere uno sconto su Hostinger: https://www.hostinger.com/montystartup Questo video è supported by Hostinger #adv Scopri in 2 minuti quanto sei davvero pronto a usare l’AI nel tuo lavoro: fai il test gratuito → https://spiegamelofacile.com/audit/form-v4 -- Se il video ti…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=8fU9vdTxS-o",
-    "source": "YouTube - Marco Montemagno",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-10-30",
-    "title": "Making it easier for websites to express AI training preferences",
-    "description": "OpenAI will honor a shared robots.txt signal to help website operators communicate their AI training preferences to participating providers.",
-    "category": "News",
-    "link": "https://openai.com/index/helping-websites-express-ai-training-preferences",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-10-30",
-    "title": "Community safety report and new protections for teens",
-    "description": "OpenAI is strengthening violence prevention in ChatGPT with expanded safeguards, earlier interventions, and a new commitment to public safety reporting.",
-    "category": "News",
-    "link": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-10-30",
-    "title": "Fair use benefits everyone",
-    "description": "OpenAI shares excerpts from court briefs by creators, academics, accessibility advocates, and legal experts, among others, on how fair use supports AI training and innovation.",
-    "category": "News",
-    "link": "https://openai.com/index/fair-use-benefits-everyone",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-10-30",
-    "title": "What is AI transformation in 2027? How to build a strategy for your business",
-    "description": "It can feel impossible to escape the pressure to \"do something\" with AI. Maybe your CEO just asked about your AI strategy in an all-hands, or your competitors are shipping faster thanks to automation. Or maybe you're just tired of watching your team lose hours every week to tasks a bot could easily…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/ai-transformation",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-10-30",
-    "title": "Grok automation: How to use the Zapier Grok integration (Grok 4.7, Grok Bot, and more)",
-    "description": "Grok has a very specific edge over other AI models: live access to X, so your agents can keep their finger on the pulse a little more easily. But outside of that, Grok models and agents are still solid alternatives to what OpenAI, Anthropic, and Google have on offer. And if you're using Grok for…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/automate-grok",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-10-30",
-    "title": "The best AI agent builder software in 2026",
-    "description": "AI agents have matured fast, and I've been in the weeds the whole time. These days, AI agents are running a lot of my processes in the background. And it's not just me or the Zapier team: 84% of enterprises plan to boost AI agent investments. Agents can run complex, org-wide workflows across your…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/best-ai-agent-builder",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-10-30",
-    "title": "Fastbrowse: Browser Automation Tool Review (2026)",
-    "description": "Fastbrowse is a browser-automation tool that changes how AI agents interact with web interfaces. See what capabilities it adds to automation workflows.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/fastbrowse-browser-automation-tool-review-2026",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-10-30",
-    "title": "How Gen uses ChatGPT Work to turn data Into decisions | OpenAI",
-    "description": "“Before ChatGPT Work, we were walking. Now with ChatGPT Work, we are running.” For Gen's Howie Xu, that means understanding how a new product’s onboarding experience is working within two or three hours of release. Finding answers used to mean repeated handoffs across teams, functions, and time…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/7TtGMileCus",
-    "source": "YouTube – OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-10-30",
-    "title": "How Gen uses ChatGPT Work to turn data Into decisions | OpenAI",
-    "description": "“Before ChatGPT Work, we were walking. Now with ChatGPT Work, we are running.” For Gen's Howie Xu, that means understanding how a new product’s onboarding experience is working within two or three hours of release. Finding answers used to mean repeated handoffs across teams, functions, and time…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=Oi9DHk57KeQ",
-    "source": "YouTube – OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-10-30",
-    "title": "OpenAI Claims It Just Did The Impossible",
-    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.ai/papers 📝 OpenAI's paper is available here: https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf Our paper with the cherry splash ray tracing simulation at…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=CWdTBLsbaQs",
-    "source": "YouTube – Two Minute Papers",
-    "badge": ""
-  },
-  {
-    "date": "2026-10-30",
-    "title": "Come Creare Animazioni PAZZESCHE con Claude (Prompt Gratis)",
-    "description": "Come Creare Animazioni PAZZESCHE con Claude (Prompt Gratis) senza installare nulla: motion graphics fatte solo di codice, con i prompt gratis da copiare. 🎁 ATLANTE GRATUITO (20 stili + prompt pronti): https://www.futurepedia.io/resources/ai-style-atlas/view Claude non ha un modello video, eppure…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=TjMf4YOtlf0",
-    "source": "YouTube - Gabry Solutions",
-    "badge": "🔥"
   },
   {
     "date": "2025-07-30",
