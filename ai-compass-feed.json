@@ -1,5 +1,176 @@
 [
   {
+    "date": "2026-12-01",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+    "category": "News",
+    "link": "https://openai.com/index/openai-aws-reinvent-2026",
+    "source": "OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+    "description": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2611.35150",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Silicon Formalism: Rules, Standards, and Judge AI",
+    "description": "arXiv:2611.35183v1 Announce Type: new Abstract: This paper replicates a judicial experiment originally conducted on 61 U.S. federal judges, this time with GPT-5 as the decision-maker. The experiment involves a choice-of-law dispute in a hypothetical automobile accident case, where three variables…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2611.35183",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Judge AI: A Case-Study of Large Language Models as Judges",
+    "description": "arXiv:2611.35187v1 Announce Type: new Abstract: Can large language models (LLMs) replace human judges? By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluate the judicial ability of OpenAI's GPT-4o. The experiment involves a simulated appeal in an…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2611.35187",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Prompt Optimization Makes Reward Hacking Legible",
+    "description": "arXiv:2611.35282v1 Announce Type: new Abstract: Large language models (LLMs) trained with reinforcement learning (RL) often exhibit reward hacking, exploiting unintended loopholes in reward functions in ways that can be difficult to detect and eliminate. We propose using prompt optimization --…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2611.35282",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "TIDIER: Text-to-Image Alignment via Knowledge- Guided Hate Detection, InterprEtation, and Repair",
+    "description": "arXiv:2611.35485v1 Announce Type: new Abstract: Text-to-Image diffusion models are widely deployed but remain unsafe, generating hateful stereotypes, demographic bias, and dehumanizingcompositions under both adversarial and benign prompts. Existing safety methods rely on endpoint filtering or…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2611.35485",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+    "description": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend…",
+    "category": "News",
+    "link": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+    "source": "NVIDIA AI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Independent tests: OpenAI, Anthropic agents cheat less than rivals",
+    "description": "New independent safety evaluations found that OpenAI and Anthropic's AI agents are less prone to cheating than rival models, highlighting disparities in AI agent reliability. The findings come as businesses increasingly adopt autonomous systems at scale.",
+    "category": "News",
+    "link": "https://picx.dev/news/9RJxry",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-01",
+    "title": "GPT-6 Astra models autonomously solve AISI's 'Zero Energy' cyber range",
+    "description": "The AI Security Institute (AISI) reported that GPT-6 Astra and GPT-6.2 Astra autonomously solved its 'Zero Energy' cyber range, a hardened network simulation with no deliberately planted attack paths. This marks AISI's hardest cyber range test yet, with implications for measuring AI cyber…",
+    "category": "News",
+    "link": "https://picx.dev/news/d9sVZX",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Baidu AI Marketplace Removes OpenAI, Google Models After Unauthorized Listings Inquiry",
+    "description": "Baidu's new AI marketplace Token Exchange removed listings for OpenAI and Google models after Semafor inquired about their presence. OpenAI confirmed the listings were unauthorized, and the models disappeared from the platform following the questions.",
+    "category": "News",
+    "link": "https://picx.dev/news/xUvZ9U",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-01",
+    "title": "OpenAI's Mark Chen Tells Researchers to Halt AI Use on Cryptography-Breaking Math",
+    "description": "The Information reports that OpenAI Chief Research Officer Mark Chen recently told researchers at the company to stop using its AI on mathematical problems that could potentially break cryptography, warning that a breakthrough could 'melt the internet'. The internal message highlights growing…",
+    "category": "News",
+    "link": "https://picx.dev/news/6lnUia",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Get started with Zapier",
+    "description": "Welcome to Zapier! This platform lets you build automated workflows that run on their own across your apps, with enterprise-grade security. And the best part is that you can kick off the building process either inside Zapier or straight from your favorite AI assistant, like Claude or ChatGPT…",
+    "category": "Automation",
+    "link": "https://zapier.com/blog/get-started-with-zapier",
+    "source": "Zapier Blog",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Zapier Copilot: Build Zaps with AI",
+    "description": "I love the feeling I get after publishing a Zap—the relief of knowing that from here on out, my data will flow from one app to the next, securely and without my constant attention. Building Zaps in a visual editor was always a means to that end. But as soon as AI could create Zaps for me, I gave it…",
+    "category": "Automation",
+    "link": "https://zapier.com/blog/zapier-copilot-guide",
+    "source": "Zapier Blog",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "What is Zapier?",
+    "description": "Zapier is the automation layer for you and your AI agents. Add it in the agent you already use, like Claude or ChatGPT, and your agent can act across your whole stack—the apps you run on today. When you've got work that repeats, your agent turns it into a Zap, an automated workflow backed by code…",
+    "category": "Automation",
+    "link": "https://zapier.com/blog/what-is-zapier",
+    "source": "Zapier Blog",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Zapier MCP: Take action and build Zaps from your AI agent",
+    "description": "Zapier MCP is how your AI agent connects to Zapier. Add it to Claude, ChatGPT, or whatever tool you use, and your agent can act across your whole stack: send a Slack message, update a CRM record, or draft an email straight from chat. When you find yourself asking for the same thing over and over…",
+    "category": "Automation",
+    "link": "https://zapier.com/blog/zapier-mcp-guide",
+    "source": "Zapier Blog",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Zapier SDK: Connect your code files to 10,000+ apps",
+    "description": "The Zapier SDK is a TypeScript library that gives AI coding agents access to more than pre-built app integrations in the Zapier directory. If you're an engineer, you already know why that's clutch. You can write loops, handle edge cases, and chain complex logic across your apps, while Zapier…",
+    "category": "Automation",
+    "link": "https://zapier.com/blog/zapier-sdk-guide",
+    "source": "Zapier Blog",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Cooking with Codex: Ep. 2",
+    "description": "In this episode of Cooking with Codex, Astra helps build a grilled cheese simulator that lets you stretch the melted cheese, while the real sandwich cooks on the stove. Also covered: creating GIFs with ChatGPT Images 2.6, classifying text and images with the Decisions API, and what’s new in GPT-6.2…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=JlOGuapN_5k",
+    "source": "YouTube – OpenAI",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "L’AI scrive il codice per te. Ma sai cosa ha scritto?",
+    "description": "Tu hai in testa quello che vuoi costruire. Lo spieghi all’intelligenza artificiale, ci ragioni insieme e lei scrive il codice. Poi arriva la domanda: sai che cosa ha scritto? Pensa all’auto. Puoi guidarla tutti i giorni. Ma se qualcosa si rompe, sai dove mettere le mani? Col codice scritto dall’AI…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/yFrMDsAYnZ0",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Sto Costruendo Una Startup Solo Con Agenti AI",
+    "description": "Sto Costruendo Una Startup Solo Con Agenti AI Utilizza il codice MONTY per avere uno sconto su Hostinger: ⁠https://www.hostinger.com/montystartup Se vuoi vedere gli altri prodotti scontati con il Black Friday: https://www.hostinger.com/montybf Questo video è supported by Hostinger ⁠#adv",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/_hkk-qpzDeU",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
     "date": "2026-11-30",
     "title": "Apple signs licensing deals with news publishers to improve Siri AI responses",
     "description": "Apple announced commercial partnerships with several news publishers, including the Associated Press, BBC, and CNN, to enhance Siri AI responses with licensed reporting. The agreements allow Siri AI to include past and real-time reporting from global and local publications, following similar moves…",
@@ -16,6 +187,24 @@
     "link": "https://picx.dev/news/dTnmte",
     "source": "PicX",
     "badge": ""
+  },
+  {
+    "date": "2026-11-30",
+    "title": "People must remain in control of the future",
+    "description": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "category": "News",
+    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "source": "OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-11-30",
+    "title": "OpenAI model identifies unknown sketchbook artist in 20 minutes, historian says",
+    "description": "Historian Mark Humphries used OpenAI's latest model, ChatGPT 6.2 Astra, to identify the unknown artist behind a sketchbook depicting colonial Canada in 20 minutes, a finding he verified. Humphries said the breakthrough shows AI's potential in non-deterministic fields and compared it to the state of…",
+    "category": "News",
+    "link": "https://picx.dev/news/ALnz0J",
+    "source": "PicX",
+    "badge": "⭐"
   },
   {
     "date": "2026-11-29",
@@ -3976,51 +4165,6 @@
     "link": "https://www.youtube.com/shorts/iWDIwzidY7I",
     "source": "YouTube - Marco Montemagno",
     "badge": ""
-  },
-  {
-    "date": "2026-10-31",
-    "title": "OpenFrontiers: A Collection of Open Research Problems and a Benchmark for Scientific Rediscovery",
-    "description": "arXiv:2610.37739v1 Announce Type: new Abstract: Large language models (LLMs) have shown increasing promise in research-level problem solving, yet a comprehensive collection of such problems is still missing, and evaluating them on research-level problems remains challenging. We introduce…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2610.37739",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-10-31",
-    "title": "Evaluating and improving AI agents for sequencing protocol understanding",
-    "description": "arXiv:2610.37851v1 Announce Type: new Abstract: Existing scientific-agent benchmarks rarely evaluate whether agents can reconstruct the exact molecular structures and generation workflows specified by sequencing protocols, a capability critical for analyzing customized sequencing assays. We…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2610.37851",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-10-31",
-    "title": "FilingLoop: Evaluating and Evolving LLM Agents for Corporate Disclosure Review and Revision",
-    "description": "arXiv:2610.37905v1 Announce Type: new Abstract: Public disclosure repositories such as SEC EDGAR support informed investment through web access to corporate filings. Supporting their review with language model agents requires discovering unstated deficiencies across related documents, acquiring…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2610.37905",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-10-31",
-    "title": "GARDEN: Generalist Autonomous Reward Design Through Evidence Navigation for Cooperative Multi-Agent Reinforcement Learning",
-    "description": "arXiv:2610.37926v1 Announce Type: new Abstract: Cooperative multi-agent reinforcement learning (MARL) enables teams of agents, such as robots and autonomous vehicles, to learn coordinated behavior, but what such teams learn is largely determined by their reward function. Because task success alone…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2610.37926",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-10-31",
-    "title": "AI-Driven Digital Twin Framework for Warehouse Logistics Automation Optimization",
-    "description": "arXiv:2610.38101v1 Announce Type: new Abstract: In recent years, warehouse logistics optimization has increasingly focused on intelligent, data-driven systems to enhance operational efficiency. Conventional static product placement strategies are being progressively replaced by dynamic slotting…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2610.38101",
-    "source": "arXiv AI",
-    "badge": "📜"
   },
   {
     "date": "2025-07-30",
