@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-04",
+    "title": "Built-in delegation with Decisions",
+    "description": "In this lesson, we’ll integrate GPT-Live with the Decisions API to get quick answers to predefined questions. We’ll cover the supported question types and how to configure delegation. We’ll also explore Decisions triggers, which can monitor what the user or GPT-Live says during a call. 00:00 The…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=1Wg2EFB9hvs",
+    "source": "YouTube – OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Built-in delegation with Responses",
+    "description": "In this lesson, we’ll explore how GPT-Live delegates more complex work to a backend while the conversation continues. We’ll compare built-in and client delegation, then configure the Responses integration and follow a request through the backend and its tools. 00:00 Introduction to delegation 00:32…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=KaJxrRVUeDE",
+    "source": "YouTube – OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Evaluating GPT-Live",
+    "description": "In this final lesson, we’ll learn how to evaluate GPT-Live performance along two axes, conversation quality and task completion. We’ll look at which metrics to use and how to choose test scenarios, then use the Crawl, Walk, and Run framework to gradually build from single-turn requests to…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=Sxn7LP2ijrg",
+    "source": "YouTube – OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Client delegation",
+    "description": "In this lesson, we’ll use client delegation to control what context is sent to the backend and what results are passed back to GPT-Live. We’ll see how our application handles delegation requests and sends updates as the backend works. 00:00 Client delegation 00:37 Sideband connection 00:55 Handling…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=_ilyEipQSSA",
+    "source": "YouTube – OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Customizing GPT-Live",
+    "description": "In this lesson, we’ll customize a GPT-Live voice agent. We’ll explore built-in and custom voices, set up how the conversation begins, and learn how to prompt GPT-Live effectively. 00:00 Choosing a voice 00:22 Custom voices 01:09 Opening the call 01:49 Prompting GPT-Live Explore the full course and…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=zi6kClQG76w",
+    "source": "YouTube – OpenAI",
+    "badge": ""
+  },
+  {
     "date": "2026-12-03",
     "title": "Chinese AI firms distill Google Gemini 4 models; Google bans suspicious accounts",
     "description": "According to The Information, Chinese AI companies are rushing to distill Google's Gemini 4 Carbon and Neon models, following similar crackdowns by Anthropic and OpenAI. In response, Google has begun banning suspicious accounts engaged in this practice.",
@@ -16,6 +61,96 @@
     "link": "https://www.activepieces.com/blog/what-is-amazon-ergo-open-weight-llm-explained",
     "source": "Activepieces",
     "badge": "🔁"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "NSA asks OpenAI, Anthropic to pause cryptography research, sources say",
+    "description": "According to sources cited by the New York Times and Financial Times, the NSA recently asked OpenAI and Anthropic to pause cryptography research and limit further work to a small team coordinating closely with the agency. The request was prompted by breakthroughs at the two AI labs, not by…",
+    "category": "News",
+    "link": "https://picx.dev/news/L5efvZ",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Mistral launches Crashtral, a 1.5B-parameter physics AI model trained on 40K crash simulations",
+    "description": "French AI company Mistral announced Crashtral, a 1.5B-parameter physics AI model trained on 40,000 vehicle crash simulations, diverging from traditional LLMs by using physics simulations instead of text as training data. The model aims to reduce compute time and costs associated with crash testing.",
+    "category": "News",
+    "link": "https://picx.dev/news/kYOgUh",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-03",
+    "title": "OpenAI report analyzes 580,186 ChatGPT research messages from 1,819 scientists",
+    "description": "OpenAI's economic research team published 'Science at the Frontier' on November 16, analyzing 580,186 research messages from 1,819 scientists over 34 days and survey responses from 251 scientists. The report finds that AI use is concentrated in literature and knowledge acquisition (27.7%), writing…",
+    "category": "News",
+    "link": "https://picx.dev/news/qXHceE",
+    "source": "PicX",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Dutch company sues OpenAI for 155M euros over ChatGPT data use",
+    "description": "A Dutch company has filed a lawsuit against OpenAI, seeking 155 million euros in damages and demanding the removal of its data from ChatGPT. The case highlights growing legal challenges over the use of copyrighted or proprietary data in AI training.",
+    "category": "News",
+    "link": "https://picx.dev/news/0EvExM",
+    "source": "PicX",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Cloudflare CEO Urges Post-Quantum Crypto Shift Citing Joint Tech Statement",
+    "description": "Cloudflare CEO Matthew Prince, in a quote shared by Simon Willison, urged moving encrypted systems to post-quantum standards, calling it urgent and a 'big deal.' He referenced a joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transitioning to…",
+    "category": "News",
+    "link": "https://picx.dev/news/uGl76E",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-03",
+    "title": "LLM Evaluation: What To Measure, How To Score, and When To Automate",
+    "description": "Explore LLM evaluation methods and metric scoring. Discover how to build evaluation pipelines for reliable, production-grade AI systems.",
+    "category": "Automation",
+    "link": "https://blog.n8n.io/llm-evaluation/",
+    "source": "n8n Blog",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "AI, jobs and the future of the economy",
+    "description": "Will AI change the way we work, earn, and grow the economy? In this episode of Google DeepMind: The Podcast, Professor Hannah Fry talks with Alex Imas, Director of AGI Economics and contributor to the DeepMind Institute. Offering one perspective in a much wider debate among economists and…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=XIuZWuY_MB0",
+    "source": "YouTube – DeepMind",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-03",
+    "title": "13 Trucchi AI Utili nella Vita (Uno Ti Fa Risparmiare 600€)",
+    "description": "13 Trucchi AI che Ti Miglioreranno DAVVERO la Vita nel 2027 e con questi 13 trucchi AI da usare in Italia nel 2027: fai leggere la bolletta a ChatGPT, smaschera i finti sconti, difenditi dai call center. Uno vale fino a 600 euro. In questo video trovi 13 trucchi con l'intelligenza artificiale che…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=BFoJavNhnVA",
+    "source": "YouTube - Gabry Solutions",
+    "badge": "🔥"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Il cellulare ruba il lavoro ai fotografi? Per Benedusi è un aiuto",
+    "description": "Se tutti possono fare una foto col cellulare, perché dovrebbero andare da un fotografo? Settimio Benedusi guarda la cosa al contrario. Scattare col telefono è un gesto quotidiano. Poi ti fai fare un ritratto da un professionista e lo vedi stampato in grande. Lì la differenza la vedi con i tuoi…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/D2Q_RBTNBxo",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-03",
+    "title": "L’Era Dei Social Sta Finendo",
+    "description": "🎁 Scopri cosa puoi delegare agli agenti AI nel tuo lavoro: https://spiegamelofacile.com/weekend-ai/masterclass Iscriviti gratis alla mia masterclass di 30 minuti e ricevi anche l’instant book di 52 pagine. Qui Monty e sul canale parlo di tecnologia, intelligenza artificiale, business…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=Thp3I6GEQlY",
+    "source": "YouTube - Marco Montemagno",
+    "badge": "⭐"
   },
   {
     "date": "2026-12-02",
@@ -4209,51 +4344,6 @@
     "category": "News",
     "link": "https://ainowinstitute.org/news/openai-is-already-trying-to-shape-the-2028-election",
     "source": "AI Now Institute",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-03",
-    "title": "Heimstaden is changing residential real estate management with AI",
-    "description": "Discover how Heimstaden uses OpenAI’s ChatGPT Enterprise and Codex to transform property management, cut costs, and empower employees across Europe.",
-    "category": "News",
-    "link": "https://openai.com/index/heimstaden",
-    "source": "OpenAI",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-11-03",
-    "title": "What Is Momentic? A 2026 Review Before You Trial",
-    "description": "What is Momentic and how does it work for testing software applications? You'll understand its AI capabilities and whether it fits your QA workflow.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/what-is-momentic-ai-test-automation-guide-2026",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-03",
-    "title": "Accelerating engineering for the physical world",
-    "description": "Discover how ChatGPT and Codex are helping engineers accelerate CAD, PCB design, simulation, and other workflows across the physical world.",
-    "category": "News",
-    "link": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-03",
-    "title": "Qodo brings company context into Codex code review",
-    "description": "Qodo’s Codex plugin brings company context, codebase standards, and independent review into the development workflow. It helps developers catch bugs across repositories, where a change can look right in one codebase and break a service in another. In Behind the Build, co-founder Itamar Friedman and…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=yC72iQx6rM0",
-    "source": "YouTube – OpenAI",
-    "badge": "🔥"
-  },
-  {
-    "date": "2026-11-03",
-    "title": "Glean on privacy and OpenAI Private Intelligence",
-    "description": "Using more capable AI starts with confidence that your data stays under your control. For Glean’s customers, privacy is a priority. Glean co-founder and CTO Vishwanath T R shares how Glean and OpenAI have worked together to help meet those needs, including through the Private Safety Processing…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=2h16j4K_NbA",
-    "source": "YouTube – OpenAI",
     "badge": ""
   },
   {
