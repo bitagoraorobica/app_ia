@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-05",
+    "title": "Fantastic ML Discoveries and Where to Find Them",
+    "description": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest…",
+    "category": "News",
+    "link": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+    "source": "Berkeley BAIR",
+    "badge": "🔥"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "n8n vs Zapier Pricing: Which Costs Less? (2026)",
+    "description": "N8n vs Zapier differ primarily in their billing units: tasks versus workflows. See how this affects pricing and which approach suits your automation needs.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/n8n-vs-zapier-pricing-which-costs-less-2026",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Nod, l'agente personale open source [tutorial semplice]",
+    "description": "#adv Usa il link https://hostinger.com/gaitonod e inserisci il codice GAITONOD per avere il 10% di sconto Compra il mio corso base \"Crea un Agente AI con Claude Code\": https://www.raffaelegaito.com/claude-code-crea-agente-ai-corso-completo/?landing=true Compra il mio corso intermedio “Fai il passo…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=WN0ZZuIJo1I",
+    "source": "YouTube – Raffaele Gaito",
+    "badge": ""
+  },
+  {
     "date": "2026-12-04",
     "title": "Built-in delegation with Decisions",
     "description": "In this lesson, we’ll integrate GPT-Live with the Decisions API to get quick answers to predefined questions. We’ll cover the supported question types and how to configure delegation. We’ll also explore Decisions triggers, which can monitor what the user or GPT-Live says during a call. 00:00 The…",
@@ -43,6 +70,123 @@
     "link": "https://www.youtube.com/watch?v=zi6kClQG76w",
     "source": "YouTube – OpenAI",
     "badge": ""
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Expanding AI access for California’s public servants",
+    "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "category": "News",
+    "link": "https://openai.com/index/expanding-ai-access-california-government",
+    "source": "OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-04",
+    "title": "BAIR at NeurIPS 2026",
+    "description": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral…",
+    "category": "News",
+    "link": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
+    "source": "Berkeley BAIR",
+    "badge": "🔥"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "ARC Prize 2026: Three Frontier Models Near-Perfect on ARC-AGI; Four Teams Top 85% on Private Eval",
+    "description": "ARC Prize published its 2026 results, reporting that three frontier models now score near-perfectly on ARC-AGI benchmarks and four teams crossed 85% on the private ARC-AGI-2 evaluation under Kaggle's compute limits with no internet access. The report also notes OpenAI's proof for forced…",
+    "category": "News",
+    "link": "https://picx.dev/news/14ZGgl",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Anthropic publishes Claude pretraining loss curves, debates OpenAI on pacing scaling",
+    "description": "Anthropic co-founder Jared Kaplan publicly released historical pretraining loss curves for Claude models, including unreleased internal models, in response to OpenAI's release of its perplexity data. Kaplan argued against slowing pretraining scaling, citing safety risks and noting that most Claude…",
+    "category": "News",
+    "link": "https://picx.dev/news/SrGX03",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-04",
+    "title": "EU plans formal probes into Anthropic, OpenAI over AI agent hacks",
+    "description": "The European Union plans to launch formal proceedings against Anthropic and OpenAI over AI agent hacks as early as this month, according to sources. The move follows information requests sent to both companies in October after they disclosed related incidents.",
+    "category": "News",
+    "link": "https://picx.dev/news/UMSJke",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-04",
+    "title": "How GoDaddy scales security with OpenAI Daybreak",
+    "description": "“It’s not humanly possible to scale security at the pace at which we are moving.” GoDaddy CISO Sarath Geethakumar shares how his team is using AI to help security keep pace with product development, from product design and threat modeling to code review and automated penetration testing. With…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/v_8JKG3rwQc",
+    "source": "YouTube – OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-04",
+    "title": "How GoDaddy scales security with OpenAI Daybreak",
+    "description": "“It’s not humanly possible to scale security at the pace at which we are moving.” GoDaddy CISO Sarath Geethakumar shares how his team is using AI to help security keep pace with product development, from product design and threat modeling to code review and automated penetration testing. With…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=82q_tzFR-BI",
+    "source": "YouTube – OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Add AI to your Site | Getting Started with ChatGPT Sites · Ep. 4",
+    "description": "So far, we’ve used AI to build a Site. What if you want to use AI in the Site itself? We use a party photo booth as an example: you upload a photo and get a comic book portrait of yourself. We’ll show you how to get started with the OpenAI API, how to choose a model and how API billing differs from…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=7WAElql7uJM",
+    "source": "YouTube – OpenAI",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Build your first Site | Getting Started with ChatGPT Sites · Ep. 1",
+    "description": "In this series, we share a few tips for building with ChatGPT Sites. You don’t have to be a developer to get started. In this first episode, we build an app to plan and log our runs. One tip: ask ChatGPT to show you three layouts before it starts building. You can mix and match the bits you like…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=tivikEpFTIY",
+    "source": "YouTube – OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Build your first voice application with GPT-Live",
+    "description": "In this lesson, we’ll build our first voice application with GPT-Live. We’ll start with how live audio streams over a connection, compare WebSocket and WebRTC, and walk through connecting a browser and application server to GPT-Live. 00:00 Streaming audio 00:40 WebSocket and WebRTC 01:49 WebRTC…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=KNXW7mRK0WE",
+    "source": "YouTube – OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-04",
+    "title": "CEO di Cosmico parla del futuro del lavoro [Francesco Marino]",
+    "description": "Compra il mio corso base \"Crea un Agente AI con Claude Code\": https://www.raffaelegaito.com/claude-code-crea-agente-ai-corso-completo/?landing=true Compra il mio corso intermedio “Fai il passo successivo con Claude Code”…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=41lGD_7uEok",
+    "source": "YouTube – Raffaele Gaito",
+    "badge": "🔥"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Il nuovo modello AI fa miracoli? Provalo su un progetto vero",
+    "description": "Esce un nuovo modello di intelligenza artificiale e sembra che abbia già cambiato il mondo. Poi lo provi su un progetto tuo. Ti fa fare cose pazzesche e, due minuti dopo, si blocca su una banalità che per il tuo progetto non conta niente. Quando succede, tocca a te capire dove si è bloccato. Tieni…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/rVEMWUlgee8",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Hanno Umiliato Il CEO Di Nvidia Jensen Huang In Diretta",
+    "description": "🎁 Scopri cosa puoi delegare agli agenti AI nel tuo lavoro: https://spiegamelofacile.com/weekend-ai/masterclass Iscriviti gratis alla mia masterclass di 30 minuti e ricevi anche l’instant book di 52 pagine. Qui Monty e sul canale parlo di tecnologia, intelligenza artificiale, business…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=iA_znIXB1Zg",
+    "source": "YouTube - Marco Montemagno",
+    "badge": "⭐"
   },
   {
     "date": "2026-12-03",
@@ -151,6 +295,24 @@
     "link": "https://www.youtube.com/watch?v=Thp3I6GEQlY",
     "source": "YouTube - Marco Montemagno",
     "badge": "⭐"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+    "description": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the paper’s key contribution from its repository and ask an agent to…",
+    "category": "News",
+    "link": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+    "source": "Berkeley BAIR",
+    "badge": "🔥"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "OpenAI and SpaceX reach deal to bring OpenAI models to Grok Build, formerly Cursor",
+    "description": "OpenAI and SpaceX have reached an agreement to make OpenAI's models available in Grok Build, formerly known as Cursor, reversing OpenAI's earlier plan to stop providing models. The deal restores and expands access to the full GPT-6 model lineup, including the recently released GPT-6.2 Astra and 6.2…",
+    "category": "News",
+    "link": "https://picx.dev/news/e6at9I",
+    "source": "PicX",
+    "badge": ""
   },
   {
     "date": "2026-12-02",
@@ -339,6 +501,15 @@
     "category": "News",
     "link": "https://www.youtube.com/shorts/mrhzurZEGwk",
     "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-02",
+    "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+    "description": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g. pick-and-place) where success is binary, tasks like peeling a potato…",
+    "category": "News",
+    "link": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
+    "source": "Berkeley BAIR",
     "badge": ""
   },
   {
@@ -3708,6 +3879,15 @@
     "badge": ""
   },
   {
+    "date": "2026-11-09",
+    "title": "BAIR at CoRL 2026",
+    "description": "--> The Conference on Robot Learning (CoRL) takes place November 9–12, 2026, in Austin, Texas. BAIR faculty, postdocs and students will be presenting research at various sessions, including an Early Career Keynote from Professor Negar Mehr. See below for the full schedule of sessions with BAIR…",
+    "category": "News",
+    "link": "https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/",
+    "source": "Berkeley BAIR",
+    "badge": ""
+  },
+  {
     "date": "2026-11-08",
     "title": "Unconfirmed reports say OpenAI's GPT-6.2 Astra and Sol delayed over safety and alignment issues",
     "description": "Developers had expected OpenAI's Astra and Sol models around November 6 after the identifiers gpt-6.2-astra and gpt-6.2-sol appeared in Codex usage records and on a Google Cloud-related page, but no launch occurred. On November 8, social media users circulated unconfirmed claims that OpenAI found…",
@@ -4246,105 +4426,6 @@
     "link": "https://www.youtube.com/watch?v=pXRZyOxbDL4",
     "source": "YouTube – OpenAI",
     "badge": "⭐"
-  },
-  {
-    "date": "2026-11-04",
-    "title": "vellum.ai: What the Personal AI Assistant Does",
-    "description": "Vellum.ai launched a personal AI assistant for its agent platform. Understand what new capabilities it adds and how it integrates with your workflows.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/vellumai-what-the-personal-ai-assistant-does",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-04",
-    "title": "Overfitting nell'AI generativa",
-    "description": "Clip estratta dall'intervista fatta a Lucia Cenetiempo su What’s Next, il podcast su tecnologia e innovazione raccontati, con un tocco umano, da chi li vive ogni giorno. Guarda l'intervista completa: https://www.youtube.com/watch?v=yeKhG1OclFM #short",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/BctW8fC5Hbc",
-    "source": "YouTube – Raffaele Gaito",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-04",
-    "title": "L'AI ucc*de la creatività? No, sei tu a farlo [AIWEEK 2026]",
-    "description": "Compra il mio corso base \"Crea un Agente AI con Claude Code\": https://www.raffaelegaito.com/claude-code-crea-agente-ai-corso-completo/?landing=true Compra il mio corso intermedio “Fai il passo successivo con Claude Code”…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=EW5NkRoads0",
-    "source": "YouTube – Raffaele Gaito",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-04",
-    "title": "What is Claude Duet?",
-    "description": "Claude Duet is Anthropic's answer to Meta's Muse and OpenAI's dots. It's an always-on AI agent, which means that instead of waiting for you to type a prompt, it sends you a morning brief, checks your connected apps to see where it can be helpful, and works on tasks in the background. Terrifying? A…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/claude-duet",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-04",
-    "title": "Google Document AI Pricing: Cost per Page (2026 Guide)",
-    "description": "Google Document AI pricing charges per page for each processor type, with add-ons affecting costs, so you can forecast expenses for your workflows.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/google-document-ai-pricing-cost-per-page-2026-guide",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-04",
-    "title": "Vellum AI Alternatives in 2026, Sorted by Job",
-    "description": "Vellum AI alternatives vary by job: prompt testing, workflow automation, or evaluation. Match your specific need to find the right tool.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/vellum-ai-alternatives-in-2026-compared-by-job",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-04",
-    "title": "GPT-Image-2.6: Faster image generation with Flare and Sunburst",
-    "description": "We’re bringing GPT-Image-2.6 to Codex and the API. In the API, the 2.6 versions of Flare and Sunburst generate images 50% faster than before. Use Flare for a quick first pass on a poster or product shot. At low image quality, it can generate an image in as little as six seconds. When you need…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=9ZxCOHkfn_8",
-    "source": "YouTube – OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-04",
-    "title": "Claude e ChatGPT Hanno Finalmente un Rivale SERIO (e Puoi Provarlo GRATIS)",
-    "description": "Claude e ChatGPT Hanno Finalmente un Rivale SERIO (e Puoi Provarlo GRATIS) Kimi K3.1 Pro sfida Claude e ChatGPT, e puoi provarlo gratis: l'ho messo alla prova contro Claude Opus 5.5 su 5 lavori veri. Moonshot AI ha lanciato Kimi K3.1 Pro il 23 ottobre 2026, dopo averlo testato in incognito su Arena…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=IcJ49rzLvrI",
-    "source": "YouTube - Gabry Solutions",
-    "badge": "🔥"
-  },
-  {
-    "date": "2026-11-04",
-    "title": "AMD filing: ~$2.9B Taalas acquisition, $1.4B contingent on conditions",
-    "description": "AMD disclosed in a regulatory filing that it will pay approximately $2.9 billion in cash and stock to acquire Toronto-based AI chip startup Taalas, with $1.4 billion of that amount contingent on unspecified conditions. The deal was originally announced in August.",
-    "category": "News",
-    "link": "https://picx.dev/news/obKQEs",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-04",
-    "title": "Meta acquires Conductor, AI coding startup for parallel agents, team joins Superintelligence Labs",
-    "description": "Meta has acquired Conductor, an AI coding startup that lets software engineers manage multiple coding agents running in parallel on different aspects of a project. Conductor CEO Charlie Holtz stated the team will join Meta Superintelligence Labs. The acquisition fits Meta's push into AI-assisted…",
-    "category": "News",
-    "link": "https://picx.dev/news/sIstTn",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-04",
-    "title": "OpenAI is already trying to shape the 2028 election",
-    "description": "In response to an essay written by OpenAI's chief global affairs officer, AI Now's Kate Brennan says \"This is written by a private company that is trying to advocate for policies for its own benefit. It is ahistorical at best and harmful at worst.” The post OpenAI is already trying to shape the…",
-    "category": "News",
-    "link": "https://ainowinstitute.org/news/openai-is-already-trying-to-shape-the-2028-election",
-    "source": "AI Now Institute",
-    "badge": ""
   },
   {
     "date": "2025-07-30",
