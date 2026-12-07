@@ -1,5 +1,140 @@
 [
   {
+    "date": "2026-12-07",
+    "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+    "description": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.06334",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+    "description": "arXiv:2612.06375v1 Announce Type: new Abstract: Memory is essential for LLM agents to retain and reuse information, but reliable associative access remains challenging over extended interactions. Relevant evidence may span temporally distant interactions, yet existing methods often decouple…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.06375",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories",
+    "description": "arXiv:2612.06387v1 Announce Type: new Abstract: Large language models (LLMs) are used in a growing number of applications and systems, and they increasingly work on their own as agents rather than as assistants that a person checks at each step. As their use expands into more domains, task…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.06387",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "What a Model Evaluation Score Hides: Auditable Evidence from a Political-Questionnaire Study of Large Language Models",
+    "description": "arXiv:2612.06496v1 Announce Type: new Abstract: Under the EU AI Act, providers of general-purpose AI models with systemic risk must run state-of-the-art evaluations and document their results and limitations. That evidence is only useful if a reviewer can tell what a reported number measures. We…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.06496",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "AIX: Accessibility Tree-Based User Intent Extraction from Mobile UI Trajectories",
+    "description": "arXiv:2612.06724v1 Announce Type: new Abstract: Understanding user intent from UI interaction trajectories is essential for proactive and personalized human-AI interaction on mobile devices. Existing approaches typically rely on screenshot sequences processed by multimodal large language models…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.06724",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "OpenAI Chief Scientist Proposes Mutual Pretraining Halt Based on Perplexity Scores",
+    "description": "OpenAI Chief Scientist Jakub Pachocki has proposed that AI labs agree on a mutual, enforceable stopping point for pretraining, using in-house perplexity scores as the metric. The proposal, reported by MIT Technology Review, reflects Pachocki's growing concern about the future trajectory of AI…",
+    "category": "News",
+    "link": "https://picx.dev/news/fkFQpL",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Import AI 484: Semi-autonomous research, Google cell LLM, multilingual voice-cloning benchmark",
+    "description": "The Import AI 484 newsletter covers semi-autonomous AI research, Google's cell LLM, and a new multilingual voice-cloning benchmark. The benchmark, Higgs-Multilingual from BosonAI, assesses voice cloning in 110 languages with reference recordings from over 8,000 speakers, covering the largest…",
+    "category": "News",
+    "link": "https://picx.dev/news/Z8BIYP",
+    "source": "PicX",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Sam Altman: AI can grow stronger, but humans must keep control",
+    "description": "In a recent interview, OpenAI CEO Sam Altman discussed AI capability limits, self-improvement, agent clusters, and future employment, emphasizing that AI can become increasingly powerful but humans must always retain control. He also shared advice on managing mental health in the fast-paced AI…",
+    "category": "News",
+    "link": "https://picx.dev/news/EfBohi",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-07",
+    "title": "InfiX-V1: 209B MoE model trained for under $1M, open-sourced",
+    "description": "AI startup InfiX has open-sourced InfiX-V1, a 209B-parameter mixture-of-experts model with 14B active parameters, trained for under $1 million. The base model averages 80.59 on 23 Chinese-English benchmarks, with the lowest data leakage among compared models, and an intelligence-per-compute score…",
+    "category": "News",
+    "link": "https://picx.dev/news/OerWLS",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-07",
+    "title": "The 8 best enterprise workflow automation platforms in 2027",
+    "description": "Enterprise workflow automation connects processes, data, approvals, and AI agents across systems and teams at a scale where governance, security, and uptime matter as much as features. A workflow that routes a vendor request through three approvers and two systems of record can be built in an…",
+    "category": "Automation",
+    "link": "https://zapier.com/blog/enterprise-workflow-automation",
+    "source": "Zapier Blog",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "n8n Docker: How to Install and Self-Host (2026 Guide)",
+    "description": "Setting up n8n docker needs just one volume and one docker run command on port 5678. You'll have automation live and ready to configure workflows.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/n8n-docker-how-to-install-and-self-host-2026-guide",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "How to Use n8n Templates and Test Them on Your Data",
+    "description": "n8n templates are prebuilt workflows that speed up automation development. Implementing them requires knowing key setup and configuration pitfalls.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/how-to-use-n8n-templates-and-test-them-on-your-data",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Zapier Alternatives with AI Agents: Best Tools Compared",
+    "description": "A zapier alternative with ai agents allows teams to automate multi-step workflows that require independent reasoning rather than simple triggers.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/zapier-alternatives-with-ai-agents-best-tools-compared",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Il lavoro d'ufficio parte dall'AI",
+    "description": "Perché OpenAI e Anthropic stanno lanciando fogli di calcolo, documenti e lavagne digitali? 📊📝🧠 Non è una sfida a Office, Google Workspace o Miro: è il tentativo di diventare la nuova interfaccia del lavoro. Prima partivamo dal tool: 👉 \"Devo fare una slide\": apro PowerPoint. 👉 \"Devo scrivere un…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/MRHTXt4nQrw",
+    "source": "YouTube – Raffaele Gaito",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Hai un'AI Gratis e SENZA Internet in Tasca (e Non Lo Sai)",
+    "description": "Hai un'AI Gratis e SENZA Internet in Tasca (e Non Lo Sai), Il telefono che hai in tasca può far girare un'intelligenza artificiale gratis e senza internet: un'AI in locale che funziona offline, anche in modalità aereo, senza abbonamento e senza che i tuoi dati escano dal dispositivo. In questo…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=UVZizvJtB1A",
+    "source": "YouTube - Gabry Solutions",
+    "badge": ""
+  },
+  {
     "date": "2026-12-06",
     "title": "MSRA and partners open-source Freehand agent harness, beating official harnesses with bash only",
     "description": "Researchers from Microsoft Research Asia, Xi'an Jiaotong University, Zhejiang University, and Fudan University released Freehand, an open-source agent harness that strips complex scaffolding down to a bash tool, a short instruction set, and a local memory file. In evaluations across five benchmark…",
@@ -52,6 +187,15 @@
     "link": "https://www.youtube.com/watch?v=Ilqq01Qnqao",
     "source": "YouTube - Marco Montemagno",
     "badge": "⭐"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Developer Runs 35B LLM on RTX 3090 via UEFI with Pure Assembly, Bypassing Linux and CUDA",
+    "description": "Developer Alexey Fateev showcased llm.asm, a project that runs a 35B-parameter model (Qwen3.5-35B-A3B, Q4_K_M quantized, ~20.5 GiB) on an RTX 3090 directly from UEFI, using pure x86-64 assembly on the CPU side and hand-written 128-bit SASS machine instructions for NVIDIA Ampere GPUs, bypassing…",
+    "category": "News",
+    "link": "https://picx.dev/news/ekxpE7",
+    "source": "PicX",
+    "badge": ""
   },
   {
     "date": "2026-12-05",
@@ -4048,159 +4192,6 @@
     "link": "https://www.youtube.com/watch?v=l00r59ycydY",
     "source": "YouTube - Marco Montemagno",
     "badge": "⭐"
-  },
-  {
-    "date": "2026-11-06",
-    "title": "The Two-Ledger Model: Transaction-Grain Cost Accounting for Multi-Agent AI Systems Across Clouds, Models, and Systems of Record",
-    "description": "arXiv:2611.06989v1 Announce Type: new Abstract: Enterprises run business transactions through multi-agent AI systems spanning clouds, large language models (LLMs), orchestration harnesses, and systems of record. Finance receives AI cost only at settlement grain, aggregated by SKU and charge period…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.06989",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-06",
-    "title": "When Verification Is Not Agreement: Cross-Agent LLM-to-Dafny Formalization",
-    "description": "arXiv:2611.07073v1 Announce Type: new Abstract: A verified Dafny postcondition certifies that a formula holds, but it does not guarantee that the result was reached through genuine independent reasoning. We introduce a cross-agent formalization protocol where a Specifier model translates clinical…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.07073",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-06",
-    "title": "PromptOps: Iterative Prompt Optimization for LLM-as-a-Judge Systems",
-    "description": "arXiv:2611.07123v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used as automated judges for evaluating the behavior of chatbots and other AI systems. In deployment, however, their agreement with the intended human evaluation policy may degrade as user interactions and…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.07123",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-06",
-    "title": "EnvOpt: Automated Optimization for Agent Environments",
-    "description": "arXiv:2611.07372v1 Announce Type: new Abstract: An LLM agent's cost and success depend on its model, its harness, and its environment. In addition to the widely studied directions of parameter tuning and harness optimization, we propose the third direction: optimization over stationary…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.07372",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-06",
-    "title": "Don't Prompt Your Agents. Equip Them: Skillware as a Modular Standard for Sovereign, Auditable, and Deterministic Capability Execution for Logical Systems",
-    "description": "arXiv:2611.07652v1 Announce Type: new Abstract: Current autonomous logical systems rely on a fragile assumption: that language models should dynamically write code, guess API payloads, and memorize operational constraints through prompt engineering. In practice, this burns massive context windows…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.07652",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-06",
-    "title": "GPT 6 Cyber: Gated Access, Scores and How to Apply",
-    "description": "GPT 6 Cyber must be approved and intentionally connected to workflows.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/gpt-6-cyber-gated-access-scores-and-how-to-apply",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-06",
-    "title": "IA e design, a che punto siamo? [Breccia]",
-    "description": "#adv Usa il link https://hostinger.com/gaitopod e inserisci il coupon GAITOPOD per avere il 10% di sconto su Hostinger Compra il mio corso base \"Crea un Agente AI con Claude Code\": https://www.raffaelegaito.com/claude-code-crea-agente-ai-corso-completo/?landing=true Compra il mio corso intermedio…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=KdfyRhwRDcI",
-    "source": "YouTube – Raffaele Gaito",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-11-06",
-    "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
-    "description": "OpenAI is partnering with Hacktron to find vulnerabilities, test connections with third-party services, and strengthen defenses with frontier AI.",
-    "category": "News",
-    "link": "https://openai.com/index/partnering-with-hacktron",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-06",
-    "title": "Measuring how AI agents handle everyday wet-lab science",
-    "description": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science.",
-    "category": "News",
-    "link": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-06",
-    "title": "OpenAI launches BioBasicsBench, 100-task benchmark for AI wet-lab agents",
-    "description": "OpenAI has introduced BioBasicsBench, a benchmark comprising 100 tasks that evaluate how well AI agents interpret raw experimental data and perform everyday wet-lab science. The benchmark is designed to measure agent capabilities in handling real-world laboratory workflows.",
-    "category": "News",
-    "link": "https://picx.dev/news/5oprgC",
-    "source": "PicX",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-11-06",
-    "title": "AI system using non-public Anthropic model proves Aaronson-Ambainis conjecture",
-    "description": "AI physics startup PSI reported that a system running a non-public Anthropic model proved the Aaronson-Ambainis conjecture, a quantum computing question open since 2008. The conjecture, proposed by Scott Aaronson and Andris Ambainis, is now a theorem according to PSI.",
-    "category": "News",
-    "link": "https://picx.dev/news/kzyoMa",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-06",
-    "title": "AI automation examples: 5 real things Zapier Sidekick has done",
-    "description": "A few months into our internal pilot, the Sidekick team noticed that most of what reached them was bug reports. Someone started a channel just for wins, a place where people could post what Sidekick had done for them. It filled up faster than anyone expected. We read through it, along with the…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/ai-automation-examples-sidekick",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-06",
-    "title": "LifeVal: Measuring AI progress on the tasks that matter in everyday life.",
-    "description": "For AGI to benefit all of humanity, it should help people with the everyday tasks that matter most to them. So we built LifeVal, a new benchmark shaped by feedback from thousands of ChatGPT users on where they most want help from a personal assistant—from finding childcare to accessing government…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=hJOwOkLHRN0",
-    "source": "YouTube – OpenAI",
-    "badge": "🔥"
-  },
-  {
-    "date": "2026-11-06",
-    "title": "What Does AI Mean for the Future of Human Health? | The Google Research Podcast",
-    "description": "Most of what shapes human health doesn’t happen inside a doctor’s office—it happens in daily life, through sleep, diet, movement, and continuous physiological signals. In this episode of The Google Research Podcast, host Sinéad Bovell sits down with Google Research leads Katherine Chou and Dale…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=4XzcdKvF60A",
-    "source": "YouTube – Google Research",
-    "badge": "🔥"
-  },
-  {
-    "date": "2026-11-06",
-    "title": "The Future of AI Is Absolutely Incredible (Spencer Huang)",
-    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.ai/papers Chapters: 00:00 Intro 02:40 Why Robots Are Hard 08:16 The Perfect Data Diet 16:05 Intelligence Density 20:13 Building AI Worlds 22:10 Learning From Failure 25:41 The Reality Gap 29:35 Robots Get Injured Too 31:28 100…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=XgC1QTs6A2U",
-    "source": "YouTube – Two Minute Papers",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-06",
-    "title": "⁠Se Dovessi Imparare l'Al da Zero, Farei QUESTO",
-    "description": "Non Sei Indietro (Per Ora): Come Imparare l’AI in 26 Minuti e Come imparare l'AI nel 2026 partendo da zero: la roadmap completa dell'intelligenza artificiale, con i corsi da fare (molti gratuiti), quelli da saltare e il percorso giusto per quello che vuoi fare. Imparare l'AI oggi funziona come un…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=hWGNlPTJIwg",
-    "source": "YouTube - Gabry Solutions",
-    "badge": "🔥"
-  },
-  {
-    "date": "2026-11-06",
-    "title": "È possibile fare una startup da solo + AI, in 90 giorni?",
-    "description": "È possibile fare una startup da solo + AI, in 90 giorni? Utilizza il codice MONTY per avere uno sconto su Hostinger: https://www.hostinger.com/montystartup Questo video è supported by Hostinger #adv",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/ezCSvJ4EOKg",
-    "source": "YouTube - Marco Montemagno",
-    "badge": ""
   },
   {
     "date": "2025-07-30",
