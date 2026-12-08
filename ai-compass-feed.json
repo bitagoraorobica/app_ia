@@ -1,5 +1,95 @@
 [
   {
+    "date": "2026-12-08",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+    "category": "News",
+    "link": "https://openai.com/index/millennium-expands-openai-access",
+    "source": "OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-08",
+    "title": "EmbodiVerse benchmark released: 143 embodiments, 1000 tasks, 355 scenes for physical AI",
+    "description": "A consortium of 55 researchers from 23 institutions, including Jim Fan, Song Shuran, and Pieter Abbeel, released EmbodiVerse, an open-world benchmark for general physical intelligence. It covers 143 embodiments, 1000 tasks, and 355 simulation scenes, spanning diverse machines like excavators…",
+    "category": "News",
+    "link": "https://picx.dev/news/IYrOzf",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Qianyuan Co-founder: GPT-6 Astra Lacks Robot Speed and Dexterity",
+    "description": "In an interview with LatePost, Qianyuan Intelligent co-founder Gao Yang said that despite GPT-6 Astra's impressive planning abilities, it has not solved two fundamental robot problems: operation speed and dexterity. He noted that Astra takes over ten seconds for actions humans complete in two…",
+    "category": "News",
+    "link": "https://picx.dev/news/B20wO7",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Alibaba unveils HappyWan video model with 45-second single-shot generation",
+    "description": "Alibaba released HappyWan, a new video generation model developed by its ATH multimodal generation lab, claiming it is the world's first to generate 45-second videos in a single pass, up from the previous 30-second limit. The model supports up to 70 multimodal reference inputs (50 images, 10…",
+    "category": "News",
+    "link": "https://picx.dev/news/qO22km",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-08",
+    "title": "What 1.7million builders taught us about automation at work in 2026",
+    "description": "n8n 2026 year in review: AI, agents and community at work",
+    "category": "Automation",
+    "link": "https://blog.n8n.io/what-1-7million-builders-taught-us-about-automation-at-work-in-2026/",
+    "source": "n8n Blog",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Housecall Pro Automation: Set Up Workflows That Work Now",
+    "description": "Getting started with Housecall Pro automation doesn't require external integrations—enable the built-in tools first.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/housecall-pro-automation-set-up-workflows-that-work-now",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "What Is an n8n Webhook? Setup, Auth and Limits (2026)",
+    "description": "n8n webhooks are HTTP URLs that trigger workflows automatically. Know their mechanics, understand the limits, and get the setup steps for your automation.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/what-is-an-n8n-webhook-setup-auth-and-limits-2026",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Stripe MCP Server Setup for Claude, ChatGPT and Cursor",
+    "description": "Stripe MCP is a server that connects AI assistants to your Stripe API as tools. You'll know what setup it requires and what it cannot do on its own.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/stripe-mcp-server-setup-for-claude-chatgpt-and-cursor",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "How ChatGPT saved my wedding",
+    "description": "Make a wedding website you would say “I do” to. Build it with ChatGPT Sites. Learn how to build with ChatGPT Sites: https://openai.com/academy/chatgpt-sites/",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/bZEEQGVNAdA",
+    "source": "YouTube – OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Sai perché Anthropic e OpenAI ti regalano sempre più funzioni?",
+    "description": "Sai cos'è il lock-in? È quando hai messo così tanti dati dentro una piattaforma che andartene diventa un incubo. Succede con i CRM. Succede con i gestionali. E adesso sta per succedere con l'AI. Anthropic e OpenAI ti stanno riempiendo di funzioni: slide, lavagne, fogli di calcolo, documenti. Tutto…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/PbN_Uw8AcEM",
+    "source": "YouTube – Raffaele Gaito",
+    "badge": ""
+  },
+  {
     "date": "2026-12-07",
     "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
     "description": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows…",
@@ -133,6 +223,60 @@
     "link": "https://www.youtube.com/watch?v=UVZizvJtB1A",
     "source": "YouTube - Gabry Solutions",
     "badge": ""
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Report: Nvidia's secret Beijing deal aided Chinese AI labs' frontier LLM training",
+    "description": "A report claims Nvidia made a secret deal with Beijing regulators that helped Chinese AI labs, including DeepSeek, train frontier large language models. DeepSeek stated it used technology subject to this deal to train a frontier LLM in 2024. The report highlights the role of such agreements in…",
+    "category": "News",
+    "link": "https://picx.dev/news/TN1yUS",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-07",
+    "title": "OpenAI, Nvidia, Microsoft, Notion launch Interoperable Context initiative for AI agents",
+    "description": "OpenAI, Nvidia, Microsoft, and Notion announced a new consortium and published an open letter committing to adopt and extend 'Interoperable Context' standards, enabling data and context sharing across different AI agents. The initiative targets three scenarios: shared knowledge bases, reusable…",
+    "category": "News",
+    "link": "https://picx.dev/news/VCoHy2",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Skill Sync in n8n",
+    "description": "If your team keeps its agent skills in GitHub, you'll know the routine well. Someone improves a skill, opens a PR, it gets merged… and then someone has to remember to copy it into your AI client. Miss that step and your agents are quietly running last",
+    "category": "Automation",
+    "link": "https://blog.n8n.io/skill-sync-in-n8n/",
+    "source": "n8n Blog",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Behind the scenes on AutomationBench 1.5",
+    "description": "Today we’re excited to release an updated version of AutomationBench: AutomationBench 1.5. AutomationBench has benchmarked over a hundred models, is featured on model cards from Anthropic, OpenAI, Google DeepMind, and more, and is a key benchmark included in Artificial Analysis’ Intelligence Index…",
+    "category": "Automation",
+    "link": "https://zapier.com/blog/behind-the-scenes-automationbench-1-5",
+    "source": "Zapier Blog",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Introducing AutomationBench 1.5: which AI models can you actually rely on?",
+    "description": "Every business using AI eventually hits the same question: which model should we use, and for what? A leaderboard tells you which model scored highest once. What you need to know is whether it gets the job right on the 500th run, at 2 AM on a Tuesday, with nobody watching. AutomationBench 1.5 is…",
+    "category": "Automation",
+    "link": "https://zapier.com/blog/introducing-automationbench-1-5",
+    "source": "Zapier Blog",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "How FurtherAI builds AI agents for insurance with GPT-6",
+    "description": "FurtherAI uses GPT-6 and the OpenAI Agents SDK to build AI agents for insurance. They can take a customer’s address-change call all the way through to an updated policy, working inside the software insurers already use. Co-founders Aman Gour and Sashank Gondala brought deep technical expertise to…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=rS0mS78XcGY",
+    "source": "YouTube – OpenAI",
+    "badge": "🔥"
   },
   {
     "date": "2026-12-06",
@@ -4129,69 +4273,6 @@
     "link": "https://www.youtube.com/shorts/ufGoPyUrjwg",
     "source": "YouTube - Marco Montemagno",
     "badge": ""
-  },
-  {
-    "date": "2026-11-07",
-    "title": "Study suggests GPT-6 Astra's robot skills come from specialized training data, not emergent general intelligence",
-    "description": "A technical analysis speculates that GPT-6 Astra's robot-manipulation abilities may stem from specialized robot training data rather than emergent general intelligence. The study points to demos with NVIDIA and Unitree, and notes that OpenAI has not disclosed whether pre-training included…",
-    "category": "News",
-    "link": "https://picx.dev/news/nZi3HP",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-07",
-    "title": "OpenAI Details GPT-6 Use in Physical-World Engineering, Partnerships with Racing and Auto Firms",
-    "description": "On November 3, 2026, OpenAI published a post on accelerating physical-world engineering, describing GPT-6's use in mechanical, electrical, and system design, including an internal device design test and partnerships with Chip Ganassi Racing and Mazda. The post notes that while the model completed a…",
-    "category": "News",
-    "link": "https://picx.dev/news/kU1bx8",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-07",
-    "title": "Volevo la magia che l'AI mi ha venduto",
-    "description": "Clip estratta dall'intervista fatta a Riccardo Cambò, in arte Breccia, su What’s Next, il podcast su tecnologia e innovazione raccontati, con un tocco umano, da chi li vive ogni giorno. Guarda l'intervista completa: https://www.youtube.com/watch?v=KdfyRhwRDcI #short",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/HqWW0Iuj8O8",
-    "source": "YouTube – Raffaele Gaito",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-07",
-    "title": "Hacker News Questions Validity of Reported DeepSWE Benchmark Score",
-    "description": "A Hacker News discussion has cast doubt on the validity of a reported DeepSWE benchmark score, questioning whether the result is accurate. The thread highlights skepticism within the AI research community regarding the benchmark's credibility.",
-    "category": "News",
-    "link": "https://picx.dev/news/9z5Ove",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-07",
-    "title": "Reka AI Pricing 2026: API Models and Vision Costs",
-    "description": "Reka AI pricing compared to ChatGPT, Claude, and others shows you which service offers the best value for your needs. See how prices break down by token.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/reka-ai-pricing-2026-api-models-and-vision-costs",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-07",
-    "title": "OpenAI's Astra Just Opened The Black Box Of AI",
-    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The Weight Space Programming work is available here: https://rikiyat.github.io/blog/weight-space-programming/ 🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible: Adam…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=GJ6PMUm5oTA",
-    "source": "YouTube – Two Minute Papers",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-07",
-    "title": "Vuole Aprire Un Business Che In Italia Non Esiste",
-    "description": "Se vuoi candidarti a Monty da Te questo è il form: https://forms.gle/AGkV54k4UxY1afev9 🎁 Scopri cosa puoi delegare agli agenti AI nel tuo lavoro: https://spiegamelofacile.com/weekend-ai/masterclass Iscriviti gratis alla mia masterclass di 30 minuti e ricevi anche l’instant book di 52 pagine. Qui…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=l00r59ycydY",
-    "source": "YouTube - Marco Montemagno",
-    "badge": "⭐"
   },
   {
     "date": "2025-07-30",
