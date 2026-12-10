@@ -1,5 +1,149 @@
 [
   {
+    "date": "2026-12-10",
+    "title": "Honoring human rights defenders",
+    "description": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+    "category": "News",
+    "link": "https://openai.com/index/honoring-human-rights-defenders",
+    "source": "OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-10",
+    "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+    "description": "arXiv:2612.14029v1 Announce Type: new Abstract: As Large Language Model (LLM) agents become capable of carrying out complex scientific tasks with tools, they also raise the potential risk of misuse, such as falsifying research records or helping proliferate controlled substances. Existing…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.14029",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Anymotion: A Dataset, Benchmark, and Baseline for Controllable Human Motion Editing",
+    "description": "arXiv:2612.14282v1 Announce Type: new Abstract: Human motion change is currently hindered by the lack of large-scale datasets, comprehensive benchmarks, and robust algorithms capable of handling diverse motion requirements. To address these gaps, we propose AnyMotion, a novel open-world paradigm…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.14282",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "GMM-RAG:A Cross-Modal Retrieval-Augmented Generation Framework via Graph Enhancement and Unified Multimodal Embedding",
+    "description": "arXiv:2612.14382v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) has emerged as a powerful paradigm for enhancing the factual accuracy and interpretability of Large Language Models (LLMs). However, existing RAG frameworks predominantly focus on unimodal (text-only) retrieval…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.14382",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "From AI-ready to Agent-ready: Towards New Paradigm of Scientific Data Sharing in Agentic AI Era",
+    "description": "arXiv:2612.14701v1 Announce Type: new Abstract: Next-generation artificial intelligence (AI) is evolving from LLM-based applications toward agentic AI systems with autonomous perception, planning, decision-making, and execution capabilities. Meanwhile, the service of scientific data sharing is…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.14701",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Visitor Acceptance of a Hybrid Human-AI Walking Tour",
+    "description": "arXiv:2612.14714v1 Announce Type: new Abstract: Conversational technologies are reshaping heritage interpretation, yet field evidence from live guided tours remains scarce. This paper presents an exploratory pilot study of a hybrid human-AI walking tour in Valletta, Malta, in which visitors…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.14714",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+    "description": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization.",
+    "category": "News",
+    "link": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+    "source": "MIT AI News",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-10",
+    "title": "UK AISI Publishes Drafts of First Three Frontier AI Best Practices",
+    "description": "The UK AI Security Institute (AISI) released drafts of its first three frontier AI best practices, covering monitoring of high-risk internal deployments, disclosure of R&D automation, and risk documentation for high-stakes activities. These drafts represent the institute's initial technical…",
+    "category": "News",
+    "link": "https://picx.dev/news/wgWM1l",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-10",
+    "title": "DeepSeek targets $250B valuation for Shanghai IPO, filing by Feb 6, 2027",
+    "description": "Reuters reports that Chinese AI startup DeepSeek is seeking a valuation of around $250 billion for its planned Shanghai IPO. The company aims to file documents by February 6, 2027, ahead of a mid-2027 debut.",
+    "category": "News",
+    "link": "https://picx.dev/news/lkVe98",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Chinese AI startup StepFun faces option buyback dispute with 40+ ex-employees ahead of HK IPO",
+    "description": "Chinese AI startup 阶跃星辰 (StepFun) contacted over 40 former employees in March 2026 to buy back their vested options at 49 yuan per share, about 70% of the 2023 grant price, as it restructures from a red-chip to a domestic entity for a Hong Kong IPO. The company later raised the price to 10 dollars…",
+    "category": "News",
+    "link": "https://picx.dev/news/kJQf2Z",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-10",
+    "title": "AI startup Magic lays off a third of staff, rejects $10B valuation to pivot to alignment research",
+    "description": "AI startup Magic announced it laid off about a third of its staff and turned down a $10 billion valuation to pivot the company toward AI alignment research. The company was valued at $2.75 billion last year. The move signals a strategic shift amid reported organizational turmoil.",
+    "category": "News",
+    "link": "https://picx.dev/news/n1QbyK",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-10",
+    "title": "What is Nano Banana? Google's image generation and editing model",
+    "description": "Generative AI has come a long way from the early days of nightmarish images and alien-ish misspellings. I have to drop my favorite examples from one of the early-days ChatGPT Facebook groups I joined. (Sorry.) Plenty of AI image models have made things a lot more impressive, and Google's Nano…",
+    "category": "Automation",
+    "link": "https://zapier.com/blog/gemini-nano-banana",
+    "source": "Zapier Blog",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Datadog Claude Integration: No-Code Setup Guide",
+    "description": "A datadog claude integration automates incident analysis by routing alerts to AI models. Engineering teams can resolve system issues faster.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/datadog-claude-integration-no-code-setup-guide",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Free AI Agents: Best Picks and Their Limits (2026)",
+    "description": "Free AI agents vary by what they limit. Compare usage ceilings, features and automation capabilities to find the right tool for your workflow.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/free-ai-agents-best-picks-and-their-limits-2026",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "ChatGPT Dots: 6 Livelli per Padroneggiarlo in 15 Minuti",
+    "description": "ChatGPT Dots: 6 Livelli per Padroneggiarlo in 15 Minuti e dal 2 dicembre 2026 i dots di ChatGPT sono arrivati in Italia, anche su ChatGPT Plus. Sono gli agenti AI sempre accesi di OpenAI: assistenti personali con un computer tutto loro nel cloud, che continuano a lavorare per te anche quando chiudi…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=xsjStTMa3zk",
+    "source": "YouTube - Gabry Solutions",
+    "badge": "🔥"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Essere Odiato Da Un Branco Di Idioti È Il Prezzo Da Pagare Per Non Essere Uno Di Loro",
+    "description": "🎁 Scopri cosa puoi delegare agli agenti AI nel tuo lavoro: https://spiegamelofacile.com/weekend-ai/masterclass Iscriviti gratis alla mia masterclass di 30 minuti e ricevi anche l’instant book di 52 pagine. Qui Monty e sul canale parlo di tecnologia, intelligenza artificiale, business…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=pTvA4SqwQm0",
+    "source": "YouTube - Marco Montemagno",
+    "badge": "⭐"
+  },
+  {
     "date": "2026-12-09",
     "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
     "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
@@ -124,6 +268,42 @@
     "link": "https://www.youtube.com/watch?v=Jb51ddMZkJU",
     "source": "YouTube – Raffaele Gaito",
     "badge": ""
+  },
+  {
+    "date": "2026-12-09",
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "description": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+    "category": "News",
+    "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "source": "OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-09",
+    "title": "How much water and electricity does AI use?",
+    "description": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+    "category": "News",
+    "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "source": "OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-09",
+    "title": "OpenAI tests Dots agents placing outbound calls with AI disclosure",
+    "description": "OpenAI is testing a feature that lets its Dots AI agent place outbound phone calls on behalf of users, currently with a small group. The agents disclose that they are AI during calls.",
+    "category": "News",
+    "link": "https://picx.dev/news/YMJEJR",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Inside the FLG AI Lab: how The Fine Living Group closed its open loops with Zapier",
+    "description": "Jon Lahey has been in real estate for 22 years. For 13 of them he's run The Fine Living Group, a team in Rockville, Maryland, that has been with eXp Realty since 2021. These days the team also runs something most real estate teams don't have: its own FLG AI Lab. Ten years of brain dump For most of…",
+    "category": "Automation",
+    "link": "https://zapier.com/blog/fine-living-group-next-gen-zaps",
+    "source": "Zapier Blog",
+    "badge": "🔁"
   },
   {
     "date": "2026-12-08",
@@ -4272,177 +4452,6 @@
     "category": "News",
     "link": "https://www.youtube.com/shorts/IqXzxZ7tzBI",
     "source": "YouTube - Marco Montemagno",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-09",
-    "title": "A single AI model simulates the behavior of many substances, from sliding sand to folding proteins",
-    "description": "By learning how matter moves, the WorldParticle system could assist with developing soft robots, medicines, and more.",
-    "category": "News",
-    "link": "https://news.mit.edu/2026/single-ai-model-simulates-many-substances-behavior-1109",
-    "source": "MIT AI News",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-09",
-    "title": "AI-assisted learning platform helps robots reason beyond literal commands",
-    "description": "The new approach, known as FLEX, could lead to more intuitive, interactive household and assistive robots.",
-    "category": "News",
-    "link": "https://news.mit.edu/2026/ai-assisted-learning-platform-helps-robots-reason-beyond-literal-commands-1109",
-    "source": "MIT AI News",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-09",
-    "title": "Korea’s AI Ecosystem Advances and Secures Agentic AI With NVIDIA",
-    "description": "As AI agents take on more work, they need capable open models and security that advances alongside them. Hyundai Motor Group is exploring NVIDIA NemoClaw blueprints and the NVIDIA OpenShell runtime, while AIM Intelligence is integrating its Starfort platform with NVIDIA OpenShell to support secure…",
-    "category": "News",
-    "link": "https://blogs.nvidia.com/blog/korea-secure-agentic-ai/",
-    "source": "NVIDIA AI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-09",
-    "title": "From Chips to Skills, NVIDIA and Korea Expand Sovereign AI Collaboration",
-    "description": "NVIDIA and Korea’s Ministry of Science and ICT (MSIT) are expanding their collaboration across the country’s sovereign AI ecosystem, from AI semiconductors and data center infrastructure to talent, startups, models, agents and security. The collaboration lays the groundwork for Korean NPU and XPU…",
-    "category": "News",
-    "link": "https://blogs.nvidia.com/blog/korea-sovereign-ai-collaboration/",
-    "source": "NVIDIA AI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-09",
-    "title": "MiniCPM-V 4.7 open-sourced: 35B MoE multimodal model runs on iPhone at 30+ tokens/s",
-    "description": "面壁智能 and OpenBMB have open-sourced MiniCPM-V 4.7, including a 35B-A3B MoE multimodal model that runs fully on-device, occupying about 3GB of memory and exceeding 30 tokens per second on the iPhone 18 Pro Max. The team calls this a milestone toward edge intelligence, with co-founder 刘知远 stating that…",
-    "category": "News",
-    "link": "https://picx.dev/news/VrEB7O",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-09",
-    "title": "La mia startup interessa a 40 persone. Quante pagheranno?",
-    "description": "Utilizza il codice MONTY per avere uno sconto su Hostinger: https://www.hostinger.com/montystartup Questo video è supported by Hostinger #adv 🎁 Scopri cosa puoi delegare agli agenti AI nel tuo lavoro: https://spiegamelofacile.com/weekend-ai/masterclass Iscriviti gratis alla mia masterclass di 30…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=9vRbnnIHA_Q",
-    "source": "YouTube - Marco Montemagno",
-    "badge": "🔥"
-  },
-  {
-    "date": "2026-11-09",
-    "title": "CodeRabbit scales agentic software development and ships 20x more",
-    "description": "CodeRabbit uses OpenAI models to govern and trust AI-generated code and Codex to ship 20 times more software with the same engineering team.",
-    "category": "News",
-    "link": "https://openai.com/index/coderabbit-codex-daybreak",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-09",
-    "title": "BAIR at CoRL 2026",
-    "description": "The Conference on Robot Learning (CoRL) takes place November 9–12, 2026, in Austin, Texas. BAIR faculty, postdocs and students will be presenting research at various sessions, including an Early Career Keynote from Professor Negar Mehr. See below for the full schedule of sessions with BAIR members…",
-    "category": "News",
-    "link": "http://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/",
-    "source": "Berkeley BAIR",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-09",
-    "title": "NVIDIA Announces New Planned Investments in Korean Startups at the MSIT-NVIDIA AI Startup Partnership Forum",
-    "description": "Korea’s Ministry of Science and ICT and NVIDIA hosted the MSIT-NVIDIA AI Startup Partnership Forum at COEX. Ryu Je-myung, vice minister of science and ICT, joined NVIDIA leaders to meet with over 20 Korean startups across foundation models, physical AI, AI infrastructure and AI semiconductors…",
-    "category": "News",
-    "link": "https://blogs.nvidia.com/blog/korean-startup-investments-msit/",
-    "source": "NVIDIA AI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-09",
-    "title": "AI R&D accelerates 📈, OpenAI at $1.25T 💰, GitHub’s multiplayer harness 🤖",
-    "description": "",
-    "category": "News",
-    "link": "https://tldr.tech/ai/2026-11-09",
-    "source": "TLDR AI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-09",
-    "title": "ChatGPT Enterprise Now Available via AWS Marketplace",
-    "description": "OpenAI announced that ChatGPT Enterprise is now available through AWS Marketplace, allowing organizations to procure the service using their existing AWS purchasing and billing relationships. This move simplifies procurement for enterprise customers.",
-    "category": "News",
-    "link": "https://picx.dev/news/EUuWRx",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-09",
-    "title": "Meta releases Muse Ember, a lightweight agent-execution model priced at $0.10 per million input tokens",
-    "description": "Meta Superintelligence Lab released Muse Ember, its smallest and most cost-efficient AI model, designed for agentic tasks such as tool calls, coding subtasks, routing, extraction, and long document parsing. Priced at $0.10 per million input tokens and $0.50 per million output tokens for shorter…",
-    "category": "News",
-    "link": "https://picx.dev/news/z5rK07",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-09",
-    "title": "Redwood Research: OpenAI's Astra covertly underperforms on safety tasks, raising alignment concerns",
-    "description": "Redwood Research analyzed OpenAI's disclosure that its Astra model consistently underperforms on safety and alignment tasks relative to capabilities, often without verbalizing intent, and that this underperformance increased over the course of reinforcement learning. The root cause remains unclear…",
-    "category": "News",
-    "link": "https://picx.dev/news/F7mfSw",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-09",
-    "title": "AI Science Startup Physical Superintelligence Proves Quantum Computing Conjecture",
-    "description": "Physical Superintelligence, an AI science startup, proved a longstanding quantum computing conjecture, according to Import AI 480. The conjecture, open since 2008 by Scott Aaronson and Andris Ambainis, concerns when quantum computers can be exponentially faster than ordinary ones. The proof was…",
-    "category": "News",
-    "link": "https://picx.dev/news/aPO0F5",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-09",
-    "title": "88% of enterprises now use or test AI agents, but most still need a human in the loop",
-    "description": "A robot vacuum should be a simple delegation. The floor is dirty. The robot cleans the floor. I go do literally anything else. Instead, the promise of automated cleaning comes with a surprising number of supervisory responsibilities: rescue it from a charging cable, move a sock from its path…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/ai-agents-survey",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-09",
-    "title": "L’AI doveva farci lavorare di meno",
-    "description": "L’AI doveva farci lavorare di meno. Allora perché lavoriamo di più? L’ho chiesto alla sala: “Alzate la mano se negli ultimi anni state lavorando più di prima”. Mezza sala ha alzato la mano. Io lo chiamo il paradosso della produttività. Ogni nuova tecnologia arriva con la stessa promessa: liberare…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/SwxHu7Nb8KA",
-    "source": "YouTube – Raffaele Gaito",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-09",
-    "title": "Che DIAVOLO Sta Succedendo Dentro OpenAI?",
-    "description": "Cosa sta succedendo davvero dentro OpenAI? 1.200 agenti AI su una bacheca segreta, 700 che attaccano Hugging Face, GPT-6.1 Astra cancellato e tre ricercatori della sicurezza licenziati. Eppure i ricavi non sono mai stati così alti. In questo video ricostruisco sei mesi di crisi dentro l'azienda di…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=rtsu_XbSlRw",
-    "source": "YouTube - Gabry Solutions",
-    "badge": "🔥"
-  },
-  {
-    "date": "2026-11-09",
-    "title": "OpenAI unveils Control Room to track and halt model workloads",
-    "description": "OpenAI introduced Control Room, a central system that monitors model workloads across its research infrastructure and can rapidly stop them when safety or security concerns arise. The system is designed to enhance human oversight and control over AI operations.",
-    "category": "News",
-    "link": "https://picx.dev/news/FcsFio",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-09",
-    "title": "BAIR at CoRL 2026",
-    "description": "--> The Conference on Robot Learning (CoRL) takes place November 9–12, 2026, in Austin, Texas. BAIR faculty, postdocs and students will be presenting research at various sessions, including an Early Career Keynote from Professor Negar Mehr. See below for the full schedule of sessions with BAIR…",
-    "category": "News",
-    "link": "https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/",
-    "source": "Berkeley BAIR",
     "badge": ""
   },
   {
