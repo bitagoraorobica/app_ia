@@ -1,5 +1,176 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "Can Weight-Space Programming Misalign LLMs?",
+    "description": "arXiv:2612.15908v1 Announce Type: new Abstract: Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a language model's weights and no ability to train it, can misalign that model. A…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.15908",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Open-Ended Autonomous Model Research for Recommendation Systems",
+    "description": "arXiv:2612.16576v1 Announce Type: new Abstract: We present RECTHRY (Recommendation Three-tier Hypothesis-driven Research system), an autonomous agent for open-ended model development in recommender systems. Most LLM research agents are driven by scalar search signals that dictate whether search is…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.16576",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals",
+    "description": "arXiv:2612.16769v1 Announce Type: new Abstract: Age is a legitimate input to emergency department triage, since acuity rightly rises with age on average; the concern is that it may be applied too mechanically, pattern-matched onto a patient even when the presentation argues against it. This is…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.16769",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "FragMCTS: Fragment-Constrained LLM Sampling Guided by MCTS for Multi-Objective Molecule Generation",
+    "description": "arXiv:2612.16789v1 Announce Type: new Abstract: Multi-objective molecule generation aims to design molecules that simultaneously satisfy multiple properties, which has garnered significant attention due to its potential for improving therapeutic efficacy, safety, and resistance mitigation. For this…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.16789",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+    "description": "arXiv:2612.16826v1 Announce Type: new Abstract: Benchmarks for tool-using agents should measure task performance, not fact recall, lenient grading, or luck with a working search engine. We introduce EvidenceQuest, a benchmark of 120 Brazilian Portuguese web-agent tasks built around four…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.16826",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "OpenAI releases GPT-6.3 Astra with native audio/video, persistent mode",
+    "description": "OpenAI has released GPT-6.3 Astra, its latest flagship reasoning model, which natively processes audio and video together instead of converting them to still images and transcripts, improving creative-task performance and making video analysis faster and cheaper. The model also introduces a…",
+    "category": "News",
+    "link": "https://picx.dev/news/NLcBYc",
+    "source": "PicX",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "DeepMind and OpenAI unveil AlphaFold Kinome and GPT-6.2 Astra for molecular biology",
+    "description": "On December 10, Google DeepMind and OpenAI separately announced new molecular biology research. DeepMind introduced AlphaFold Kinome, a model based on AlphaFold 3 that predicts which kinases modify which protein sites, aiming to map cellular signaling networks. OpenAI demonstrated GPT-6.2 Astra's…",
+    "category": "News",
+    "link": "https://picx.dev/news/21XzBM",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Salesforce Claude Integration: No-Code Setup Guide (2026)",
+    "description": "A salesforce claude integration allows users to automate data analysis and drafting tasks directly within their CRM workflows using low-code tools.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/salesforce-claude-integration-no-code-setup-guide-2026",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Make MCP Server: How to Build Your Own (2026 Guide)",
+    "description": "Make MCP exposes your automation scenarios to AI clients like Claude as callable tools. Understand the capabilities and limitations for your workflows.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/make-mcp-server-how-to-build-your-own-2026-guide",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Connecting a Microsoft Teams MCP Server to AI Agents",
+    "description": "Microsoft Teams MCP provides a standardized interface for integrating external data sources with your automated workflows.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/connecting-a-microsoft-teams-mcp-server-to-ai-agents",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Dropbox MCP Server Setup for AI Agents (2026 Guide)",
+    "description": "Dropbox MCP provides a standardized interface for AI models to interact with your cloud storage. You can evaluate if this integration fits your workflow.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/dropbox-mcp-server-setup-for-ai-agents-2026-guide",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Docusign MCP Server: AI Agreement Workflows Guide",
+    "description": "Docusign MCP enables AI agents to securely access contract data and execute document tasks within your existing chat-based development environment.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/docusign-mcp-server-ai-agreement-workflows-guide",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "GPT-6.3 Astra: First Impressions with Anton Biryukov at Ramp",
+    "description": "“I have not seen a model do that before.” Anton Biryukov at Ramp used GPT-6.3 Astra to build a physics puzzle game for testing how AI models solve problems and learn from mistakes. When he asked Astra to explain part of the game, he expected a text answer. Astra created a detailed video walkthrough…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=w8gtRpm40QA",
+    "source": "YouTube – OpenAI",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Audio and Video Understanding in GPT-6.3 Astra",
+    "description": "What will you build now that your projects can see and hear? GPT-6.3 Astra brings audio and video understanding to Codex, the Responses API, and the Agents API. Astra can understand how speech, sound, and motion fit together over time. https://openai.com/index/introducing-gpt-6-3-astra/",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
+    "source": "YouTube – OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-11",
+    "title": "This video was made by GPT-6.3 Astra",
+    "description": "GPT-6.3 Astra is all you need. It made this entire video. It’s a faster, better collaborator on the rest of your project, and advances the frontier on coding, visual design, and professional work. It picks up on the context you’ve already shared, whether you’re refining an animation or building a…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=i-dwTuumiPA",
+    "source": "YouTube – OpenAI",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "GPT-6.3 Astra can perceive motion and sound directly.",
+    "description": "For the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss. https://openai.com/index/introducing-gpt-6-3-astra/",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=0WppbTW8nb4",
+    "source": "YouTube – OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Introducing GPT-6.3 Astra",
+    "description": "GPT-6.3 Astra is building things end to end no model could complete before. Including this video. It advances the frontier across coding, visual design, and professional work—and is a better collaborator along the way. Rolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+    "source": "YouTube – OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Se usi l'AI come scorciatoia, pagherai il prezzo [Vincenzo Cosenza]",
+    "description": "Compra il mio corso base \"Crea un Agente AI con Claude Code\": https://www.raffaelegaito.com/claude-code-crea-agente-ai-corso-completo/?landing=true Compra il mio corso intermedio “Fai il passo successivo con Claude Code”…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=QSxOBIuLHC0",
+    "source": "YouTube – Raffaele Gaito",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Se una macchina vince a ping pong al posto tuo, che gusto c’è?",
+    "description": "Se una macchina gioca a ping pong al posto tuo e vince, ti dà la soddisfazione di aver battuto l'avversario? È l'esempio che usa ChatGPT quando gli chiedo se delegare sempre di più ci toglie anche la soddisfazione. La risposta: dipende dalla fatica. C'è la fatica da eliminare: tre ore a sistemare…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/nhHWW_PyVPk",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
     "date": "2026-12-10",
     "title": "Honoring human rights defenders",
     "description": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
@@ -142,6 +313,33 @@
     "link": "https://www.youtube.com/watch?v=pTvA4SqwQm0",
     "source": "YouTube - Marco Montemagno",
     "badge": "⭐"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Reconstructing molecular structures with AI",
+    "description": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+    "category": "News",
+    "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "source": "OpenAI",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Apple HomeView 27.3 adds third-party AI assistant chat support",
+    "description": "Apple released HomeView Software Version 27.3, the first major update for its smart display, enabling users to chat with third-party AI assistants including ChatGPT, Gemini, and Claude. Supported voice-based conversation apps automatically appear on HomeView when paired with an iPhone running iOS…",
+    "category": "News",
+    "link": "https://picx.dev/news/kTj4Lf",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-10",
+    "title": "The best AI productivity tools in 2027",
+    "description": "ChatGPT is getting more impressive every year, but that's just one app in a sea of possibilities. Right now, there's a bit of everything for nearly every productivity problem: from new intelligent features on apps you already love, to entirely new platforms with jaw-dropping functionality. I've…",
+    "category": "Automation",
+    "link": "https://zapier.com/blog/best-ai-productivity-tools",
+    "source": "Zapier Blog",
+    "badge": "🔁"
   },
   {
     "date": "2026-12-09",
@@ -304,6 +502,15 @@
     "link": "https://zapier.com/blog/fine-living-group-next-gen-zaps",
     "source": "Zapier Blog",
     "badge": "🔁"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "OpenAI adds ChatGPT interventions for violence-risk conversations",
+    "description": "OpenAI announced new safeguards in ChatGPT to intervene in conversations showing persistent and concerning interest in violence, including automated in-chat warnings, ending conversations, and pausing account access. In testing, accounts with the protections enabled sent 43 percent fewer messages…",
+    "category": "News",
+    "link": "https://picx.dev/news/7FSFD1",
+    "source": "PicX",
+    "badge": ""
   },
   {
     "date": "2026-12-08",
@@ -4271,186 +4478,6 @@
     "description": "Al colloquio: fammi vedere il sistema di agenti AI che ti sei costruito. Sono programmi di intelligenza artificiale che svolgono compiti per te. Saper usare una chat è un'altra cosa. Tra chi ha esperienza ma non sa costruirli e chi non ha esperienza ma ci sa fare, per me l'azienda sceglie il…",
     "category": "News",
     "link": "https://www.youtube.com/shorts/JOLOj9r-1Gg",
-    "source": "YouTube - Marco Montemagno",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-10",
-    "title": "Helping caregivers use AI in everyday life",
-    "description": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life.",
-    "category": "News",
-    "link": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-    "source": "OpenAI",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-11-10",
-    "title": "Closing the AI guidance gap in education",
-    "description": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning.",
-    "category": "News",
-    "link": "https://openai.com/index/closing-ai-guidance-gap-education",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-10",
-    "title": "Tsinghua's ATW lets AI build runnable physics simulations from video, boosting reasoning accuracy",
-    "description": "Tsinghua University researchers introduced Asking the World (ATW), a framework that enables AI to build runnable physical simulations from videos and answer physics questions via property queries, motion simulation, and conditional interventions. Using Gemini-3-Flash as the base model, ATW achieved…",
-    "category": "News",
-    "link": "https://picx.dev/news/NYzEOX",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-10",
-    "title": "Meet Nod: a standalone personal agent from n8n Labs that runs on your computer",
-    "description": "Nod gets stuff done for you. It works in your apps and on any website, asks before it acts, and uses the AI provider you choose.",
-    "category": "Automation",
-    "link": "https://blog.n8n.io/meet-nod/",
-    "source": "n8n Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-10",
-    "title": "Claude Fable 5.2: Price, Specs and Benchmarks (2026)",
-    "description": "Claude Fable 5.2 upgrades automations for complex technical work. See what changed and whether these improvements affect your current workflows.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/claude-fable-52-price-specs-and-benchmarks-2026",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-10",
-    "title": "Muse Ember: Meta's New AI Model Explained (2026)",
-    "description": "Muse Ember is Meta's new AI model for automations. You'll understand what capabilities it offers and how they change automation systems.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/muse-ember-metas-new-ai-model-explained-2026",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-10",
-    "title": "Product Hunt MCP: Model Context Protocol Server Guide",
-    "description": "Product Hunt MCP is a connector letting AI assistants reach Product Hunt via automation platforms. You'll know which tools can support the integration.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/product-hunt-mcp-model-context-protocol-server-guide",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-10",
-    "title": "Automate GPT 6.1 Terra: How to Set It Up (2026 Guide)",
-    "description": "Automate GPT 6.1 Terra by making HTTP calls triggered by schedules, webhooks, or workflow builders like Activepieces, with error handling included.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/automate-gpt-61-terra-how-to-set-it-up-2026-guide",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-10",
-    "title": "GPT 6.1 Terra Automation: Setup and Pricing in 2026",
-    "description": "GPT 6.1 Terra automation runs OpenAI's model on a schedule with no manual intervention. Set it up via cron or workflow tools like Activepieces.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/gpt-61-terra-automation-setup-and-pricing-in-2026",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-10",
-    "title": "Kuken Industries searches 70 years of drawings in minutes",
-    "description": "Kuken Industries is using the OpenAI API to help engineers search 70 years of drawings in minutes. Built with Recursive, a Japanese AI startup and an official OpenAI partner, the system gives teams more time to mentor younger engineers and take on more demanding work. ➡️ Read how Kuken Industries…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=FNTz0CdqL6g",
-    "source": "YouTube – OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-10",
-    "title": "Anthropic rilascia Fable 5.2 e Mythos 5.2 (non solo cybersecurity)",
-    "description": "Compra il mio corso base \"Crea un Agente AI con Claude Code\": https://www.raffaelegaito.com/claude-code-crea-agente-ai-corso-completo/?landing=true Compra il mio corso intermedio “Fai il passo successivo con Claude Code”…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=YK2-fpu6goE",
-    "source": "YouTube – Raffaele Gaito",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-10",
-    "title": "Work at the Frontier: AI’s effect on freelance work",
-    "description": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects.",
-    "category": "News",
-    "link": "https://openai.com/index/ai-effect-on-freelance-work",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-10",
-    "title": "New York AI safety law takes effect, requiring major developers to register and report incidents",
-    "description": "New York's comprehensive AI safety law has taken effect, imposing new oversight on major developers such as OpenAI and Anthropic. These companies must now register, disclose safety practices, and report critical incidents, with potential fines for non-compliance.",
-    "category": "News",
-    "link": "https://picx.dev/news/fNqCFJ",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-10",
-    "title": "OpenAI launches beta 'Business Agents' in ChatGPT for US e-commerce firms",
-    "description": "OpenAI announced the beta launch of 'Businesses' in ChatGPT, a suite of business-focused features including verified 'Business Agents' that represent brands and can assist users with tasks like comparison shopping. The feature is initially available to eligible e-commerce and online service…",
-    "category": "News",
-    "link": "https://picx.dev/news/245g5n",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-10",
-    "title": "TSMC plans up to $1B in Anthropic and OpenAI investments",
-    "description": "TSMC plans to invest up to $500 million in Anthropic at its IPO price and up to $500 million in OpenAI to acquire preferred stock, totaling up to $1 billion across the two AI developers. The move highlights the Taiwanese chipmaker's confidence in long-term demand for AI.",
-    "category": "News",
-    "link": "https://picx.dev/news/UgMPjT",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-10",
-    "title": "Build Safer n8n Agents and Workflows with Google Gemini 4 Carbon",
-    "description": "Gemini 4 Carbon is out and it's now available in n8n. Google is calling it its strongest model yet, with big gains in coding, long-running agentic work and cybersecurity. In Google's results, it posts a 53.9% on AutomationBench, a benchmark for automation work, topping",
-    "category": "Automation",
-    "link": "https://blog.n8n.io/build-safer-n8n-agents-and-workflows-with-google-gemini-4-carbon/",
-    "source": "n8n Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-10",
-    "title": "Answering your questions about GPT-Live",
-    "description": "We’re answering the internet’s questions about GPT-Live, starting with how it’s different from earlier voice models and what developers are using it for. Already building with GPT-Live? We’ll share practical tips for customizing your agent’s voice and improving delegation. What else would you like…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=5YXlrzC_RYE",
-    "source": "YouTube – OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-10",
-    "title": "Introducing Businesses in ChatGPT in beta",
-    "description": "Now in beta: Businesses in ChatGPT. Claim your business, manage your information, and get insights on how people engage with you. With Business Hub, verified businesses can update their details and add product feeds with current pricing and availability. They can also see aggregated insights on…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
-    "source": "YouTube – OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-10",
-    "title": "How CodeRabbit uses OpenAI to review AI-generated code",
-    "description": "CodeRabbit co-founder and CEO Harjot Gill explains how the team uses OpenAI models to help teams understand, review, and secure code produced by AI agents and decide what’s ready to ship. He also shares how CodeRabbit used Codex to ship 20x more software over 6 months with the same engineering…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=ZTxzWJeGFAA",
-    "source": "YouTube – OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-10",
-    "title": "Ambizione e carriera oggi sono due cose molto diverse.",
-    "description": "Ambizione e carriera oggi sono due cose molto diverse. Fino a ieri l'ambizione lavorativa voleva dire passare per forza da un'azienda. Oggi puoi non lavorare in un'azienda e lanciare le tue iniziative: con gli agenti AI, programmi di intelligenza artificiale che svolgono compiti al posto tuo, è…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/IqXzxZ7tzBI",
     "source": "YouTube - Marco Montemagno",
     "badge": ""
   },
