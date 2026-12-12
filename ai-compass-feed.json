@@ -1,5 +1,68 @@
 [
   {
+    "date": "2026-12-12",
+    "title": "Former OpenAI, Anthropic safety staff urge lawmakers to slow frontier AI",
+    "description": "Former safety employees from OpenAI and Anthropic are lobbying lawmakers to pass legislation that would slow the development of frontier AI, arguing that competitive pressures within the labs have eroded safety efforts. The move targets their former employers, reflecting internal concerns about the…",
+    "category": "News",
+    "link": "https://picx.dev/news/nTqR5K",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-12",
+    "title": "PMM framework lets 9B model answer long-video queries by writing code at read time, beating GPT-5 and Gemini 2.5 Pro",
+    "description": "Researchers from Shanghai Jiao Tong University, HKUST (Guangzhou), University of Trento, UESTC, and Chongqing University propose PMM (Programmatic Multimodal Memory), which defers memory compression to read time. Instead of building knowledge graphs or vector stores, PMM writes unmerged multi-scale…",
+    "category": "News",
+    "link": "https://picx.dev/news/JtMVm7",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Zoom Integrations: Apps, Workflows and APIs in 2026",
+    "description": "Zoom integrations include marketplace apps for basic tasks and automation platforms for complex workflows.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/zoom-integrations-apps-workflows-and-apis-in-2026",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Close Trello Integration: How to Set It Up (2026)",
+    "description": "Close Trello integration connects your CRM to Trello cards through automation. Build this no-code workflow using Activepieces by following these steps.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/close-trello-integration-how-to-set-it-up-2026",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "WhatsApp MCP Server for Claude, ChatGPT and Cursor",
+    "description": "WhatsApp MCP exposes WhatsApp actions as tools for AI agents. See which routes work, what permissions they require, and current usage limits.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/whatsapp-mcp-server-for-claude-chatgpt-and-cursor",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Chi paga la consegna del robot? [Un ordine da 30 dollari]",
+    "description": "Masterclass gratuita (29 minuti): 8 lavori pratici da affidare oggi agli agenti AI https://spiegamelofacile.com/weekend-ai/masterclass?utm_source=youtube&utm_medium=organic&utm_content=yt_daily90-20261212-business&utm_campaign=business Esempi concreti per imprenditori, professionisti e team. Tu…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/QHCYvBTKKdU",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Il mio Labrador non decide per me. Lo adoro, lo porto in giro, gli faccio i grattini. Ma chi prende",
+    "description": "Il mio Labrador non decide per me. Lo adoro, lo porto in giro, gli faccio i grattini. Ma chi prende le decisioni sono io. Immagina un’intelligenza artificiale capace di fare tutto da uno schermo e di agire anche nel mondo fisico: come pensiamo di controllarla? La formica non decide. E se, davanti a…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/A5XaswN2tsI",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
     "date": "2026-12-11",
     "title": "Can Weight-Space Programming Misalign LLMs?",
     "description": "arXiv:2612.15908v1 Announce Type: new Abstract: Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a language model's weights and no ability to train it, can misalign that model. A…",
@@ -168,6 +231,33 @@
     "category": "News",
     "link": "https://www.youtube.com/shorts/nhHWW_PyVPk",
     "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Leaked financials show OpenAI missed Q4 revenue targets in November, business product goal short by 42%",
+    "description": "Leaked financial documents reported by the Wall Street Journal show OpenAI trailed its Q4 revenue targets in nearly every segment during November, missing its business product revenue goal by 42%. Executives acknowledged poor reception to GPT-6.2 Astra and expressed hope that sales growth would…",
+    "category": "News",
+    "link": "https://picx.dev/news/GhQB1t",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Mozilla finds 146 Firefox bugs in 3 weeks using OpenAI GPT-6 Cyber",
+    "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with OpenAI's GPT-6 Cyber. Browser engineers review the findings and fixes before they reach users.",
+    "category": "News",
+    "link": "https://picx.dev/news/o6J5Dr",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-11",
+    "title": "GPT-6.3 Astra at work",
+    "description": "Meet GPT-6.3 Astra, our most powerful model yet. From turning 3D models into technical drawings to building interactive dashboards that track global shipments, Astra helps teams take on more ambitious work. On Terminal-Bench 4.1, Astra outperforms competing models while costing up to 91% less per…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=jgPRijtENYI",
+    "source": "YouTube – OpenAI",
     "badge": ""
   },
   {
@@ -4336,150 +4426,6 @@
     "link": "https://www.youtube.com/watch?v=6WjE14OhyTY",
     "source": "YouTube - Gabry Solutions",
     "badge": "⭐"
-  },
-  {
-    "date": "2026-11-11",
-    "title": "Embodied Science Agents: Making Embodied Experimental Design Learnable",
-    "description": "arXiv:2611.12958v1 Announce Type: new Abstract: Recent advances in large models have accelerated AI for Science toward agentic science, where AI agents autonomously conduct scientific discovery. Realising this vision requires closing the loop between computational reasoning and physical…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.12958",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-11",
-    "title": "BuySideFlow: A Point-in-Time Benchmark for LLM Agents in Investment Research",
-    "description": "arXiv:2611.12966v1 Announce Type: new Abstract: Large language models (LLMs) can generate SQL and SQL--Python workflows for investment research, but ensuring point-in-time (PIT) validity remains challenging. Agents must enforce disclosure cutoffs and select the appropriate historical states and…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.12966",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-11",
-    "title": "ChipOmni: A General-Purpose AI Agent for Electronic Design Automation",
-    "description": "arXiv:2611.13020v1 Announce Type: new Abstract: Electronic design automation (EDA) workflows remain highly fragmented, requiring engineers to coordinate heterogeneous representations, specialised software tools, and iterative verification across multiple design stages. Although large language…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.13020",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-11",
-    "title": "Activation-Guided Graph Retrieval for Cognitive Memory Reconstruction in Language Model Systems",
-    "description": "arXiv:2611.13127v1 Announce Type: new Abstract: Retrieval-augmented language model systems generally select context by query-conditioned relevance. We argue that long-lived AI systems require a second operator: activation-conditioned memory availability. We specify an architecture in which request…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.13127",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-11",
-    "title": "Agent-Guided Discovery of Exchange-Correlation Functionals with Physics-based Validation",
-    "description": "arXiv:2611.13329v1 Announce Type: new Abstract: Accurate, compact exchange--correlation functionals are central to predictive density functional theory. Symbolic search and language-model agents can propose new functional forms, but it remains unclear whether their gains survive self-consistency…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.13329",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-11",
-    "title": "How AI Helps Recyclers Turn Mixed Waste Into Reusable Material",
-    "description": "Vision AI and robotics pick what’s worth recovering out of conveyor belts of used clothing, bottles and mixed recyclables, diverting thousands of tons of materials from landfills.",
-    "category": "News",
-    "link": "https://blogs.nvidia.com/blog/ai-recycling-startups/",
-    "source": "NVIDIA AI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-11",
-    "title": "Shanghai AI4S open-sources REMORY, a 1.9B memory module for recursive self-improvement",
-    "description": "The Shanghai Academy of AI for Science, with Fudan University and Shanghai Chuangzhi Institute, open-sourced REMORY, a 1.9B-parameter memory module that enables small models to run independently for days via recursive self-improvement, achieving results near GPT-6.1-Terra. Trained fully…",
-    "category": "News",
-    "link": "https://picx.dev/news/LFVWYT",
-    "source": "PicX",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-11-11",
-    "title": "Chutes AI Automation Setup in 2026: Steps, Limits, Fixes",
-    "description": "Chutes AI automation means workflow tools send OpenAI-style requests on triggers and write responses for you.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/chutes-ai-automation-setup-in-2026-steps-limits-fixes",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-11",
-    "title": "Fal AI MCP Server: Connect Claude, ChatGPT & Agents",
-    "description": "Fal AI MCP servers let AI agents use fal.ai's image, video and audio models as tools. You can connect them to your agent infrastructure.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/fal-ai-mcp-server-connect-claude-chatgpt-agents",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-11",
-    "title": "Baidu unveils ERNIE 5.5 Flash Preview, 280B-parameter MoE coding model, plans open source",
-    "description": "Baidu unveiled ERNIE 5.5 Flash Preview at its World Conference, a 280B-parameter MoE model with 14B active parameters, 1M-token context, and over 200 tokens per second generation speed. The model focuses on coding, demonstrating capabilities in generating animations and games via code, and is…",
-    "category": "News",
-    "link": "https://picx.dev/news/7ZNZFB",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-11",
-    "title": "Amazon and Google Own Over 25% of Anthropic Ahead of IPO",
-    "description": "According to the New York Times, Amazon and Google collectively own more than 25% of AI startup Anthropic as it prepares for an initial public offering. Amazon's $18 billion investment could be worth over $250 billion, while Google's $33 billion stake could reach $140 billion.",
-    "category": "News",
-    "link": "https://picx.dev/news/Uf0aDi",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-11",
-    "title": "Tray pricing: Is it worth it?",
-    "description": "As a software engineer who's built hundreds of integrations over the years, I demand a lot from integration platforms. In the case of Tray, the promise is that you can orchestrate workflows and enterprise-grade AI agents. That's a claim many other platforms make, but Tray has been in the automation…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/tray-pricing",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-11",
-    "title": "UiPath pricing: Exploring RPA pricing models",
-    "description": "Understanding UiPath pricing should take three minutes. It doesn't. Take a few seconds to browse the website, and you'll find a mostly hidden pricing structure filled with attended bots, action center limits, and AI consumption units. If you want any further clarification, buckle in for a sales…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/uipath-pricing",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-11",
-    "title": "Lindy pricing and plans for 2026",
-    "description": "As a small business owner running multiple newsletters, I'm always hunting for ways to claw back a few hours. So my ears perked up when I first heard Lindy AI's pitch that it could save me time. Of course, I had questions: namely, how much does it actually cost to save me that time? I dug in, and…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/lindy-pricing",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-11",
-    "title": "AlphaGenome 2: Teaching AI to read the entire human genome",
-    "description": "98% of human DNA doesn't build proteins—it controls how our cells work, and holds vital clues to why diseases happen and why 90% of new drugs fail in clinical trials. Understanding the genome at the molecular level is the key to deciphering the blueprint of human life. In this episode, Professor…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=uND6iY2qp_c",
-    "source": "YouTube – DeepMind",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-11",
-    "title": "Al colloquio: fammi vedere il sistema di agenti AI che ti sei costruito.",
-    "description": "Al colloquio: fammi vedere il sistema di agenti AI che ti sei costruito. Sono programmi di intelligenza artificiale che svolgono compiti per te. Saper usare una chat è un'altra cosa. Tra chi ha esperienza ma non sa costruirli e chi non ha esperienza ma ci sa fare, per me l'azienda sceglie il…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/JOLOj9r-1Gg",
-    "source": "YouTube - Marco Montemagno",
-    "badge": ""
   },
   {
     "date": "2025-07-30",
