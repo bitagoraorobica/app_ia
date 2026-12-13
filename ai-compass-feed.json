@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-13",
+    "title": "Berkeley-led team launches expert-verified AI research benchmark FantasticML",
+    "description": "UC Berkeley, MIT, Princeton, Stanford, CMU, and Harvard researchers introduced FantasticML, an expert-verified benchmark for evaluating AI agents on open problems across seven ML research areas. Results show frontier AI agents outperform published best methods on nearly all tasks, with experts…",
+    "category": "News",
+    "link": "https://picx.dev/news/rHNjv6",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-13",
+    "title": "IFTTT MCP Server: Setup, Plans and Costs (2026 Guide)",
+    "description": "IFTTT MCP connects your AI assistant to pre-built IFTTT workflows. Set it up correctly, evaluate the cost, and avoid configuration errors.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/ifttt-mcp-server-setup-plans-and-costs-2026-guide",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-13",
+    "title": "AI Agent vs Chatbot: Pick the Best AI Agents in 2026",
+    "description": "The best AI agents are evaluated here to help you select the right automation platform for your specific business workflows and technical requirements.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/best-ai-agents-2",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Shopify Spotify Integration: A Setup Guide for 2026",
+    "description": "Shopify Spotify integration uses workflow automation to link these apps.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/shopify-spotify-integration-a-setup-guide-for-2026",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Anthropic Ha RIVELATO Cosa Usa al Posto degli Agenti AI (Guida Completa)",
+    "description": "Anthropic Ha RIVELATO Cosa Usa al Posto degli Agenti AI (Guida Completa) In Anthropic hanno smesso di creare un agente AI diverso per ogni compito. Al suo posto usano le skill di Claude: un solo assistente che impara competenze nuove, come un telefono a cui installi le app. E tu smetti di…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=pwy8xzJp5WA",
+    "source": "YouTube - Gabry Solutions",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Prima Di Aprire Un Locale Guarda Questo Video",
+    "description": "Se vuoi candidarti a Monty da Te questo è il form: https://forms.gle/AGkV54k4UxY1afev9 In questo episodio di Monty da Te, Gaetano, ristoratore bolognese da una vita, ha aperto Bottega Botlé, un posto a metà tra enoteca e gioco dove il vino si assaggia, si abbina al cibo del territorio e si scopre…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=EHHG9jVwc5E",
+    "source": "YouTube - Marco Montemagno",
+    "badge": "⭐"
+  },
+  {
     "date": "2026-12-12",
     "title": "Former OpenAI, Anthropic safety staff urge lawmakers to slow frontier AI",
     "description": "Former safety employees from OpenAI and Anthropic are lobbying lawmakers to pass legislation that would slow the development of frontier AI, arguing that competitive pressures within the labs have eroded safety efforts. The move targets their former employers, reflecting internal concerns about the…",
@@ -61,6 +115,24 @@
     "link": "https://www.youtube.com/shorts/A5XaswN2tsI",
     "source": "YouTube - Marco Montemagno",
     "badge": ""
+  },
+  {
+    "date": "2026-12-12",
+    "title": "OpenAI's Extended Riemann Hypothesis Proof Passes Lean Verification",
+    "description": "OpenAI announced that its proof of the Extended Riemann Hypothesis has passed formal verification checks using the Lean proof assistant. The verification confirms the correctness of the proof's logical steps, marking a significant milestone in AI-assisted mathematics.",
+    "category": "News",
+    "link": "https://picx.dev/news/NPUIf4",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Cosa si perde trascrivendo una voce? [La prova di «bravissimo»]",
+    "description": "Masterclass gratuita (29 minuti): 8 lavori pratici da affidare oggi agli agenti AI https://spiegamelofacile.com/weekend-ai/masterclass?utm_source=youtube&utm_medium=organic&utm_content=yt_daily90-20261212-tech&utm_campaign=tech Esempi concreti per imprenditori, professionisti e team. Tuo figlio ti…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/3steN_XZLuM",
+    "source": "YouTube - Marco Montemagno",
+    "badge": "⭐"
   },
   {
     "date": "2026-12-11",
@@ -4327,105 +4399,6 @@
     "link": "https://picx.dev/news/ZYC9mV",
     "source": "PicX",
     "badge": ""
-  },
-  {
-    "date": "2026-11-12",
-    "title": "Supporting research on AI and children’s safety",
-    "description": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.",
-    "category": "News",
-    "link": "https://openai.com/index/children-first-declaration",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-12",
-    "title": "Ex-ByteDance/Meituan Recruiter: 100M yuan LLM talent not pricey, apps need 10 staff",
-    "description": "In a LatePost interview, Wei Xiaokang, former head of recruiting at ByteDance and Meituan, said top LLM talent at 100 million yuan annual salaries is not expensive, while most AI talent is now oversupplied and AI application companies need only about 10 people. He predicted that white-collar jobs…",
-    "category": "News",
-    "link": "https://picx.dev/news/VNkkMA",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-12",
-    "title": "Schmidhuber-led team publishes 84-page survey on next-gen LLM architectures",
-    "description": "A team led by Jürgen Schmidhuber, with researchers from KAUST, HKU, Huawei, and other institutions, published a comprehensive 84-page technical survey on large language model architectures, covering nearly 600 references from 1913 to 2026. The survey traces the evolution from Markov chains to…",
-    "category": "News",
-    "link": "https://picx.dev/news/2Eyy7B",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-12",
-    "title": "The future of work is built by everyone",
-    "description": "Building automation is getting easier fast. So why keep it locked inside one team? A follow-up on what replaces the central automation team, and what n8n is learning as it opens building up to everyone.",
-    "category": "Automation",
-    "link": "https://blog.n8n.io/the-future-of-work-is-built-by-everyone/",
-    "source": "n8n Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-12",
-    "title": "Didit MCP Server: 186 Identity Verification Tools",
-    "description": "Didit MCP is a Model Context Protocol server for AI automations launched in June 2026.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/didit-mcp-server-186-identity-verification-tools",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-12",
-    "title": "Strands Decider 2B: Benchmarks and Limits (2026)",
-    "description": "Strands decider returns structured data for AI automation tasks instead of text. Find what changed, when it launched, and how it affects your workflows.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/strands-decider-2b-benchmarks-and-limits-2026",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-12",
-    "title": "Mitra MCP: What It Is and How to Use It (2026)",
-    "description": "Mitra MCP is the latest AI automation tool, launching November 12, 2026. Check getmitra.com/mcp to see what this new platform offers.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/mitra-mcp-what-it-is-and-how-to-use-it-2026",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-12",
-    "title": "OpenAI backs bipartisan US effort to curb China's AI chip access",
-    "description": "OpenAI has confirmed to lawmakers that it supports a bipartisan congressional effort to restrict China's access to AI chips and chipmaking tools. The move aligns OpenAI with ongoing US policy debates over semiconductor export controls.",
-    "category": "News",
-    "link": "https://picx.dev/news/aJGUBM",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-12",
-    "title": "Google launches Gemini 4 Hydrogen, a low-cost agentic model, across products",
-    "description": "Google announced Gemini 4 Hydrogen, a new Flash-level multimodal model with a 1M token window, priced at $1.50/1M input and $7.50/1M output tokens. It is available across AI Studio, the Gemini API, Search, the Gemini app, and Antigravity, and introduces an xhigh reasoning level. Benchmarks show it…",
-    "category": "News",
-    "link": "https://picx.dev/news/CzNrLu",
-    "source": "PicX",
-    "badge": "🔥"
-  },
-  {
-    "date": "2026-11-12",
-    "title": "Businesses in ChatGPT: Features and Pricing (2026)",
-    "description": "Businesses in ChatGPT is OpenAI's new beta offering for enterprises. You'll determine whether this affects your current automation strategy and how.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/businesses-in-chatgpt-features-and-pricing-2026",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-12",
-    "title": "Dammi 13 Minuti e ti Insegno Gemini da Zero",
-    "description": "Dammi 13 Minuti e ti Insegno Gemini da Zero e come usare Google Gemini da zero, aggiornato a novembre 2026: in 13 minuti scegli il piano giusto, lo imposti in 3 minuti e impari a farti dare risposte buone al primo colpo. Se hai visto una guida su Gemini prima di ottobre, tante cose non funzionano…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=6WjE14OhyTY",
-    "source": "YouTube - Gabry Solutions",
-    "badge": "⭐"
   },
   {
     "date": "2025-07-30",
