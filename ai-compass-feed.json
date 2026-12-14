@@ -1,5 +1,140 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "When Should Agents Build Reusable Tools?",
+    "description": "arXiv:2612.17463v1 Announce Type: new Abstract: Modern agents can improve over time by turning solved tasks into persistent reusable tools, but building such capabilities requires an upfront investment that may not pay off. We study when an online agent should build a new tool rather than patch the…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.17463",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
+    "description": "arXiv:2612.17637v1 Announce Type: new Abstract: AI agents increasingly call tools that modify external services. Training, evaluation, and planning often need to execute such calls speculatively: observing their consequences without exposing their side effects. Because live writes can be…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.17637",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Autonomous LLM-Guided Search Translates 2D Chemical Probing into Accurate 3D RNA Tertiary Ensembles",
+    "description": "arXiv:2612.17689v1 Announce Type: new Abstract: Accurate 3D RNA structural models are vital for understanding biological function and designing RNA-targeting therapeutics. However, traditional biophysical approaches such as X-ray crystallography, NMR, and cryo-EM remain technically challenging and…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.17689",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+    "description": "arXiv:2612.17741v1 Announce Type: new Abstract: We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enables human oversight and control by…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.17741",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "SpectraNet: An Experimental Multimodal Spectroscopy Benchmark for Material Identification",
+    "description": "arXiv:2612.17756v1 Announce Type: new Abstract: Spectroscopic material identification combines measured signals, reference libraries and chemical interpretation. Evaluating these capabilities requires experimental data with explicit material identities and reference spaces. We introduce SpectraNet…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.17756",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "BAIR at CDC 2026",
+    "description": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and…",
+    "category": "News",
+    "link": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+    "source": "Berkeley BAIR",
+    "badge": "🔥"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+    "description": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their…",
+    "category": "News",
+    "link": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+    "source": "Berkeley BAIR",
+    "badge": "🔥"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "OpenAI launches Skydive computer-use tool for macOS, claims 17x faster responses",
+    "description": "OpenAI has rolled out Skydive, a voice- or text-driven computer-use interface for the ChatGPT macOS desktop app, available to Pro and Business Premium users. Built on the GPT-6.1 Terra model, Skydive uses a live video feed to control apps, edit files, and browse at a claimed 17 times the speed of…",
+    "category": "News",
+    "link": "https://picx.dev/news/QfaSXm",
+    "source": "PicX",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Production AI Playbook: Extending AI Agent capabilities in workflows",
+    "description": "An agent with no tools can reason but not act. This post covers how to connect agents to the tools, APIs, models, and services in your stack, and how to stay in control as you do, with five hands-on n8n exercises.",
+    "category": "Automation",
+    "link": "https://blog.n8n.io/production-ai-playbook-extending-ai-agent-capabilities-in-workflows/",
+    "source": "n8n Blog",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Google Antigravity automation: How to use Zapier with Antigravity",
+    "description": "More than a third of AI builders have no formal programming background. That's because coding from an agent is the easy part now. What's left is everything around the code. Google Antigravity is built to hand work to agents, and with Zapier connected, that includes the work that happens outside…",
+    "category": "Automation",
+    "link": "https://zapier.com/blog/automate-antigravity",
+    "source": "Zapier Blog",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Meet Skydive in ChatGPT",
+    "description": "You speak. Skydive does. Introducing Skydive in ChatGPT, a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed. Skydive is the fastest way for AI to operate your computer, made possible by recent advancements in computer…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+    "source": "YouTube – OpenAI",
+    "badge": "🔥"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "How Mozilla uses GPT‑6 Cyber to strengthen Firefox’s defenses",
+    "description": "Decades of security engineering meet OpenAI’s GPT‑6 Cyber. Mozilla Distinguished Engineer Brian Grinstead shares how his team is building on its existing security tools to help keep Firefox secure. Read Mozilla’s story: https://openai.com/business/customer-stories/mozilla-firefox-security/",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/Z7DGtitGhp4",
+    "source": "YouTube – OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-14",
+    "title": "LVMH and OpenAI | Bringing AI to every Maison",
+    "description": "How do you put AI in the hands of every employee while keeping human expertise at the heart of luxury? At Adopt AI in Paris, Franck Le Moal, Group IT & Technology Director at LVMH, and Emmanuel Marill, Managing Director EMEA at OpenAI, announce our partnership and explore what we can achieve…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=dl9dNV0OlAs",
+    "source": "YouTube – OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-14",
+    "title": "L'IA sta per stravolgere team e organizzazioni?",
+    "description": "Compra il mio corso base \"Crea un Agente AI con Claude Code\": https://www.raffaelegaito.com/claude-code-crea-agente-ai-corso-completo/?landing=true Compra il mio corso intermedio “Fai il passo successivo con Claude Code”…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=ObdfsIc7Cbc",
+    "source": "YouTube – Raffaele Gaito",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Come controllo quello che scrive l'AI",
+    "description": "Come controllo quello che scrive l'AI Se un cliente chiede a ChatGPT esce il tuo nome? https://spiegamelofacile.com/geo/ Utilizza il codice MONTY per avere uno sconto su Hostinger: ⁠https://www.hostinger.com/montystartup Per VPS Hostinger: ⁠https://www.hostinger.com/montyvps Questo video è…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/uqjdRO6JWs8",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
     "date": "2026-12-13",
     "title": "Berkeley-led team launches expert-verified AI research benchmark FantasticML",
     "description": "UC Berkeley, MIT, Princeton, Stanford, CMU, and Harvard researchers introduced FantasticML, an expert-verified benchmark for evaluating AI agents on open problems across seven ML research areas. Results show frontier AI agents outperform published best methods on nearly all tasks, with experts…",
@@ -52,6 +187,15 @@
     "link": "https://www.youtube.com/watch?v=EHHG9jVwc5E",
     "source": "YouTube - Marco Montemagno",
     "badge": "⭐"
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+    "description": "Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few observations about the structure of diffusion flows that lead to Finite…",
+    "category": "News",
+    "link": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
+    "source": "Berkeley BAIR",
+    "badge": "🔥"
   },
   {
     "date": "2026-12-12",
@@ -4244,159 +4388,6 @@
     "description": "OpenAI announced it has signed agreements with Apollo Research, METR, Transluce, and Goodfire for the first phase of its embedded assessments, which will independently evaluate model alignment, safeguards, and monitoring systems. As part of this, six Apollo Research evaluators will be embedded to…",
     "category": "News",
     "link": "https://picx.dev/news/ivVDaf",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-13",
-    "title": "Helping robots fit into the human workplace",
-    "description": "Founded by Anthony Jules ’92, SM ’92 and Professor Emeritus Rodney Brooks, Robust AI’s robots are designed to collaborate with humans in factories and warehouses.",
-    "category": "News",
-    "link": "https://news.mit.edu/2026/helping-robots-fit-into-human-workplace-1113",
-    "source": "MIT AI News",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-13",
-    "title": "Meta launches outbound calling for Muse AI agent for paid US subscribers",
-    "description": "Meta has launched an outbound calling feature for its consumer AI agent Muse, allowing it to place calls to U.S. businesses on behalf of users. The feature, initially tested in September, is now available to paid US subscribers, with similar options offered by Gemini and startup Instinct.",
-    "category": "News",
-    "link": "https://picx.dev/news/Zpx15S",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-13",
-    "title": "Mirendil, founded by ex-Anthropic researchers, raises $1B Series A",
-    "description": "Mirendil, a startup founded by former Anthropic researchers to build self-improving AI, has raised a $1 billion Series A round led by Kleiner Perkins and Clearlake Capital. The funding comes six months after the company announced a $200 million seed round.",
-    "category": "News",
-    "link": "https://picx.dev/news/l0pSqb",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-13",
-    "title": "What Is AgentRun? Secure AI Agent Code Execution",
-    "description": "Understanding what is AgentRun allows developers to secure AI-driven workflows by isolating untrusted code execution within controlled environments.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/what-is-agentrun-secure-ai-agent-code-execution",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-13",
-    "title": "Gemini 4 Hydrogen: Benchmarks, Pricing & Speed (2026)",
-    "description": "Gemini 4 Hydrogen is Google's new model for coding and agentic workflows. See how automation builders might apply it to their existing tools.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/gemini-4-hydrogen-benchmarks-pricing-speed-2026",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-13",
-    "title": "Tutto quello che devi sapere sui decision model [Marco De Rossi]",
-    "description": "Compra il mio corso base \"Crea un Agente AI con Claude Code\": https://www.raffaelegaito.com/claude-code-crea-agente-ai-corso-completo/?landing=true Compra il mio corso intermedio “Fai il passo successivo con Claude Code”…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=s9uEBaGsWgI",
-    "source": "YouTube – Raffaele Gaito",
-    "badge": "🔥"
-  },
-  {
-    "date": "2026-11-13",
-    "title": "Parliamo Dello Scandalo Di Nvidia",
-    "description": "🎁 Scopri cosa puoi delegare agli agenti AI nel tuo lavoro: https://spiegamelofacile.com/weekend-ai/masterclass Iscriviti gratis alla mia masterclass di 30 minuti e ricevi anche l’instant book di 52 pagine. Qui Monty e sul canale parlo di tecnologia, intelligenza artificiale, business…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=1mmg--lvmoQ",
-    "source": "YouTube - Marco Montemagno",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-11-13",
-    "title": "How AI Is Helping Care Teams Get Patients the Right Care, Sooner",
-    "description": "From pediatric research to smart hospitals, AI is helping care teams spend less time on routine tasks and more time with patients. Health systems and startups are putting it to work across healthcare, from matching patients to clinical trials to supporting radiologists, hospital teams and patients…",
-    "category": "News",
-    "link": "https://blogs.nvidia.com/blog/how-ai-is-helping-care-teams/",
-    "source": "NVIDIA AI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-13",
-    "title": "Moonshot AI deactivates Cayman entity, shifts stakes to China unit for IPO",
-    "description": "Sources report that Chinese AI startup Moonshot AI is completing a corporate restructuring by deactivating its Cayman holding company and transferring investors' stakes to its primary operating entity in China, a move that would pave the way for an initial public offering. The restructuring is…",
-    "category": "News",
-    "link": "https://picx.dev/news/YZJHG8",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-13",
-    "title": "LangChain hits $3B valuation, claims 7,000 LangSmith customers",
-    "description": "AI agent startup LangChain has reached a $3 billion valuation, according to a TechCrunch report. The company claims 7,000 customers for its LangSmith agent management tool, which is model and platform agnostic.",
-    "category": "News",
-    "link": "https://picx.dev/news/PT6Dx6",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-13",
-    "title": "OpenAI disbands standalone robotics team, reassigns staff to research and Applied units",
-    "description": "OpenAI has disbanded its standalone robotics team, moving researchers to its core research unit led by Mark Chen and hardware teams to the Applied division under Greg Brockman, as confirmed by the company. The reorganization follows a shift toward using general models like GPT-6 Astra directly for…",
-    "category": "News",
-    "link": "https://picx.dev/news/SP8FM4",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-13",
-    "title": "How to automate your AI personal assistant",
-    "description": "Personal AI assistants have officially stopped being chatbots. Muse, ChatGPT dots, Claude Duet, and Pally now all do some version of the same thing: they run on their own, flag important stuff for you, and take actions autonomously in your connected apps. Zapier extends your AI assistant's reach to…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/automate-ai-personal-assistant",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-13",
-    "title": "How Mozilla uses GPT-6 Cyber to find and fix Firefox vulnerabilities",
-    "description": "Mozilla is combining decades of security engineering with AI agents to strengthen Firefox’s defenses. Brian Grinstead joins OpenAI’s Clint Gibler to discuss how the team prioritizes investigations, tests and verifies vulnerabilities, finds related bug patterns, and helps engineers develop fixes…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=PkAmyub12K8",
-    "source": "YouTube – OpenAI",
-    "badge": "🔥"
-  },
-  {
-    "date": "2026-11-13",
-    "title": "How Mozilla strengthens Firefox security with GPT-6 Cyber",
-    "description": "Mozilla’s Brian Grinstead shares how early testing with GPT-6 Cyber identified new vulnerabilities and opportunities to strengthen Firefox’s defenses, helping the team work toward an ambitious goal: zero bugs. Watch the full conversation with OpenAI’s Clint Gibler to learn more.",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/pfbfZKxUEDQ",
-    "source": "YouTube – OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-13",
-    "title": "Hugging Face and Ai2 release XYBench benchmark for detecting user misconceptions",
-    "description": "Hugging Face and the Allen Institute for AI (Ai2) have released XYBench, an 8,115-question benchmark that evaluates whether large language models can identify misconceptions in user requests and steer toward the user's actual underlying goal. The benchmark aims to test a model's ability to go…",
-    "category": "News",
-    "link": "https://picx.dev/news/Kiv2R4",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-13",
-    "title": "OpenAI launches ChatGPT Wallet for agent purchases, limited US rollout",
-    "description": "OpenAI announced ChatGPT Wallet, a payment feature that lets its Dots AI agents make purchases on behalf of users with approval and biometric verification. The limited rollout begins today for ChatGPT Pro subscribers in the US aged 18 and older with a US billing address and eligible US-issued cards.",
-    "category": "News",
-    "link": "https://picx.dev/news/sXknVd",
-    "source": "PicX",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-11-13",
-    "title": "The Verge reviews Anthropic's Claude Duet agent: neurotic but helpful for work",
-    "description": "The Verge reviewed Claude Duet, Anthropic's consumer AI agent, describing it as neurotic but surprisingly helpful for work-oriented tasks. The review notes Duet is more work-focused than competitors like Instinct, Meta's Muse, and OpenAI's Dots, and more consumer-friendly than Anthropic's own…",
-    "category": "News",
-    "link": "https://picx.dev/news/ZYC9mV",
     "source": "PicX",
     "badge": ""
   },
