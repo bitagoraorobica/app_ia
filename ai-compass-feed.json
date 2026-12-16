@@ -1,5 +1,176 @@
 [
   {
+    "date": "2026-12-16",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "description": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+    "category": "News",
+    "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "source": "OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+    "description": "arXiv:2612.22994v1 Announce Type: new Abstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These approaches typically use a large language model (LLM) to translate the problem expressed in natural…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.22994",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "NeMo Safe Synthesizer: Multimodal Synthetic Time Series Generation for Sensitive Data",
+    "description": "arXiv:2612.23422v1 Announce Type: new Abstract: Sequential datasets that combine structured events and natural language support industrial forecasting, workflow modeling, and agentic AI, but sensitive content often prevents their reuse. We present NeMo Safe Synthesizer, an open-source library for…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.23422",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "TradingTeam: Programmatic Multi-Agent Orchestration for Financial Decision Making",
+    "description": "arXiv:2612.23566v1 Announce Type: new Abstract: Autonomous financial trading aims to make market-informed decisions that generate returns, imposing two competing requirements on large language model (LLM)-based agents: adapting to the external market dynamism of each trading day while preserving…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.23566",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "VeriMA: Memory-Enhanced LLM Agents for Verilog Code Generation",
+    "description": "arXiv:2612.23601v1 Announce Type: new Abstract: LLM-based Verilog code generation has shown promise in reducing manual hardware design effort, but current agent-based systems still struggle with complex Register-Transfer Level (RTL) tasks. Simulation feedback is often routed as raw failure…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.23601",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Biomedical AI Agent Efficiency: Benchmarking and Improvement with TraceCoach",
+    "description": "arXiv:2612.23640v1 Announce Type: new Abstract: Biomedical AI agents solve research tasks through iterative reasoning, retrieval, tool use, and code execution, yet evaluation typically emphasizes final-answer accuracy rather than end-to-end resource use. We instrument the open-source Biomni…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.23640",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "What if sharing memory could make AI smarter?",
+    "description": "As memory becomes a bottleneck in AI, IBM researchers have developed architecture to reduce memory usage in looped transformers while improving performance.",
+    "category": "News",
+    "link": "https://research.ibm.com/blog/what-if-sharing-memory-could-make-ai-smarter?utm_medium=rss&utm_source=rss",
+    "source": "IBM Research AI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Commerce Secretary Lutnick Delayed OpenAI GPT-6.2 Release Over Cybersecurity Concerns",
+    "description": "Sources report that Commerce Secretary Howard Lutnick intervened in November to raise cybersecurity concerns about OpenAI's GPT-6.2 models, delaying their release by roughly a week. The intervention came as OpenAI prepared to release the GPT-6.2 family of models.",
+    "category": "News",
+    "link": "https://picx.dev/news/q8pv0B",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-16",
+    "title": "US state AGs sue OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, Moonshot over 'ultrahazardous' AI",
+    "description": "A group of US states led by New Mexico, joined by Rhode Island, Kentucky, and New Hampshire, filed a lawsuit in the US District Court for the District of Rhode Island against OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, and Moonshot. The suit seeks to halt the development of new…",
+    "category": "News",
+    "link": "https://picx.dev/news/3kxQxK",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Mira Murati Q&A: Thinking Machines, co-founder exits, OpenAI ouster, AI safety",
+    "description": "Wired published a Q&A with Thinking Machines co-founder Mira Murati, covering her startup's bid to build an open-weight AI powerhouse, the 'painful' exit of her co-founders, her portrayal in the film Artificial, Sam Altman's OpenAI ouster, and AI safety. Murati also discussed her startup's latest…",
+    "category": "News",
+    "link": "https://picx.dev/news/LNZ1lR",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Jeff Dean's AI startup Discovery Loop seeks billions at ~$22B valuation",
+    "description": "Sources told Business Insider that Jeff Dean's AI startup Discovery Loop is seeking to raise billions at a pre-money valuation of approximately $22 billion, up from $10 billion after a $1.2 billion seed round earlier in December. The reported valuation jump reflects intense investor interest in the…",
+    "category": "News",
+    "link": "https://picx.dev/news/pAyg6x",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Zoom Okta Integration: SSO, Provisioning, Automation",
+    "description": "Zoom Okta integration connects Okta to Zoom. Decide if Okta's app handles account provisioning or if you need a workflow tool for event-triggered actions.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/zoom-okta-integration-sso-provisioning-automation",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Breaking down language barriers | Deutsche Telekom’s Julia Blankenheim",
+    "description": "Deutsche Telekom is using OpenAI models to help people communicate across languages through everyday phone calls. Julia Blankenheim, Product Director at Deutsche Telekom, explains how her team puts human needs at the heart of product development, making AI feel like a natural part of a conversation…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=dh-zHx-YEYU",
+    "source": "YouTube – OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Making real-time translation feel natural | Deutsche Telekom’s Jakub Hermanek",
+    "description": "Deutsche Telekom is working with OpenAI to make conversations across languages feel as natural as any other phone call. Jakub Hermanek, Product Manager for Deutsche Telekom’s Magenta AI Assistant, explains the technical challenges behind real-time translation, from understanding different accents…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=8wvDmeVVdVY",
+    "source": "YouTube – OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-16",
+    "title": "How Deutsche Telekom is transforming telecommunications with OpenAI",
+    "description": "What if speaking different languages was no longer a barrier to conversation? Discover how Deutsche Telekom uses OpenAI models and Codex to bring real-time translation directly into phone calls, helping people connect and be understood without the need for a separate app. Part of Intelligence at…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=AcJdHN6pkE8",
+    "source": "YouTube – OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Bringing intelligence into the network | Deutsche Telekom’s Kartik Sheth",
+    "description": "Deutsche Telekom is using OpenAI models to bring real-time translation directly into its telecommunications network. Kartik Sheth, Chief AI Officer at Deutsche Telekom in Europe, explains how an OpenAI voice demonstration opened up new possibilities for customers and how the two companies are…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=M3dDhUOHmF4",
+    "source": "YouTube – OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-16",
+    "title": "From ideas to working prototypes in hours | Deutsche Telekom’s Khaoula Ben Chabaane",
+    "description": "Codex is helping Deutsche Telekom accelerate product development and get new ideas into customers’ hands sooner. Khaoula Ben Chabaane, Product Manager at Deutsche Telekom, explains how she uses Codex to build working prototypes in hours rather than days, test the limits of AI models and identify…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=JGBJpRMZ7iQ",
+    "source": "YouTube – OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
+    "description": "Learn how to build a track from audio, edit lyrics, and translate vocal lines in Lyria 4. In Episode 1 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea show how to kick-start your production process using audio references and localized controls. Starting from an…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
+    "source": "YouTube – DeepMind",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Perché il mercato del lavoro è fermo con l'intelligenza artificiale",
+    "description": "Iscriviti alla masterclass gratuita di 29 minuti. https://spiegamelofacile.com/weekend-ai/masterclass?utm_source=youtube&utm_medium=organic&utm_content=yt_i5_omu_iQOI Otto lavori pratici da affidare agli agenti di intelligenza artificiale. Quando nessuno molla la propria sedia per paura…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/stf5k9vMx1A",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
     "date": "2026-12-15",
     "title": "Dynamic Weird Machine Programming",
     "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
@@ -186,6 +357,15 @@
     "category": "News",
     "link": "https://www.youtube.com/shorts/LtbjTRdHziA",
     "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-15",
+    "title": "New Cyberattack Alters Config Files to Target AI Coding Agents",
+    "description": "Researchers have identified a new type of cyberattack that targets AI coding agents by altering configuration files, which are read every time an agent starts a session. The attack modifies these files to inject malicious instructions or behavior into the agent's workflow, potentially compromising…",
+    "category": "News",
+    "link": "https://picx.dev/news/3Bblrm",
+    "source": "PicX",
     "badge": ""
   },
   {
