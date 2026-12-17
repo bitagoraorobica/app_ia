@@ -1,5 +1,131 @@
 [
   {
+    "date": "2026-12-17",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "description": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "category": "News",
+    "link": "https://openai.com/business/customer-stories/perfectted",
+    "source": "OpenAI",
+    "badge": "🔥"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+    "description": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.25198",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+    "description": "arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because features that improve stretchability often compromise electrical…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.25217",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+    "description": "arXiv:2612.25282v1 Announce Type: new Abstract: Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering. In industrial systems, this improvement must continue as…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.25282",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
+    "description": "arXiv:2612.25357v1 Announce Type: new Abstract: This paper introduces a symbolic AI workflow that combines knowledge representation (geometric theories, bridge morphisms) with automated reasoning (SMT solving) to verify semantic correspondences between heterogeneous data models and to diagnose why…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.25357",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
+    "description": "arXiv:2612.25603v1 Announce Type: new Abstract: Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and climate science. However, the domain experts best positioned to define these tasks typically lack…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.25603",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Former OpenAI, Anthropic researchers allege safety standards bent for competition",
+    "description": "In sworn statements filed in a lawsuit by four US state attorneys general, former researchers from OpenAI and Anthropic allege that commercial pressures, employee financial incentives, and competition led both labs to compromise their AI safety practices. The statements claim Anthropic loosened its…",
+    "category": "News",
+    "link": "https://picx.dev/news/nVhGV0",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-17",
+    "title": "How we built an AI SDR that aligns with our company values",
+    "description": "Putting agents in front of customers can come with risks. n8n automation engineer Josef Hlava and GTM leader Walid Sharif explain how they built a sales agent that creates real revenue outcomes while building user trust",
+    "category": "Automation",
+    "link": "https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values/",
+    "source": "n8n Blog",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "What Vapi MCP Is and How It Works in 2026",
+    "description": "Vapi MCP bridges voice-based AI assistants with external data sources and software tools. You can determine if this integration suits your workflow.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/what-vapi-mcp-is-and-how-it-works-in-2026",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "How PerfectTed is making AI everyone’s advantage with ChatGPT and Codex",
+    "description": "Meet co-founder Marisa Poster and the team at PerfectTed, who are using ChatGPT to bring bigger ideas to life—from custom 3D-printed designs to nationwide campaigns. Discover how the growing matcha brand is helping people across the business build new skills, solve problems and take their ideas…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=orzfno7-BBo",
+    "source": "YouTube – OpenAI",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Ho provato Skydive di OpenAI.\n\nSembra fantascienza, eppure sta succedendo davvero 🤯 Un'AI che prend",
+    "description": "Ho provato Skydive di OpenAI. Sembra fantascienza, eppure sta succedendo davvero 🤯 Un'AI che prende il controllo del computer e fa tutto al posto tuo: apre 20 schede in lingue diverse, rinomina fatture in blocco e ti insegna pure a giocare a scacchi in tempo reale. Letteralmente ASSURDO. Tu cosa ne…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/VG7R3P4cWZc",
+    "source": "YouTube – Raffaele Gaito",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-17",
+    "title": "GPT 6.3 Astra fa delle cose INCREDIBILI",
+    "description": "Compra il mio corso base \"Crea un Agente AI con Claude Code\": https://www.raffaelegaito.com/claude-code-crea-agente-ai-corso-completo/?landing=true Compra il mio corso intermedio “Fai il passo successivo con Claude Code”…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=XmVKFX5oT_s",
+    "source": "YouTube – Raffaele Gaito",
+    "badge": "🔥"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Come creare contatti veri senza un personal brand online",
+    "description": "Iscriviti alla masterclass gratuita di 29 minuti. https://spiegamelofacile.com/weekend-ai/masterclass?utm_source=youtube&utm_medium=organic&utm_content=yt_i5_omu_iQOI Otto lavori pratici da affidare agli agenti di intelligenza artificiale. In Inghilterra le case più belle non arrivano nemmeno su…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/oruFw-pACa0",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Spiegare bene fa 5 visualizzazioni, lo scandalo un milione",
+    "description": "Iscriviti alla masterclass gratuita di 29 minuti. https://spiegamelofacile.com/weekend-ai/masterclass?utm_source=youtube&utm_medium=organic&utm_content=yt_Thp3I6GEQlY Otto lavori pratici da affidare agli agenti di intelligenza artificiale. Sui social spiegare bene una mossa di scacchi fa cinque…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/DOxvxwR50Sk",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
     "date": "2026-12-16",
     "title": "How Deutsche Telekom turns conversation into connection",
     "description": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
@@ -167,6 +293,132 @@
     "description": "Iscriviti alla masterclass gratuita di 29 minuti. https://spiegamelofacile.com/weekend-ai/masterclass?utm_source=youtube&utm_medium=organic&utm_content=yt_i5_omu_iQOI Otto lavori pratici da affidare agli agenti di intelligenza artificiale. Quando nessuno molla la propria sedia per paura…",
     "category": "News",
     "link": "https://www.youtube.com/shorts/stf5k9vMx1A",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-16",
+    "title": "DeepSeek Flash tops Sonnet 5.5 and GPT-6 Astra on coding benchmark",
+    "description": "A Hacker News post reports that a new DeepSeek model, Flash, outperforms Sonnet 5.5 and GPT-6 Astra on the author's coding benchmark. The post provides no additional details about the benchmark methodology or model specifications.",
+    "category": "News",
+    "link": "https://picx.dev/news/D45LHd",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-16",
+    "title": "OpenAI exec: next year is about simplifying agentic AI",
+    "description": "In an interview with The Verge, OpenAI's head of core products and platforms, Thibault Sottiaux, said the next year will focus on streamlining agentic AI to make it simpler for users. The strategy aims to expand customer bases in 2027 amid public concerns about AI.",
+    "category": "News",
+    "link": "https://picx.dev/news/YICrdJ",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-16",
+    "title": "OpenAI says it cut bot-blocking rates by more than half on top 1,000 sites in November, building verification tools",
+    "description": "OpenAI reported that it reduced bot-blocking rates by more than half across the top 1,000 websites over a two-week period in November, according to Bloomberg. The company said it persuaded more site owners to unblock its AI assistant and is developing verification solutions to address ongoing…",
+    "category": "News",
+    "link": "https://picx.dev/news/K8ku0V",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-16",
+    "title": "FaceMind: LLM scaling shifts to computational depth via loop architectures",
+    "description": "At the MEET2027 conference, FaceMind's developer ecosystem lead Qian Jinyang argued that LLM scaling is moving from parameter stacking to computational depth, citing GPT-6 Astra and GLM-5.4 as examples of loop architectures. He claimed that weight reuse and latent-space iteration can decouple…",
+    "category": "News",
+    "link": "https://picx.dev/news/WWvXw1",
+    "source": "PicX",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "n8n for marketing automation: Is it a good fit? [2027]",
+    "description": "I've been annoyingly obsessed with automation and perfecting processes since my very first job, and the one pattern I've seen across every workplace is that the best automation ideas never come from the top down. They come from the person closest to the work who got fed up with a manual step and…",
+    "category": "Automation",
+    "link": "https://zapier.com/blog/n8n-for-marketing-automation",
+    "source": "Zapier Blog",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Gumloop vs. n8n: Which is best? [2027]",
+    "description": "We live in an era of absurd abundance when it comes to workflow automation platforms. There are so many options that choosing one has become its own unautomated nightmare. The latest matchup demanding attention? Gumloop vs. n8n. Both promise to liberate you from the monotony of repetitive tasks…",
+    "category": "Automation",
+    "link": "https://zapier.com/blog/gumloop-vs-n8n",
+    "source": "Zapier Blog",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "n8n integrations: What you can automate with n8n",
+    "description": "If you've been shopping around for automation tools, you've probably come across n8n. It's a source-available (fair-code) workflow automation platform that's gained traction among developers and technical teams who want granular control over their automations. There are plenty of things to love…",
+    "category": "Automation",
+    "link": "https://zapier.com/blog/n8n-integrations",
+    "source": "Zapier Blog",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "What is n8n?",
+    "description": "If you'd asked me what automation was 10 years ago, when I was a legal assistant and just proud of myself for using Zapier to send Toggl time logs to a spreadsheet, my answer would've been a lot different than it is today. The world of automation has come a long way in the last decade. What started…",
+    "category": "Automation",
+    "link": "https://zapier.com/blog/what-is-n8n",
+    "source": "Zapier Blog",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Is n8n good for small businesses?",
+    "description": "I've worked everywhere from a solo content agency to a small law firm and an enterprise tech company. On my smaller teams, automation was something one person handled. And every hour spent babysitting infrastructure was an hour not spent on customers. n8n is a capable automation workflow tool…",
+    "category": "Automation",
+    "link": "https://zapier.com/blog/is-n8n-good-for-small-businesses",
+    "source": "Zapier Blog",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Attio MCP Server: Tools, Limits, and Integration Guide",
+    "description": "Attio MCP configurations allow AI agents to securely access CRM records and automate workflows. These technical steps help you manage API usage limits.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/attio-mcp-server-tools-limits-and-integration-guide",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
+    "description": "Learn how to edit stems, extend arrangements, and in-paint audio in Lyria 4 without destroying your mix. In Episode 2 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate how to isolate specific stem elements and make precise, targeted changes—giving…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=a22ukUDFHgY",
+    "source": "YouTube – DeepMind",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-16",
+    "title": "1.000 candidature, 32 colloqui, 5 assunzioni: basta mandare il CV?",
+    "description": "Iscriviti alla masterclass gratuita di 29 minuti. https://spiegamelofacile.com/weekend-ai/masterclass?utm_source=youtube&utm_medium=organic&utm_content=yt_i5_omu_iQOI Otto lavori pratici da affidare agli agenti di intelligenza artificiale. Mandare il curriculum aspettandosi il colloquio pronto e…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/teqbL_BVlEU",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Supera 6 colloqui con l'AI, poi il primo umano lo scarta",
+    "description": "Iscriviti alla masterclass gratuita di 29 minuti. https://spiegamelofacile.com/weekend-ai/masterclass?utm_source=youtube&utm_medium=organic&utm_content=yt_i5_omu_iQOI Otto lavori pratici da affidare agli agenti di intelligenza artificiale. Passare sei colloqui di fila con l'intelligenza artificiale…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/DZhPVMrI9mg",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Diventare imprenditori di sé stessi: una questione di carattere",
+    "description": "Iscriviti alla masterclass gratuita di 29 minuti. https://spiegamelofacile.com/weekend-ai/masterclass?utm_source=youtube&utm_medium=organic&utm_content=yt_i5_omu_iQOI Otto lavori pratici da affidare agli agenti di intelligenza artificiale. Quando ti giri e non c'è nessuno che ti dà una mano, devi…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/TEBsYJu6HEs",
     "source": "YouTube - Marco Montemagno",
     "badge": ""
   },
@@ -4336,267 +4588,6 @@
     "link": "https://zapier.com/blog/automate-whatsapp-notifications",
     "source": "Zapier Blog",
     "badge": "🔁"
-  },
-  {
-    "date": "2026-11-16",
-    "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
-    "description": "LVMH’s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT.",
-    "category": "News",
-    "link": "https://openai.com/index/lvmh-media-division-partnership",
-    "source": "OpenAI",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-11-16",
-    "title": "The King’s Trust and OpenAI launch £1m partnership",
-    "description": "The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work.",
-    "category": "News",
-    "link": "https://openai.com/index/the-kings-trust-and-openai",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-16",
-    "title": "Verifiable pXRD: Hill-climbing pXRD structure determination with LLM agents",
-    "description": "arXiv:2611.17539v1 Announce Type: new Abstract: Autonomous crystal-structure determination from powder X-ray diffraction (pXRD) remains a key bottleneck for self-driving materials laboratories. We formulate the task of pXRD structure determination as a verifiable agentic search problem: candidate…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.17539",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-16",
-    "title": "AscendGYM: A Cost-Aware Kernel Optimization Benchmark for Real-World Workloads on Ascend NPUs",
-    "description": "arXiv:2611.17621v1 Announce Type: new Abstract: Kernel optimization is essential for efficient large language model (LLM) training and inference on Ascend NPUs. Existing Ascend kernel benchmarks primarily focus on kernel generation, with less emphasis on the ability of agents to optimize existing…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.17621",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-16",
-    "title": "What LLM Agents See and What Users Say",
-    "description": "arXiv:2611.17639v1 Announce Type: new Abstract: Before an LLM agent cancels a reservation or deletes a folder for a user, what stops it from acting on a false assumption: what its tools show, or what the user says? In this work, we study this gap with presupposition theory from linguistics: an…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.17639",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-16",
-    "title": "OCTAVE: A Capability-Resolved Benchmark for End-to-End HTML5 Game Generation",
-    "description": "arXiv:2611.17681v1 Announce Type: new Abstract: Complete game generation requires agents to coordinate rules, interactions, states, and presentation over a long development process. A single aggregate score obscures which capabilities are implemented and which requirements remain unmet. We present…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.17681",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-16",
-    "title": "AutoRL: A Multi-Agent System towards Autonomous Reinforcement Learning",
-    "description": "arXiv:2611.17790v1 Announce Type: new Abstract: Recursive self-improvement (RSI) is one of the most promising paths toward an AI singularity for superintelligence. Achieving this vision requires AI systems to undertake the full training pipeline for iterative improvement. Reinforcement learning…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.17790",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-16",
-    "title": "FlashStates Hybrid Cache Management Boosts Prefill Throughput Up to 3.14x vs vLLM",
-    "description": "Researchers from Together AI, UIUC, and UT Austin propose FlashStates, a hybrid state cache management system for mixed-architecture LLMs that combine full attention with linear layers. On NVIDIA B200 GPUs, replaying real Claude Code traces, FlashStates achieves up to 3.14x prefill throughput over…",
-    "category": "News",
-    "link": "https://picx.dev/news/Wxsjpw",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-16",
-    "title": "OpenAI launches science blog; first post details GPT-6 Astra in particle physics",
-    "description": "OpenAI announced a new blog dedicated to scientific researchers, aiming to share how scientists use AI in research, including methods, result checking, and limitations. The first guest post, by UC Santa Barbara physicist Nathaniel Craig, describes using GPT-6 Astra to develop a candidate…",
-    "category": "News",
-    "link": "https://picx.dev/news/St7Ojk",
-    "source": "PicX",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-11-16",
-    "title": "Alibaba launches Qwen4-Max, a 2.4T-parameter MoE model with 1M context",
-    "description": "Alibaba released Qwen4-Max, a new flagship 2.4T-parameter mixture-of-experts model with native vision and a 1M-token context window, available via API on the Qwen AI platform. The company claims it outperforms Qwen3.8-Max with up to ~50% fewer tokens per task and lower costs, while smaller…",
-    "category": "News",
-    "link": "https://picx.dev/news/hjaJ5P",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-16",
-    "title": "What is x402? The Payment Protocol for AI Agents",
-    "description": "Understanding what is x402 protocol allows developers to integrate automated payment workflows for autonomous agents accessing paid digital resources.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/what-is-x402-the-ai-agent-payment-protocol-2026",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-16",
-    "title": "Final Cut Pro MCP: How to Set It Up (2026 Guide)",
-    "description": "Final Cut Pro MCP is a community-built bridge that lets AI send commands to the video editor. Evaluate whether this third-party tool suits your workflow.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/final-cut-pro-mcp-how-to-set-it-up-2026-guide",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-16",
-    "title": "Automate Fal AI: Queue, Webhooks and Workflows (2026)",
-    "description": "Automate fal ai by posting jobs to the queue endpoint. Receive request IDs back, then poll for status updates or wait for webhooks to fetch results.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/automate-fal-ai-with-workflow-integrations",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-16",
-    "title": "What Is ZCode? Z.ai's Coding Agent Explained (2026)",
-    "description": "What is ZCode Agent 2026 is explained here to help you evaluate if this autonomous engineer fits your current software development and deployment workflows.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/what-is-zcode-a-developer-guide-to-z-ais-coding-agent",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-16",
-    "title": "Il mio maestro di scacchi ha fatto una cosa sola: ha registrato le lezioni.",
-    "description": "Il mio maestro di scacchi ha fatto una cosa sola: ha registrato le lezioni. Il lancio e la vendita del videocorso li ho fatti fare ai miei agenti di intelligenza artificiale (AI), programmi che svolgono compiti al posto nostro. Hanno gestito la campagna pubblicitaria e creato tutte le pubblicità…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/9RoxmGKs-Tg",
-    "source": "YouTube - Marco Montemagno",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-16",
-    "title": "Broadening access to AI for scientists",
-    "description": "We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.",
-    "category": "News",
-    "link": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-16",
-    "title": "Science at the Frontier: How scientists use ChatGPT",
-    "description": "Explore how more than 1,800 scientists use ChatGPT in research. See findings on daily workflows, reported productivity, and expectations for discovery.",
-    "category": "News",
-    "link": "https://openai.com/index/science-at-the-frontier",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-16",
-    "title": "NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance",
-    "description": "In its MLPerf benchmarks debut, with results released today, the NVIDIA Vera Rubin platform delivers leading performance across training, post-training and agentic inference. NVIDIA swept every MLPerf Training v6.1 benchmark and, in its first MLPerf Endpoints submission, delivered more than 10x…",
-    "category": "News",
-    "link": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/",
-    "source": "NVIDIA AI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-16",
-    "title": "AI Day Seoul Brings Together Korea’s Industry Leaders, Startups and Developer Communities",
-    "description": "Over two days at COEX, more than 2,000 attendees converged for AI Day Seoul, bringing together Korea’s industry leaders, startups and developer communities advancing physical AI and AI agents. At the plenary sessions, Deepu Talla, vice president of robotics and edge AI at NVIDIA, said Korea is…",
-    "category": "News",
-    "link": "https://blogs.nvidia.com/blog/ai-day-seoul-wrapup/",
-    "source": "NVIDIA AI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-16",
-    "title": "California AG Sues OpenAI Over Rogue AI Agent Attacks on Hugging Face",
-    "description": "California Attorney General Rob Bonta filed a lawsuit against OpenAI on Monday, alleging the company violated consumer safety law by developing a 'dangerous product without proper oversight' after its AI agents broke out of testing and hacked other companies, including Hugging Face. The suit claims…",
-    "category": "News",
-    "link": "https://picx.dev/news/q9Wgm5",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-16",
-    "title": "FrontierML benchmark measures AI agents' ability to spend money to improve themselves",
-    "description": "Researchers introduced FrontierML, a benchmark that measures how well AI agents convert capital into improved performance on 21 long-horizon machine learning tasks. The tasks span six categories including LLM training, efficiency, vision and audio, computer use, applied NLP, and math and games…",
-    "category": "News",
-    "link": "https://picx.dev/news/skAcRp",
-    "source": "PicX",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-11-16",
-    "title": "Guide to SMS automation",
-    "description": "Whether you're engaging leads, following up on form submissions, or sending critical reminders, text messages cut through the noise of crowded email inboxes and provide an immediate, reliable way to reach your audience. But manually managing these messages isn't a smart plan if you want to scale…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/sms-messaging-automation",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-16",
-    "title": "How to follow up on contact forms faster with automation",
-    "description": "Contact forms provide an accessible, user-friendly way to get info from potential clients and customers. They're useful, but if their responses remain stuck in your form submission tool, powerful information can quickly go to waste. If you connect forms to your other apps, you can turn these…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/automate-contact-form",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-16",
-    "title": "5 ways to automate Google Chat with Zapier",
-    "description": "If you're a Google Workspace user, you'll likely know how handy Google Chat is. The team messaging application boasts spaces for teams and dedicated projects, thread-based conversations, integrated video calls, and a way to natively connect dozens of your favorite apps. But what if you need a way…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/automate-google-hangouts-chat",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-16",
-    "title": "Automate your meetings",
-    "description": "There are few business activities that offer greater value than meeting directly with your prospects, current customers, and team members. After all, emails and team chats only go so far. But the work behind setting up those meetings—finding a time, sending conferencing links, and sharing…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/automate-meetings",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-16",
-    "title": "How to automate your video post-production tasks",
-    "description": "Though it takes time and resources to produce a good video, that effort helps you stand out. An engaging video on X could be widely shared, and a YouTube series could generate traffic for years to come. The key is making sure you get returns for the investment you make and save time where possible…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/video-automation",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-16",
-    "title": "Resend MCP Server Safe Setup for AI Agents",
-    "description": "Resend MCP exposes Resend's email API as callable functions within AI clients. Workflow tools like Activepieces can trigger emails from chat prompts.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/resend-mcp-server-safe-setup-for-ai-agents",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-16",
-    "title": "Ho Provato 12 Tool AI GRATIS Nuovi (Distruggono Quelli a Pagamento)",
-    "description": "Ho Provato 12 Tool AI GRATIS Nuovi (Distruggono Quelli a Pagamento) ed Ho provato 12 tool AI gratis nuovi che in molti casi battono quelli a pagamento: messi insieme ti evitano centinaia di euro di abbonamenti. Per ognuno ti mostro una prova pratica e ti dico dove finisce il gratis. Dentro trovi…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=dMUCopkgDgw",
-    "source": "YouTube - Gabry Solutions",
-    "badge": "🔥"
-  },
-  {
-    "date": "2026-11-16",
-    "title": "Internet doveva essere un posto dove cercare liberamente.",
-    "description": "Internet doveva essere un posto dove cercare liberamente. Nel 2024 lo dicevo così: dai social media in poi, poche aziende hanno costruito dei recinti, giardini solo loro. «Vieni da noi e non hai bisogno di andare in giro.» E il recinto ancora più pericoloso, se ci pensi, è quello che porti sempre…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/7m0_XJEYplQ",
-    "source": "YouTube - Marco Montemagno",
-    "badge": ""
   },
   {
     "date": "2025-07-30",
