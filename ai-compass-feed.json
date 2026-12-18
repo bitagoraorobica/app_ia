@@ -1,5 +1,86 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+    "description": "arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.27320",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "acumen: optimizing package-specific agentic skills",
+    "description": "arXiv:2612.27552v1 Announce Type: new Abstract: General-purpose coding agents can use written instructions (agent skills) to acquire package-specific knowledge without modifying model parameters. It remains unclear whether most available skills improve agent performance on relevant tasks or whether…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.27552",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Uncovering the Agentic Cost of Low-Rank Compression",
+    "description": "arXiv:2612.27611v1 Announce Type: new Abstract: Low-rank factorization reduces the per-call computation and memory required by large language model (LLM) agents, but its effects on agentic capabilities remain poorly understood. We introduce LACE to systematically evaluate how low-rank factorization…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.27611",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization",
+    "description": "arXiv:2612.27619v1 Announce Type: new Abstract: Multidisciplinary design optimization (MDO) applies numerical optimization to engineering design problems that involve multiple disciplines. MDO problems with moderate to large numbers of design variables are solved using gradient-based MDO workflows…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.27619",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents",
+    "description": "arXiv:2612.27692v1 Announce Type: new Abstract: Large language models (LLMs) have enabled automating end-to-end data-science pipelines, yet robust solutions still require aligning modeling choices with the data, the evaluation metrics, and task-specific challenges. Existing agents often lack…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.27692",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "What’s new for ChatGPT plugin developers",
+    "description": "Developers have built over 25,000 plugins for ChatGPT and Codex. In this video, Corey Ching from OpenAI walks through the latest updates to building, publishing, and growing your plugins. See how plugin extensions can access device capabilities like the camera and microphone, how to catch and…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=bu_S9DR5cjs",
+    "source": "YouTube – OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Agenti vocali AI: come funzionano e dove servono [Fausto Pagliara]",
+    "description": "#adv Crea il tuo assistente telefonico AI con yourang: https://yourang.ai/ Compra il mio corso base \"Crea un Agente AI con Claude Code\": https://www.raffaelegaito.com/claude-code-crea-agente-ai-corso-completo/?landing=true Compra il mio corso intermedio “Fai il passo successivo con Claude Code”…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=nmsBT_Mzttc",
+    "source": "YouTube – Raffaele Gaito",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Come ho fatto a debuggare quando è andato tutto giù?",
+    "description": "Iscriviti alla masterclass gratuita di 29 minuti. https://spiegamelofacile.com/weekend-ai/masterclass?utm_source=youtube&utm_medium=organic&utm_content=yt_FXD7mzYar08&utm_campaign=ai-business-mindset Otto lavori pratici da affidare agli agenti di intelligenza artificiale. Come ho fatto a debuggare…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/2-2sQtVmlJo",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Puoi iniziare una startup con poche risorse?",
+    "description": "Iscriviti alla masterclass gratuita di 29 minuti. https://spiegamelofacile.com/weekend-ai/masterclass?utm_source=youtube&utm_medium=organic&utm_content=yt_5qriJ0ofzNI&utm_campaign=ai-business-mindset Otto lavori pratici da affidare agli agenti di intelligenza artificiale. Quanto ti serve per…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/9xpVJK1GPZU",
+    "source": "YouTube - Marco Montemagno",
+    "badge": "⭐"
+  },
+  {
     "date": "2026-12-17",
     "title": "PerfectTed is making AI everyone’s advantage",
     "description": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
@@ -122,6 +203,96 @@
     "description": "Iscriviti alla masterclass gratuita di 29 minuti. https://spiegamelofacile.com/weekend-ai/masterclass?utm_source=youtube&utm_medium=organic&utm_content=yt_Thp3I6GEQlY Otto lavori pratici da affidare agli agenti di intelligenza artificiale. Sui social spiegare bene una mossa di scacchi fa cinque…",
     "category": "News",
     "link": "https://www.youtube.com/shorts/DOxvxwR50Sk",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Global post-election report",
+    "description": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+    "category": "News",
+    "link": "https://openai.com/index/global-post-election-report",
+    "source": "OpenAI",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Tsinghua Mathematician Claims GPT-6.3 Astra Helped Develop Classical Attack on Elliptic Curve Encryption",
+    "description": "Tsinghua University mathematician Kaiyi Zhang claims he used OpenAI's GPT-6.3 Astra to develop a classical, non-quantum algorithm that attacks elliptic curve encryption in just 10 hours. The algorithm is described as a theoretical approach to undermining the encryption that underpins modern digital…",
+    "category": "News",
+    "link": "https://picx.dev/news/h85gpH",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-17",
+    "title": "In 2026, partners chose n8n as the AI orchestration layer",
+    "description": "Enterprises don't adopt AI alone. Getting AI agents out of pilots and into core business operations takes a platform that connects to every system, and people who know how to design, govern and run workflows at scale. That is why we spent the last 18 months building an",
+    "category": "Automation",
+    "link": "https://blog.n8n.io/partner-ecosystem-2026/",
+    "source": "n8n Blog",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "MySQL MCP Server: Secure AI Agent Access (2026 Guide)",
+    "description": "MySQL MCP servers provide a secure bridge for LLMs to query relational data.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/mysql-mcp-server-secure-ai-agent-access-2026-guide",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "How CodeRabbit tested GPT-6.3 Astra on thousands of pull requests",
+    "description": "CodeRabbit replayed thousands of pull requests from open-source projects to see how well GPT-6.3 Astra could catch bugs that span multiple files. In early testing, Astra generated roughly 20% more code review comments than the previous generation of Astra and Sol, with fewer duplicates. CodeRabbit…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=OdtnEOckO10",
+    "source": "YouTube – OpenAI",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "A look back at AI in 2026 with Hannah Fry",
+    "description": "That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models reason and what a post-AGI world may look like. In this special year-in-review episode of Google DeepMind: The Podcast, Professor Hannah Fry…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+    "source": "YouTube – DeepMind",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Perché TUTTI Stanno Scaricando Meta Muse (ed È Gratis)?",
+    "description": "Perché TUTTI Stanno Scaricando Meta Muse (ed È Gratis)? Meta Muse è il nuovo agente di intelligenza artificiale di Meta ed è arrivato in Italia: si usa gratis, lo trovi anche su WhatsApp (è il pupazzetto comparso nella scheda Chat) e non si limita a rispondere, fa le cose al posto tuo. In tre…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=2JiSMNYPESc",
+    "source": "YouTube - Gabry Solutions",
+    "badge": "🔥"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Perché chiedere solo 120.000€ fa scappare gli investitori",
+    "description": "Iscriviti alla masterclass gratuita di 29 minuti. https://spiegamelofacile.com/weekend-ai/masterclass?utm_source=youtube&utm_medium=organic&utm_content=yt_lB95WDUm2B0 Otto lavori pratici da affidare agli agenti di intelligenza artificiale. Chiedere troppo poco a un investitore spesso gioca contro…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/Gr7WnBFSQc0",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Consulenza con l'intelligenza artificiale: perché serve esperienza",
+    "description": "Iscriviti alla masterclass gratuita di 29 minuti. https://spiegamelofacile.com/weekend-ai/masterclass?utm_source=youtube&utm_medium=organic&utm_content=yt_i5_omu_iQOI Otto lavori pratici da affidare agli agenti di intelligenza artificiale. Dire che oggi basta usare programmi di intelligenza…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/Fl_QzTLyipE",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-17",
+    "title": "A chi daresti le chiavi di casa? Popolarità contro reputazione",
+    "description": "Iscriviti alla masterclass gratuita di 29 minuti. https://spiegamelofacile.com/weekend-ai/masterclass?utm_source=youtube&utm_medium=organic&utm_content=yt_Thp3I6GEQlY Otto lavori pratici da affidare agli agenti di intelligenza artificiale. Popolarità e reputazione non sono la stessa cosa: la prova…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/T0gFEKLkw5E",
     "source": "YouTube - Marco Montemagno",
     "badge": ""
   },
@@ -4363,231 +4534,6 @@
     "link": "https://www.youtube.com/watch?v=jrFxEMO3xfk",
     "source": "YouTube - Marco Montemagno",
     "badge": "⭐"
-  },
-  {
-    "date": "2026-11-17",
-    "title": "Strengthening NATO and allied cyber defenses with AI",
-    "description": "How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.",
-    "category": "News",
-    "link": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-17",
-    "title": "Introducing OpenAI for Chile",
-    "description": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-    "category": "News",
-    "link": "https://openai.com/index/introducing-openai-for-chile",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-17",
-    "title": "Einsia AI's Visual Cipher Bench: Top GPT-6 Astra Scores 26.7%, Three Models Zero",
-    "description": "Einsia AI's Navers Lab released Visual Cipher Bench, a benchmark for long-horizon visual reasoning with 40 original puzzles and 67 black-and-white line drawings, where clues exist only in images and no feedback is given. Across 8 models and 3,480 attempts, the best configuration (GPT-6 Astra max)…",
-    "category": "News",
-    "link": "https://picx.dev/news/BUDd1f",
-    "source": "PicX",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-11-17",
-    "title": "Zoom Workflow: How to Set Up Automation (2026 Guide)",
-    "description": "Zoom Workflow is Zoom's no-code automation tool. It connects one trigger to one action inside your account, separate from meeting settings or external tools.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/zoom-workflow-how-to-set-up-automation-2026-guide",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-17",
-    "title": "Elicit Pricing 2026: Plans, Costs and Usage Limits",
-    "description": "Elicit pricing spans free and paid tiers for AI research assistance. See which plan fits your team's budget and research workflows.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/elicit-pricing-2026-plans-costs-and-usage-limits",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-17",
-    "title": "Picovoice Automation in 2026: Set Up Voice Workflows Step",
-    "description": "Picovoice automation processes voice input on-device and forwards it to webhooks for workflow triggers. You'll build a working system in under an hour.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/picovoice-automation-in-2026-set-up-voice-workflows-step",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-17",
-    "title": "Set Up Factory AI Automation in 2026 and Know Its Limits",
-    "description": "Factory AI automation uses agents to automate coding tasks in your repository.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/set-up-factory-ai-automation-in-2026-and-know-its-limits",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-17",
-    "title": "How Revolut’s lean teams take on bigger challenges with OpenAI",
-    "description": "What can one engineer build when a project looks like it needs a whole team? At Revolut, an engineer used Codex to build an internal code review service himself. Its designers used Codex to turn seven years of design documentation into a format AI could read in a single day. OpenAI also helps…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=ZIpm-0RczCk",
-    "source": "YouTube – OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-17",
-    "title": "Making marketing feel local across 40 markets | Revolut’s Kim Maniovich",
-    "description": "A campaign that works in one market can need a different approach in the next. Kim Maniovich, Global Head of Business Marketing at Revolut, shares how her team uses AI to understand local differences and tailor campaigns faster. She also explains why she asks her team to challenge an answer even…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=xkeXefmxArU",
-    "source": "YouTube – OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-17",
-    "title": "Faster fraud response for safer shopping | Revolut’s David Abitbol",
-    "description": "OpenAI helps Revolut’s financial crime team investigate flagged payments and respond faster to make shopping safer. David Abitbol, AI Lead at Revolut, explains how his team tests AI systems before putting them to work. He also shares how Codex gives engineers more time to weigh up different designs…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=-O0tMcyH4Wo",
-    "source": "YouTube – OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-17",
-    "title": "Making seven years of design documentation AI-readable in a day | Revolut’s Dmytro Pavlov",
-    "description": "Revolut’s designers had spent seven years documenting how their design system works. Senior Designer Dmytro Pavlov shares how his team used Codex to turn that material into a format AI could read in a single day. Along the way, they spotted gaps in their templates and made the guidance clearer for…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=hAASMPKkaXA",
-    "source": "YouTube – OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-17",
-    "title": "Introducing GPT-6.2 Astra and Sol",
-    "description": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.",
-    "category": "News",
-    "link": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-17",
-    "title": "OpenAI launches ChatGPT for Sales plugin with 30+ partner plugins",
-    "description": "OpenAI announced ChatGPT for Sales, a new plugin designed to assist with sales research, pitch preparation, and CRM updates. The release also includes over 30 new and expanded partner plugins within ChatGPT, aimed at streamlining deal progression.",
-    "category": "News",
-    "link": "https://picx.dev/news/6zTLNq",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-17",
-    "title": "Startup Calif says GPT-6 Cyber found Java RCE flaw 'Java4Shell'; Oracle patches",
-    "description": "Cybersecurity startup Calif reported that it used GPT-6 Cyber, an AI model, to uncover a remote code execution vulnerability in Java, dubbed 'Java4Shell'. Oracle has released a patch for the flaw, highlighting AI's potential to identify security holes in widely used software.",
-    "category": "News",
-    "link": "https://picx.dev/news/XmEdwy",
-    "source": "PicX",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-11-17",
-    "title": "MAI Code 2 and Code 2 Flash Models Released",
-    "description": "Hacker News threads discuss the release of MAI Code 2 and Code 2 Flash, two new coding-focused AI models. The discussion highlights their availability and potential impact on developer workflows.",
-    "category": "News",
-    "link": "https://picx.dev/news/Zrk9R2",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-17",
-    "title": "Microsoft unveils six AI models across coding, security, images, voice; MAI Code 2 claims 98% of GPT-6.1 Sol at 40% price",
-    "description": "Microsoft AI CEO Mustafa Suleyman announced six new AI models spanning coding, cybersecurity, images, and voice. The company claims its MAI Code 2 model achieves 98% of GPT-6.1 Sol's performance at 40% of the price, signaling progress in cost-efficient model development.",
-    "category": "News",
-    "link": "https://picx.dev/news/48cMUb",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-17",
-    "title": "CRM automation: A guide to automating your CRM with your AI agent and Zapier",
-    "description": "A customer relationship management tool (or CRM) is a critical hub for sales and marketing teams—but it's not just a place to store contact details. When used effectively, your CRM becomes a central command center for tracking relationships, managing pipelines, and coordinating touchpoints across…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/crm-automation",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-17",
-    "title": "Google Drive automation: Automate Google Drive from your AI agent with Zapier",
-    "description": "Remember rifling through old metal file cabinets filled to the brim with manila folders? Those cabinets required meticulous, organized systems—or else it would be impossible to find the documents you needed. We may have upgraded that file cabinet to Google Drive, but we still face that same…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/automate-google-drive",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-17",
-    "title": "Calendar automation: 5 ways to automate your calendar with your AI agent and Zapier",
-    "description": "My calendar basically dictates how I spend each and every moment of my work day. It helps me prioritize my tasks, prepare for meetings, and lets me know when I have downtime to get specific things done. But none of that is possible—or as streamlined—without the help of automation. From…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/connect-everything-calendar",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-17",
-    "title": "Facebook automation: 6 ways to streamline your Pages with your AI agent and Zapier",
-    "description": "Facebook Pages lets businesses promote their brand and start conversations with customers or prospects interested in learning more about their services. Your Facebook Page should be a central location where you share reviews, events, and anything else your audience might want to know. While setting…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/how-to-automate-your-business-facebook-page-for-easier-marketing",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-17",
-    "title": "Introducing ChatGPT for Sales",
-    "description": "Spend less time on busywork and more time selling with ChatGPT for Sales. The new Sales plugin and 30+ new and expanded partner plugins bring your customer context and sales tools together in ChatGPT. Prepare for calls, tailor proposals, and follow up faster with insights from the tools your team…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=pmOJIq7Ah00",
-    "source": "YouTube – OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-17",
-    "title": "GPT-6.2 Astra and GPT-6.2 Sol—Models built for the real world",
-    "description": "We’re introducing GPT‑6.2 Astra, our new frontier model for your hardest projects, and GPT‑6.2 Sol, our efficient, versatile model for everyday work. Both models deliver better results on demanding tasks with fewer output tokens, so you can get more done within your usage limits. For businesses and…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=C1zYX5jwqq4",
-    "source": "YouTube – OpenAI",
-    "badge": "🔥"
-  },
-  {
-    "date": "2026-11-17",
-    "title": "Se ti fai pagare a tempo, hai un limite di ore al giorno.",
-    "description": "Se ti fai pagare a tempo, hai un limite di ore al giorno. Le ore sono quelle lì. È un limite fisico: se stai male, quel giorno non incassi niente. Guardati in giro: chi si fa pagare in base al risultato che propone è una percentuale bassissima. Oggi, forse, con gli agenti di intelligenza…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/5JcmZ5WKTl4",
-    "source": "YouTube - Marco Montemagno",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-17",
-    "title": "How to integrate and automate Google Calendar with your AI agent and Zapier",
-    "description": "The first thing I do in the mornings before work is check my Google Calendar. It's my source of truth for whatever the day ahead holds, including team meetings, projects that need my attention, and even errands I need to fit in between. But even if you do use Google Calendar to organize your day…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/automate-google-calendar-with-zapier",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-17",
-    "title": "WhatsApp automation: Automate WhatsApp Notifications with your AI agent and Zapier",
-    "description": "Texting can be a great way to stay connected to your work on the go. You can talk to your team, your boss—maybe even your mom if you need a little encouragement. And with tools like WhatsApp, you can text across time zones and countries for free, which is a great perk if you have a distributed…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/automate-whatsapp-notifications",
-    "source": "Zapier Blog",
-    "badge": "🔁"
   },
   {
     "date": "2025-07-30",
