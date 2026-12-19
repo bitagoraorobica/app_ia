@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-19",
+    "title": "Le persone quando parlano al telefono con l'AI",
+    "description": "#adv Clip estratta dall'intervista fatta a Fausto Pagliara, founder di yourang AI, su What’s Next, il podcast su tecnologia e innovazione raccontati, con un tocco umano, da chi li vive ogni giorno. Guarda l'intervista completa: https://www.youtube.com/watch?v=nmsBT_Mzttc #short",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/51FLl4jGtCM",
+    "source": "YouTube – Raffaele Gaito",
+    "badge": ""
+  },
+  {
     "date": "2026-12-18",
     "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
     "description": "arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes…",
@@ -79,6 +88,186 @@
     "link": "https://www.youtube.com/shorts/9xpVJK1GPZU",
     "source": "YouTube - Marco Montemagno",
     "badge": "⭐"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "description": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "category": "News",
+    "link": "https://openai.com/index/human-oversight-of-ai-research",
+    "source": "OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-18",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "description": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "category": "News",
+    "link": "https://openai.com/index/how-we-built-intelligent-ui",
+    "source": "OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "category": "News",
+    "link": "https://openai.com/index/introducing-gpt-live-1-2",
+    "source": "OpenAI",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "description": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "category": "News",
+    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "source": "OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-18",
+    "title": "OpenAI launches Skydive voice control on Windows, opens trial to Plus and Business Standard",
+    "description": "OpenAI has made its Skydive voice control feature available on the ChatGPT desktop app for Windows, following its macOS launch earlier this week. The company is also temporarily allowing ChatGPT Plus and Business Standard subscribers to try Skydive for free for one hour per week until January 2…",
+    "category": "News",
+    "link": "https://picx.dev/news/7uZ0Qd",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-18",
+    "title": "OpenAI builds Kimi-K3 kernel for Etched chips in 28 hours, reaching 97% of performance ceiling",
+    "description": "OpenAI reports that its models can write inference kernels for unfamiliar chips, demonstrating this by building and optimizing a Kimi-K3 kernel for Etched hardware in 28 hours. The kernel reached 97% of its estimated performance ceiling, suggesting AI can accelerate kernel engineering for new…",
+    "category": "News",
+    "link": "https://picx.dev/news/a3MbsA",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-18",
+    "title": "AI benchmark audit finds flaws in all five examined; Epoch AI rates 12 of 19 as flawed",
+    "description": "A new audit and Epoch AI's ratings reveal widespread flaws in AI benchmarks that influence model selection and spending. Epoch AI rated 12 of 19 benchmarks as \"Flawed,\" and the audit found issues in all five benchmarks it examined. The findings caution against relying on benchmark scores to choose…",
+    "category": "News",
+    "link": "https://picx.dev/news/UiywGQ",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Google unveils Gemini Helium, matching Hydrogen's intelligence with 40% fewer output tokens",
+    "description": "Google released Gemini Helium, a new model for high-volume coding, document analysis, and subagent workflows. At the default thinking level, it matches Gemini 4 Hydrogen's top intelligence score while using over 40% fewer output tokens, and cuts coding costs by 20-30%. It is priced at $1.50 per 1M…",
+    "category": "News",
+    "link": "https://picx.dev/news/6sR3UG",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Robot Daily Exam benchmark tests LLM agents as embodied robots across 6 scenarios",
+    "description": "Researchers from Alibaba, Tencent, and UCAS released Robot Daily Exam (RDE), an open-source benchmark that places LLM agents as embodied robots in six daily-work scenarios (home, office, library, hospital, restaurant, supermarket) over ten days, with ten subtasks per day. Initial results for nine…",
+    "category": "News",
+    "link": "https://picx.dev/news/ssTnsI",
+    "source": "PicX",
+    "badge": "🔥"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "OpenAI Skydive: What it is and how to use it",
+    "description": "Despite my desperate pleas to friends to call me when they want to chat (hot take, I know), they all refuse. Everyone texts. Which makes even less sense when most of the texts are \"Sent with Siri.\" You're talking anyway, so just call me. But voice assistants get a lot more useful when you put them…",
+    "category": "Automation",
+    "link": "https://zapier.com/blog/openai-skydive",
+    "source": "Zapier Blog",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Zapier Enterprise: Hosted infrastructure for business automation",
+    "description": "Your best people are already building useful AI work. Every day, someone casually mentions they built an agent to automate this workflow or that, complete with skills that teach it how your team actually works—as if it's always been the done thing. It's exciting. But most of it lives on individual…",
+    "category": "Automation",
+    "link": "https://zapier.com/blog/zapier-enterprise-business-plan",
+    "source": "Zapier Blog",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "What’s new with GPT-6.3 Astra?",
+    "description": "GPT‑6.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and interprets sound and motion in video. GPT‑6.3 Astra is also better at designing interactive websites and coding advanced visualizations. We…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
+    "source": "YouTube – OpenAI",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "5 ChatGPT plugins from OpenAI’s one-day hackathon",
+    "description": "What would you build if your product could live inside ChatGPT? We brought founders and developers together at OpenAI HQ in San Francisco for the Built for ChatGPT Hackathon. By the end of the day, teams had submitted 82 projects. Meet five of the builders and see what they created 👇 🏆 AskMRI —…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=QPYTYjiotXQ",
+    "source": "YouTube – OpenAI",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "How GPT-6.3 Astra catches bugs across files",
+    "description": "A seemingly harmless change in one file can break something in another. CodeRabbit co-founder and CEO Harjot Gill shares how GPT-6.3 Astra handled one of the hardest parts of AI code review, spotting connections across files that other models often miss.",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/-R7LTOhCTrg",
+    "source": "YouTube – OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Meet Live Video in ChatGPT Voice",
+    "description": "ChatGPT can now see, listen, and speak all at the same time. With live video in ChatGPT Voice, powered by GPT-Live-1.2, you can show ChatGPT what’s around you, ask questions, and tell it when to chime in. Start a voice conversation in the ChatGPT app on iOS or Android, then tap the live video icon…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=WRarB-E3Yyw",
+    "source": "YouTube – OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-18",
+    "title": "GPT-Live 1.2 is here",
+    "description": "The API now supports live video input, so you can build voice agents that see, listen, and speak at the same time. Also now powering voice in ChatGPT and Codex.",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=gTyzGrtjL8Y",
+    "source": "YouTube – OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Fixing Science’s Review Bottleneck With Multi-Agent Verification | The Google Research Podcast",
+    "description": "As AI accelerates the volume of scientific papers and complex documents, the peer review process faces an unprecedented bottleneck. In this episode of the Google Research Podcast, host Sinéad Bovell sits down with Google Research scientist Rajesh Jayaram to explore Deep Review—a new model harness…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=BvZiQMHNfzc",
+    "source": "YouTube – Google Research",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Da Photoshop all'anestesista: chi stravolge tutto nei commenti",
+    "description": "Iscriviti alla masterclass gratuita di 29 minuti. https://spiegamelofacile.com/weekend-ai/masterclass?utm_source=youtube&utm_medium=organic&utm_content=yt_pTvA4SqwQm0 Otto lavori pratici da affidare agli agenti di intelligenza artificiale. Fai una domanda innocua su Photoshop e nei commenti…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/B8ZsDvxXDbI",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Non puoi fare l'imprenditore a metà tenendo il posto fisso",
+    "description": "Iscriviti alla masterclass gratuita di 29 minuti. https://spiegamelofacile.com/weekend-ai/masterclass?utm_source=youtube&utm_medium=organic&utm_content=yt_lB95WDUm2B0 Otto lavori pratici da affidare agli agenti di intelligenza artificiale. Prima ancora dei numeri, chi investe osserva quanto…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/PFVBE-XDqys",
+    "source": "YouTube - Marco Montemagno",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "La prima Tesla fu annunciata 18 mesi prima di esistere",
+    "description": "Iscriviti alla masterclass gratuita di 29 minuti. https://spiegamelofacile.com/weekend-ai/masterclass?utm_source=youtube&utm_medium=organic&utm_content=yt_lB95WDUm2B0 Otto lavori pratici da affidare agli agenti di intelligenza artificiale. La prima Tesla Roadster fu presentata al pubblico 18 mesi…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/C_GZfHlI9pI",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
   },
   {
     "date": "2026-12-17",
@@ -293,6 +482,15 @@
     "description": "Iscriviti alla masterclass gratuita di 29 minuti. https://spiegamelofacile.com/weekend-ai/masterclass?utm_source=youtube&utm_medium=organic&utm_content=yt_Thp3I6GEQlY Otto lavori pratici da affidare agli agenti di intelligenza artificiale. Popolarità e reputazione non sono la stessa cosa: la prova…",
     "category": "News",
     "link": "https://www.youtube.com/shorts/T0gFEKLkw5E",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-17",
+    "title": "300.000 visualizzazioni sono solo fiche di plastica",
+    "description": "Iscriviti alla masterclass gratuita di 29 minuti. https://spiegamelofacile.com/weekend-ai/masterclass?utm_source=youtube&utm_medium=organic&utm_content=yt_Thp3I6GEQlY Otto lavori pratici da affidare agli agenti di intelligenza artificiale. Fare 300.000 visualizzazioni fa sentire ricchi, ma sono…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/uZ_MVkbC4yE",
     "source": "YouTube - Marco Montemagno",
     "badge": ""
   },
@@ -4291,249 +4489,6 @@
     "link": "https://zapier.com/blog/automate-notion",
     "source": "Zapier Blog",
     "badge": "🔁"
-  },
-  {
-    "date": "2026-11-18",
-    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-    "description": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-    "category": "News",
-    "link": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-18",
-    "title": "NEBench R1: a Reasoning Benchmark for Evaluating Nuclear Domain Competence in Large Language Models",
-    "description": "arXiv:2611.21682v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly being explored for knowledge-intensive and safety-critical applications in nuclear engineering. However, existing nuclear-domain benchmarks provide limited content coverage or focus primarily on answer…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.21682",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-18",
-    "title": "Chain-of-Thought Controllability Can Reduce Chain-of-Thought Monitorability",
-    "description": "arXiv:2611.21799v1 Announce Type: new Abstract: Chain-of-thought (CoT) monitoring is a promising tool for detecting hidden goals, off-task behavior, and other failures in AI agents. One risk is that models could deliberately shape their reasoning to make it opaque to monitors. We stress-test this…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.21799",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-18",
-    "title": "Thinking Harder Doesn't Lead to Better Choices: Reasoning Effort Increases the Confidence but Not the Correctness of LLM Shopping Agents",
-    "description": "arXiv:2611.22033v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly deployed as autonomous shopping agents that process multimodal product listings (consisting of visual and text data) and recommend purchases on behalf of consumers. Naturally, one might assume that models…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.22033",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-18",
-    "title": "ATLAS-Finance: Benchmarking AI Agents in Realistic Banking Environments",
-    "description": "arXiv:2611.22085v1 Announce Type: new Abstract: Professional work involves under-specified assignments, where relevant information is spread across workplace applications and may conflict or change over time. To evaluate how well frontier agents can perform economically valuable work in such…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.22085",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-18",
-    "title": "RegimeCouncil: Paired-Evidence Routing For Memory Conflict Governance In LLM Agents",
-    "description": "arXiv:2611.22113v1 Announce Type: new Abstract: Language agents rely on long-term memory to personalize responses across extended interactions, yet stored facts quietly go stale as the world changes, and an agent often learns that using memory hurt only through delayed feedback after acting on an…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.22113",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-18",
-    "title": "OpenAI reportedly delays GPT-6.2 and GPT-6.5 over safety and alignment issues",
-    "description": "A leaked post and a tipster claim OpenAI is delaying GPT-6.2 and GPT-6.5 releases due to safety and alignment concerns, with delays lasting several weeks. The tipster notes OpenAI faces challenges turning over 10 trillion parameter pretraining results into usable products, and community discussion…",
-    "category": "News",
-    "link": "https://picx.dev/news/j6afh1",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-18",
-    "title": "How to automate Telegram with your AI agent and Zapier",
-    "description": "These days, more and more customers prefer to interact with businesses through messaging. If you've already invested in chat-based marketing and sales, you're probably familiar with Telegram, a popular cloud-based, encrypted instant messaging service. But don't write it off as just another platform…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/automate-telegram",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-18",
-    "title": "HubSpot Twilio Integration for SMS Workflows, No Code",
-    "description": "A HubSpot Twilio integration sends automated text messages triggered by customer events in your CRM. You can build one using a no-code automation platform.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/hubspot-twilio-integration-for-sms-workflows-no-code",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-18",
-    "title": "vidIQ MCP: Setup, Credits, Pricing (2026 Guide)",
-    "description": "VidIQ MCP gives Claude or ChatGPT access to YouTube analytics for research. It's a data lookup tool, not automation that takes actions on your behalf.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/vidiq-mcp-setup-credits-pricing-2026-guide",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-18",
-    "title": "Topaz Video AI MCP Server: Setup Guide (2026)",
-    "description": "Topaz Video AI MCP merges MCP protocol with Topaz's video tool. You'll understand what actually exists and whether it fits your workflow.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/topaz-video-ai-mcp-server-setup-guide-2026",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-18",
-    "title": "Agents API by Recall.ai: What It Is (2026 Guide)",
-    "description": "Agents API by Recall.ai automates workflow management for AI teams. See which capabilities were released and when.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/agents-api-by-recallai-what-it-is-2026-guide",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-18",
-    "title": "ChatGPT for Sales: Pricing and Integrations (2026)",
-    "description": "ChatGPT for sales works with automation scripts and platforms. Its usefulness hinges on integration with your existing tools.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/chatgpt-for-sales-pricing-and-integrations-2026",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-18",
-    "title": "Nel 2024 lo dicevo: vedremo tonnellate di agenzie.",
-    "description": "Nel 2024 lo dicevo: vedremo tonnellate di agenzie. Con l'intelligenza artificiale (AI) succederà quello che è successo con i social media: consulenti e un ecosistema intero per aiutare il piccolo, dal freelance alla piccola e media impresa, fino all'azienda gigante. È un'opportunità interessante…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/YHS54_Do1h8",
-    "source": "YouTube - Marco Montemagno",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-18",
-    "title": "The Silent Consensus",
-    "description": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
-    "category": "News",
-    "link": "https://openai.com/index/the-silent-consensus",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-18",
-    "title": "Research acceleration: The jagged frontier",
-    "description": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
-    "category": "News",
-    "link": "https://openai.com/index/research-acceleration-jagged-frontier",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-18",
-    "title": "Managing frontier AI risk: From training to deployment",
-    "description": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
-    "category": "News",
-    "link": "https://openai.com/index/managing-frontier-ai-risk",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-18",
-    "title": "Advancing chip design with OpenAI models",
-    "description": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
-    "category": "News",
-    "link": "https://openai.com/index/advancing-chip-design-with-our-models",
-    "source": "OpenAI",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-11-18",
-    "title": "OpenAI says models improved AMD GPU IP by up to 14% in PPA",
-    "description": "OpenAI reported that its models improved power, performance, and area (PPA) by up to 14% on AMD's flagship GPU IP, with some changes included in a design AMD sent for manufacturing. The company also used its models to optimize circuits in Jalapeño silicon and improve RISC-V core designs, showcasing…",
-    "category": "News",
-    "link": "https://picx.dev/news/k9aUTU",
-    "source": "PicX",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-11-18",
-    "title": "OpenAI details frontier AI risk management framework from training to deployment",
-    "description": "OpenAI published a blog post outlining its approach to managing frontier AI risks across the model lifecycle, from training through deployment. The framework covers model alignment, sandboxing, blocking safeguards, and monitoring to mitigate potential harms.",
-    "category": "News",
-    "link": "https://picx.dev/news/EE6pNJ",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-18",
-    "title": "How to build a secure automated system on Zapier",
-    "description": "At Zapier, we're big believers in automation. That's a given. But our platform goes beyond automating simple \"if this, then that\" work—you can build fully automated systems for your work. You can set these systems up from the AI tool you already use, or build them directly in Zapier, whichever you…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/how-to-build-automated-system-on-zapier",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-18",
-    "title": "How to orchestrate AI workflows in 4 steps with Zapier",
-    "description": "Growing up as a band kid, I would have considered it the height of achievement to someday conduct a symphonic orchestra. (What can I say—I was really cool and popular as a teenager.) As an adult tech writer (equally as cool), workflow orchestration is the next best thing. It's slightly less…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/ai-orchestration-workflows",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-18",
-    "title": "How to create AI agents",
-    "description": "Unfortunately for me and my appallingly long TBR list, they still haven't invented a way to hand off my entire workload to a robot so I can curl up on the couch with my Border Collie mix and binge fantasy novels instead. But AI agents are the closest thing to it. AI agents work autonomously to…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/how-to-create-ai-agents",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-18",
-    "title": "Introducing ChatGPT for Accounting",
-    "description": "ChatGPT for Accounting helps take the busywork out of your month-end close. Watch how ChatGPT finds completed jobs in your email and drafts QuickBooks invoices for your review, flagging anything unclear along the way. The Accounting plugin also helps you reconcile transactions, process invoices and…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=AhmCKHNqhB8",
-    "source": "YouTube – OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-18",
-    "title": "Behind the scenes with Genie 4",
-    "description": "Go behind the scenes of our recent Genie 4 film as we explore our most realistic and interactive world model yet. Instead of generating static video, Genie 4 simulates dynamic worlds in real time. Watch how our team used Genie 4 and Project Genie to turn text prompts into explorable environments in…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=pVc6KkjeCfU",
-    "source": "YouTube – DeepMind",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-18",
-    "title": "Introducing the new Project Genie, powered by Genie 4",
-    "description": "Step inside your imagination with Project Genie, now powered by Google DeepMind’s most realistic and interactive world model yet, Genie 4. Project Genie brings our most advanced world and multimodal models together with Gemini so you can turn ideas into explorable, shareable worlds right in your…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=EDp4IoAUsXY",
-    "source": "YouTube – DeepMind",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-18",
-    "title": "Vietare i Social Ai Minori? Ne Parlo Con L’AI",
-    "description": "🎁 Scopri cosa puoi delegare agli agenti AI nel tuo lavoro: https://spiegamelofacile.com/weekend-ai/masterclass Iscriviti gratis alla mia masterclass di 30 minuti e ricevi anche l’instant book di 52 pagine. Qui Monty e sul canale parlo di tecnologia, intelligenza artificiale, business…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=jrFxEMO3xfk",
-    "source": "YouTube - Marco Montemagno",
-    "badge": "⭐"
   },
   {
     "date": "2025-07-30",
