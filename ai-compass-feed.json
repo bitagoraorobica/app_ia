@@ -1,5 +1,77 @@
 [
   {
+    "date": "2026-12-21",
+    "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
+    "description": "arXiv:2612.29776v1 Announce Type: new Abstract: To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent to approve or block actions before execution. A design question is whether the gate…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.29776",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+    "description": "arXiv:2612.29781v1 Announce Type: new Abstract: Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.29781",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "DuoGate: Action and Context Control for Reliable Language Agents",
+    "description": "arXiv:2612.29806v1 Announce Type: new Abstract: LLM agents can report success without executing the actions a task requires. When runtime checks correct such failures, their explanations provide learning signals beyond the final task outcome. Using this feedback effectively requires deciding when…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.29806",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice",
+    "description": "arXiv:2612.29821v1 Announce Type: new Abstract: A financial agent can produce a plausible portfolio and still be unsafe to sign. We audit two distinct failure modes on 16 synthetic household-allocation tasks: sensitivity to the evaluator's portfolio benchmark and deference to provided tool-like…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.29821",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",
+    "description": "arXiv:2612.29823v1 Announce Type: new Abstract: Neurosymbolic AI brings together sound formal reasoning and fast neural-based machine learning to provide a methodology for AI design, development and deployment. Key advantages of this methodology are the principled design and formal verification of…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.29823",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Zapier MCP: What It Is, Setup and Pricing (2026)",
+    "description": "Zapier MCP is a hosted server enabling AI assistants to call Zapier actions from a single URL. See how the connection works and where the tool falls short.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/zapier-mcp-what-it-is-setup-and-pricing-2026",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "La nuova voce di ChatGPT funziona da paura",
+    "description": "#adv Ci vediamo a Maggio a AIWEEK? Usa il mio coupon GAITO20 quando compri i biglietti su https://aiweek.it/ e ottieni il 20% di sconto Compra il mio corso base \"Crea un Agente AI con Claude Code\": https://www.raffaelegaito.com/claude-code-crea-agente-ai-corso-completo/?landing=true Compra il mio…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=_ouqlsQ63s0",
+    "source": "YouTube – Raffaele Gaito",
+    "badge": "🔥"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Che libro di marketing leggere a 17 anni?",
+    "description": "Iscriviti alla masterclass gratuita di 29 minuti. https://spiegamelofacile.com/weekend-ai/masterclass?utm_source=youtube&utm_medium=organic&utm_content=yt_sIZHKc_Ck_w&utm_campaign=marketing Otto lavori pratici da affidare agli agenti di intelligenza artificiale. «Lavorability», di Montemagno!…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/AcLodrqAM8M",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
     "date": "2026-12-20",
     "title": "Claude Azure DevOps Integration: Setup Guide for 2026",
     "description": "Claude Azure DevOps integration needs an API key, access token, and automation account in a visual workflow. Then automate work-item processing.",
@@ -34,6 +106,51 @@
     "link": "https://www.youtube.com/shorts/vsshmz2C4TY",
     "source": "YouTube - Marco Montemagno",
     "badge": ""
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Grok's usage share in Grok Build drops from 39% to 19% as users pick Claude",
+    "description": "A report by The Information indicates that Grok's usage share in Grok Build, formerly Cursor, fell from approximately 39% in August to about 19% in November, as users increasingly chose Claude. The decline follows SpaceX's $60 billion purchase of Cursor in June, after which the startup frequently…",
+    "category": "News",
+    "link": "https://picx.dev/news/aSDunM",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-20",
+    "title": "MIT Researchers Prove Three-Body Problem PSPACE-Hard with GPT-6.2 Astra",
+    "description": "MIT researchers proved that the three-body problem is PSPACE-hard, meaning even roughly estimating the distance between two bodies is at least as hard as NP-complete problems. They encoded a logic problem into the masses, initial positions, and velocities of three bodies, using the gravitational…",
+    "category": "News",
+    "link": "https://picx.dev/news/67q6G7",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-20",
+    "title": "OpenAI claims proof of Birch and Swinnerton-Dyer conjecture",
+    "description": "OpenAI scientist Dan Roberts announced on X that the company has found a solution to the Birch and Swinnerton-Dyer conjecture, one of the seven Millennium Prize problems. The team published four preprints on GitHub, including an 896-page candidate proof and a Lean formalization, with the manuscript…",
+    "category": "News",
+    "link": "https://picx.dev/news/9LP6bb",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Stripe Square Integration: Compare and Connect (2026)",
+    "description": "Stripe Square integration has no built-in connector, so you'll need to assemble workflows using automation platforms to sync transactions between both apps.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/stripe-square-integration-compare-and-connect-2026",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-20",
+    "title": "10 Cose che ChatGPT Skydive Fa al Posto Tuo (la Sesta È FOLLE)",
+    "description": "ChatGPT Skydive È PAZZESCO (Tu Parli, Lui Usa il Computer) ChatGPT Skydive è la nuova funzione di OpenAI che usa il computer al posto tuo: tu parli o scrivi, lui guarda lo schermo, muove il mouse, apre i programmi e scrive, con centinaia di clic al minuto. Secondo OpenAI reagisce fino a 26 volte…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=auYCQcc2Dmo",
+    "source": "YouTube - Gabry Solutions",
+    "badge": "🔥"
   },
   {
     "date": "2026-12-19",
@@ -403,6 +520,24 @@
     "link": "https://picx.dev/news/oCfX2D",
     "source": "PicX",
     "badge": "⭐"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "OpenAI launches GPT-Live-1.2 with full-duplex video in ChatGPT and API",
+    "description": "OpenAI introduced GPT-Live-1.2, a voice model with native full-duplex video that can listen, speak, and see simultaneously. The model powers live video and screen sharing in ChatGPT Plus, Pro, Business, and Enterprise, and is also available in the OpenAI API, with voice support in Codex and calls…",
+    "category": "News",
+    "link": "https://picx.dev/news/eAKw3z",
+    "source": "PicX",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "OpenAI details Intelligent UI: Markdown, JSX, JavaScript with server-side compiler",
+    "description": "OpenAI published technical details of Intelligent UI in ChatGPT, a system combining Markdown, JSX, and JavaScript with a server-side compiler, client runtime, and platform-native renderers. According to The New Stack, this system has served all ChatGPT responses since October.",
+    "category": "News",
+    "link": "https://picx.dev/news/VnzdRJ",
+    "source": "PicX",
+    "badge": ""
   },
   {
     "date": "2026-12-17",
@@ -4190,150 +4325,6 @@
     "description": "Non sono un programmatore, faccio l'imprenditore da tanti anni. Potevo chiamare chi segue la parte tecnica dei miei progetti: troppo facile. Ho scritto un po' a un agente di intelligenza artificiale (AI), cioè un programma che svolge compiti al posto tuo, e in una mezz'oretta i problemi erano…",
     "category": "News",
     "link": "https://www.youtube.com/shorts/qGjzuUikfVo",
-    "source": "YouTube - Marco Montemagno",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-11-20",
-    "title": "BOS Summary: The First Token Matters",
-    "description": "arXiv:2611.23508v1 Announce Type: new Abstract: Large vision-language models (LVLMs) and language models (LLMs) often exhibit attention sinks, whereby particular positions, such as the beginning-of-sequence (BOS) token, receive a disproportionate share of attention. Under standard causal masking…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.23508",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-20",
-    "title": "ARISE: Practical Self-Evolving Memory for Accurate and Cost-Efficient Enterprise Agents",
-    "description": "arXiv:2611.23588v1 Announce Type: new Abstract: Enterprise LLM agents operate in dynamic environments where foundation models evolve rapidly, workflows update frequently, and deployments need to satisfy accuracy and cost requirements. We propose ARISE (Agent Refinement through Iterative…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.23588",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-20",
-    "title": "Modeling LLM Reasoning Dynamics with Structural Representations",
-    "description": "arXiv:2611.23749v1 Announce Type: new Abstract: Language-model reasoning alternates between sustained activities and local operations. We study how this temporal structure predicts continuation and the computation needed to analyze it. T/E/S combines text, local events, and spans of activity…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.23749",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-20",
-    "title": "Thinking Fast, Anywhere: One System-1 for the Decision Points of Any Agent Workflow",
-    "description": "arXiv:2611.23751v1 Announce Type: new Abstract: Autonomous LLM agents incur substantial cost and latency by invoking a large model (System-2) at every step, even when many intermediate actions choose among a small set of known candidates. Existing dual-system agents offload such decisions to a…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.23751",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-20",
-    "title": "RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop",
-    "description": "arXiv:2611.23855v1 Announce Type: new Abstract: Can AI agents design robots that work in the real world? We introduce RoboBuilder, a benchmark in which coding agents co-design a robot's hardware and program from standard parts, motors and a custom 3D-printed part, and every design that passes in…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.23855",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-20",
-    "title": "Shanghai AI Lab and partners release Sage S2.1 Flash technical report, 320B MoE model tops four agent benchmarks",
-    "description": "Shanghai AI Laboratory, together with Fudan University, CAS Institute of Software, Renmin University, and other institutions, released the technical report for Sage S2.1 Flash, a 320B-parameter mixture-of-experts model. The model achieves state-of-the-art results on four agent benchmarks and…",
-    "category": "News",
-    "link": "https://picx.dev/news/8e4kEO",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-20",
-    "title": "Pixtral Large 2502: Mistral Model Specs and Pricing",
-    "description": "Pixtral Large 2502 is Mistral's new multimodal model. Teams using Mistral for automations can now incorporate this updated version into their workflows.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/pixtral-large-2502-mistral-model-specs-and-pricing",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-20",
-    "title": "Connect Your Team’s Data to ChatGPT",
-    "description": "Connect the data tools your team already uses to ChatGPT. This walkthrough is for workspace admins: enable the Data plugin, choose how teammates can install it, and explore the setup for a Snowflake connection. You’ll also see how to add a custom plugin or MCP server and why connecting your team’s…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=oJIuz3AFfEQ",
-    "source": "YouTube – OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-20",
-    "title": "Codice di condotta AI: cos'è e a cosa serve alle imprese [Arturo Dell'Isola]",
-    "description": "#adv Scopri il codice di condotta AI a questo link: https://www.confcommercioperte.it/codice-di-condotta-ai/ Compra il mio corso base \"Crea un Agente AI con Claude Code\": https://www.raffaelegaito.com/claude-code-crea-agente-ai-corso-completo/?landing=true Compra il mio corso intermedio “Fai il…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=Wajam73Xyek",
-    "source": "YouTube – Raffaele Gaito",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-11-20",
-    "title": "Cognition in talks to raise $2B+ at $75B valuation, two months after $48B round",
-    "description": "Coding startup Cognition AI is reportedly in talks to raise $2 billion or more at a $75 billion valuation, according to Bloomberg sources. This comes just two months after a $2 billion round at a $48 billion valuation in September, bringing 2026 fundraising to over $3 billion so far.",
-    "category": "News",
-    "link": "https://picx.dev/news/YZ6UZx",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-20",
-    "title": "METR: AI R&D-Relevant Capabilities Improving Rapidly, Harder to Measure",
-    "description": "METR published an analysis of capability evaluations for public models up to Opus 5.5 and GPT-6 Astra, finding that AI R&D-relevant capabilities are improving rapidly and becoming harder to measure. The report highlights significant uncertainty about which capabilities are necessary for drastic…",
-    "category": "News",
-    "link": "https://picx.dev/news/2sKHk2",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-20",
-    "title": "4 ways to automate ChatGPT with Zapier MCP",
-    "description": "Lots of AI tools give you ways to take action in other apps, and I've tried a handful of them. The problem is they're almost always locked to one ecosystem, or they connect to just one app at a time, which defeats the purpose. I'd get something working, then hit a wall the moment I needed it to…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/automate-chatgpt-zapier-mcp",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-20",
-    "title": "4 ways to automate Granola with your AI agent and Zapier",
-    "description": "Granola does a great job of capturing your meeting. What happens next is on you: copying the notes into a doc, pasting the recap into Slack, typing the follow-ups into Asana, logging the call in HubSpot. When the meeting ends and the chat window closes, so does the help. Now you can automate…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/automate-granola",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-20",
-    "title": "How to automate Claude safely with Zapier MCP",
-    "description": "I've been playing this game at coffee shops where every time I overhear somebody say they're \"building with AI,\" I take a sip of my cold brew. Suffice it to say, I'm staying caffeinated (and staying up at night). Your IT admins may be losing sleep too, if everyone's handing AI tools like Claude…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/automate-claude-zapier-mcp",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-20",
-    "title": "4 ways to automate Plaud with Zapier",
-    "description": "Plaud records the conversation, whether it happened on Zoom or over coffee. What it can't do is decide where the notes go next. So transcripts pile up in the Plaud app, and the follow-ups everyone agreed to depend on someone remembering to copy them out. Now you can set up that handoff from the AI…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/automate-plaud",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-20",
-    "title": "Ma Che Caxxo Sta Succedendo?!",
-    "description": "🎁 Scopri cosa puoi delegare agli agenti AI nel tuo lavoro: https://spiegamelofacile.com/weekend-ai/masterclass Iscriviti gratis alla mia masterclass di 30 minuti e ricevi anche l’instant book di 52 pagine. Qui Monty e sul canale parlo di tecnologia, intelligenza artificiale, business…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=RLPHQHMhGms",
     "source": "YouTube - Marco Montemagno",
     "badge": "⭐"
   },
