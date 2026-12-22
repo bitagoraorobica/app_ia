@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-22",
+    "title": "Einsia AI's Navers Lab and 11 universities open-source ProgramBench Pro, a long-horizon black-box software replication benchmark; Claude Sonnet 5.5 tops at 69.1 but costs 15x more than GPT-6.1 Sol",
+    "description": "Einsia AI's Navers Lab, with 11 universities including Tsinghua, Peking, Renmin, Shanghai Jiao Tong, UIUC, and UCL, open-sourced ProgramBench Pro, a benchmark that tests coding agents' ability to replicate 37 mature open-source software packages from scratch in an offline black-box setting within 8…",
+    "category": "News",
+    "link": "https://picx.dev/news/uJ162v",
+    "source": "PicX",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Reflection releases Beam 2.0 Base, 839B-parameter MoE, weights restricted to Trusted Access Program",
+    "description": "Reflection AI, a New York City-based startup, released Beam 2.0 Base, an 839B-parameter mixture-of-experts model. Due to safety concerns, the model's weights are available only through its Trusted Access Program, and Reflection does not claim ownership over a customer's specialized derivative model.",
+    "category": "News",
+    "link": "https://picx.dev/news/xtGUoK",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Moonshot AI unveils Kimi K3.2 Flash, its first Flash model, with speed and cost focus",
+    "description": "Moonshot AI unveiled Kimi K3.2 Flash, its first Flash model, emphasizing greater speed, lower costs, and improved document processing, research, and video editing. Independent benchmark Artificial Analysis reports the model improves on K3.1 Pro in physics and coding, matching MiniMax-M4 in…",
+    "category": "News",
+    "link": "https://picx.dev/news/6MZY9j",
+    "source": "PicX",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "EtherWM 33B video model tops WorldOracle for minute-long robot world modeling",
+    "description": "Researchers introduced EtherWM, a 33B-parameter video model built on MiniMax-H3, capable of predicting 110 seconds of robot action outcomes from a first frame and action trajectory. On the WorldOracle benchmark (Dec 17, 2026), it achieved top scores of 81.79 (Core) and 74.40 (Long) on AgiBot G2…",
+    "category": "News",
+    "link": "https://picx.dev/news/jq6hR2",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Google Ads AI Agent: How to Set One Up (2026 Guide)",
+    "description": "A Google Ads AI agent reads your account and proposes changes. Choose between Google's built-in tools, an automation platform, or the API.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/google-ads-ai-agent-how-to-set-one-up-2026-guide",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Quando l'AI diventa un braccio destro",
+    "description": "#adv Clip estratta dall'intervista fatta a Fausto Pagliara, founder di yourang AI, su What’s Next, il podcast su tecnologia e innovazione raccontati, con un tocco umano, da chi li vive ogni giorno. Guarda l'intervista completa: https://www.youtube.com/watch?v=nmsBT_Mzttc&t=147s #short",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/vR6b2BOU6oo",
+    "source": "YouTube – Raffaele Gaito",
+    "badge": ""
+  },
+  {
     "date": "2026-12-21",
     "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
     "description": "arXiv:2612.29776v1 Announce Type: new Abstract: To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent to approve or block actions before execution. A design question is whether the gate…",
@@ -70,6 +124,141 @@
     "link": "https://www.youtube.com/shorts/AcLodrqAM8M",
     "source": "YouTube - Marco Montemagno",
     "badge": ""
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Introducing OpenAI Voyager",
+    "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "category": "News",
+    "link": "https://openai.com/index/voyager",
+    "source": "OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-21",
+    "title": "The next generation of game development",
+    "description": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+    "category": "News",
+    "link": "https://openai.com/index/next-generation-game-development",
+    "source": "OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "description": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "category": "News",
+    "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "source": "OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Learning Continually from Inference Compute",
+    "description": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a population of \\(N\\)…",
+    "category": "News",
+    "link": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+    "source": "Berkeley BAIR",
+    "badge": "🔥"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Anthropic: ~50% of AI R&D work reached Automation Level 4 in November",
+    "description": "Anthropic reported that about 50% of its AI R&D work reached Automation Level 4 in November, up from under 1% in February, where humans supervise while agents execute most tasks. The company shared data indicating humans increasingly act as managers of AI agents, with no area of its research fully…",
+    "category": "News",
+    "link": "https://picx.dev/news/HzOMls",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-21",
+    "title": "What is Google Antigravity? And how to use it",
+    "description": "As of late, my go-to work environments have been Google and Claude. Would I prefer to stick to one environment altogether? Yes. But up until recently, Google didn't have an easy way for someone with limited coding skills to handle some of the coding work Claude allowed me to do using plain…",
+    "category": "Automation",
+    "link": "https://zapier.com/blog/google-antigravity",
+    "source": "Zapier Blog",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "How to Build a Shopify Twitch Integration Without Code",
+    "description": "Shopify Twitch integration links your store to streams using automation. Build it yourself as a workflow in a no-code tool like Activepieces.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/how-to-build-a-shopify-twitch-integration-without-code",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "BigCommerce Stripe Integration Without Code in 2026",
+    "description": "BigCommerce Stripe integration connects either as a payment gateway processing checkout transactions or as a workflow automation responding to store events.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/bigcommerce-stripe-integration-without-code-in-2026",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Set Up a Notion Canva Integration Without Code (2026)",
+    "description": "A Notion Canva integration watches for events in one app and performs actions in the other. See which workflow tools enable this automation without code.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/set-up-a-notion-canva-integration-without-code-2026",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "How Qodo uses GPT-6 to improve AI code review",
+    "description": "Qodo reviews millions of pull requests a month. One way the team measures success is by tracking the share of flagged bugs developers act on. When the team moved from GPT-5.6 Sol to GPT-6 Sol, the share of flagged bugs that developers acted on rose by about 20%. In this Startup Spotlight, Qodo…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o",
+    "source": "YouTube – OpenAI",
+    "badge": "🔥"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "The future of game development",
+    "description": "Learn more about how we built two games in two weeks with GPT-Ada, the first model in OpenAI Voyager. We worked with filmmakers at Native Foreign and Amersia to turn footage and concept art from CRITTERZ into a playable 3D world while the film was still in production. We also built Bite Size Town…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
+    "source": "YouTube – OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-21",
+    "title": "How physicists are using GPT-Ada",
+    "description": "GPT-Ada is the first AI model available through OpenAI Voyager. In two new preprints, physicists describe how they used it to make progress on decades-old problems in cosmology and particle physics. Eva Silverstein and her collaborators explain how GPT-Ada helped them develop a simpler model of an…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=X4SyCMN4P8Y",
+    "source": "YouTube – OpenAI",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Introducing OpenAI Voyager",
+    "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results. We’ll work alongside partners to develop new capabilities across fields ranging from chip design and software…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=k6k-l4MAPCg",
+    "source": "YouTube – OpenAI",
+    "badge": "🔥"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Nano Banana 3 È Arrivato ed È GRATIS (L'ho Messo alla Prova)",
+    "description": "Nano Banana 3 È Arrivato ed È GRATIS (L'ho Messo alla Prova) Nano Banana 3 è il nuovo modello di Google per creare e modificare immagini con l'intelligenza artificiale, ed è gratis nell'app Gemini. L'ho messo alla prova su foto vere e l'ho sfidato alla cieca contro Nano Banana Pro e ChatGPT Images…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=3NICo_VCAQg",
+    "source": "YouTube - Gabry Solutions",
+    "badge": "🔥"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "7 Errori Da Evitare Se Costruisci Un'App Con L'AI",
+    "description": "Per provare il tool che abbiamo creato: https://spiegamelofacile.com/geo/ Utilizza il codice MONTY per avere uno sconto su Hostinger: ⁠https://www.hostinger.com/montystartup Per VPS Hostinger: ⁠https://www.hostinger.com/montyvps Questo video è supported by Hostinger ⁠#adv 🎁 Scopri cosa puoi…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=k_rFoeg9CX4",
+    "source": "YouTube - Marco Montemagno",
+    "badge": "⭐"
   },
   {
     "date": "2026-12-20",
@@ -4210,123 +4399,6 @@
     "link": "https://www.youtube.com/shorts/FN0BDyJbHQ0",
     "source": "YouTube - Marco Montemagno",
     "badge": ""
-  },
-  {
-    "date": "2026-11-21",
-    "title": "VideoMemBench benchmark tests long-video memory in multimodal LLMs; Claude Opus 5 scores 45.7",
-    "description": "Researchers from the University of Technology Sydney, Chinese University of Hong Kong, Hong Kong University of Science and Technology, and Zhejiang University introduced VideoMemBench, a benchmark evaluating whether multimodal large language models can remember and correctly use earlier information…",
-    "category": "News",
-    "link": "https://picx.dev/news/2etq4A",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-21",
-    "title": "Former DeepSeek V1 Author Unveils Open-Source Personal Agent Linger",
-    "description": "Tony Zhang, former DeepSeek V1 author and DeepSeek-VL project lead, publicly unveiled Linger, an open-source personal agent optimized for local LLM deployment on personal computers. Linger can operate existing web, email, and calendar tools without extra credentials, supports third-party models…",
-    "category": "News",
-    "link": "https://picx.dev/news/kz1uQf",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-21",
-    "title": "NYU and Anthropic researchers publish AI-aided Navier-Stokes blowup proof, claim to close OpenAI loophole",
-    "description": "NYU professor Tristan Buckmaster and Anthropic employee Levent Alpöge published an AI-aided proof of Navier-Stokes blowup, claiming it closes a loophole in OpenAI's earlier solution. The work comes two months after OpenAI's initial result.",
-    "category": "News",
-    "link": "https://picx.dev/news/SRu9gJ",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-21",
-    "title": "Hume AI Automation: How to Trigger Workflows by Emotion",
-    "description": "Hume AI automation allows developers to connect emotional analysis directly to backend processes for more responsive, sentiment-aware applications.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/hume-ai-automation-how-to-trigger-workflows-by-emotion",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-21",
-    "title": "Magnific AI MCP: Image Upscaling and Enhancement Guide",
-    "description": "Magnific AI MCP enables direct integration of image upscaling tools into your development environment. You can automate high-resolution workflows.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/magnific-ai-mcp-image-upscaling-and-enhancement-guide",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-21",
-    "title": "Magnific AI Automation (2026 Guide)",
-    "description": "Magnific AI automation enables developers to integrate high-resolution upscaling into existing production pipelines for batch image processing.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/magnific-ai-automation-2026-guide",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-21",
-    "title": "Scribe v3 MCP Explained: Benchmarks, Pricing, and Specs",
-    "description": "Scribe v3 MCP provides an integration bridge for AI agents to retrieve and execute automated process documentation directly within their workflows.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/scribe-v3-mcp-explained-benchmarks-pricing-and-specs",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-21",
-    "title": "JetBrains Junie Workflow: How the AI Coding Agent Works",
-    "description": "JetBrains Junie workflow configuration allows developers to automate complex multi-file refactoring tasks and manage project-wide code changes efficiently.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/jetbrains-junie-workflow-how-the-ai-coding-agent-works",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-21",
-    "title": "Nelle imprese l’AI accelera ma non sostituisce",
-    "description": "#adv Clip estratta dall'intervista fatta ad Arturo Dell'Isola, avvocato e Vicepresidente di ASSEPRIM, su What’s Next, il podcast su tecnologia e innovazione raccontati, con un tocco umano, da chi li vive ogni giorno. Guarda l'intervista completa: https://www.youtube.com/watch?v=Wajam73Xyek #short",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/SKQP_iFO9oc",
-    "source": "YouTube – Raffaele Gaito",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-21",
-    "title": "Sai descrivere per bene quello che hai in testa?",
-    "description": "Sai descrivere per bene quello che hai in testa? Appena inizi a usare gli agenti di intelligenza artificiale (AI), cioè programmi che svolgono compiti al posto tuo, il problema è questo. Se non lo sai fare, sei solo un capo che dà istruzioni molto confuse. E loro creano un sacco di confusione alla…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/0TNrQ8P4-TE",
-    "source": "YouTube - Marco Montemagno",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-21",
-    "title": "Amazon nears $7.5B deal to acquire AI startup Decart",
-    "description": "According to Financial Times sources, Amazon is in advanced talks to acquire AI startup Decart for approximately $7.5 billion, with a deal potentially finalized as early as next week. The acquisition would bolster AWS's position in the race for computing power against Nvidia.",
-    "category": "News",
-    "link": "https://picx.dev/news/DnoLOl",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-21",
-    "title": "MachinePulse AI open-sources Karpo Decision 31B and browser agent framework",
-    "description": "MachinePulse AI has open-sourced Karpo Decision 31B, a decision model for high-frequency, low-latency agent reasoning, along with its browser operation framework. In the Decision Index benchmark, the model scored 73.9 Full, ranking first among 300 models, and outperformed Gemini 3.5 Flash in a…",
-    "category": "News",
-    "link": "https://picx.dev/news/vazTM1",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-21",
-    "title": "Non sono un programmatore, faccio l'imprenditore da tanti anni.",
-    "description": "Non sono un programmatore, faccio l'imprenditore da tanti anni. Potevo chiamare chi segue la parte tecnica dei miei progetti: troppo facile. Ho scritto un po' a un agente di intelligenza artificiale (AI), cioè un programma che svolge compiti al posto tuo, e in una mezz'oretta i problemi erano…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/qGjzuUikfVo",
-    "source": "YouTube - Marco Montemagno",
-    "badge": "⭐"
   },
   {
     "date": "2025-07-30",
