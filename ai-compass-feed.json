@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-23",
+    "title": "Physical Intelligence co-founder Sergey Levine discusses real-world robot learning in podcast",
+    "description": "In a Dwarkesh Podcast interview, Physical Intelligence co-founder Sergey Levine discussed the importance of robots learning from real-world outcomes rather than solely from simulations, and touched on continual learning. Levine, also a UC Berkeley professor, highlighted this as a key and often…",
+    "category": "News",
+    "link": "https://picx.dev/news/GGqPSP",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Cloudflare removes statement from Responsible AI page about not training LLMs on customer data",
+    "description": "Cloudflare's Responsible AI page previously stated that the company does not train large language models (LLMs) itself, assuring customers their data would not be used for such training. As of December 15, 2026, that sentence has been removed from the page, according to archived snapshots. The…",
+    "category": "News",
+    "link": "https://picx.dev/news/meudGW",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Mistral AI API: Setup, Pricing and Models (2026 Guide)",
+    "description": "Mistral AI API access starts with creating a key in your console account. You can then call it from code or workflow tools like Activepieces.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/mistral-ai-api-setup-pricing-and-models-2026-guide",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "L'AI che risponde di notte al posto loro ha cambiato tutto",
+    "description": "#adv Clip estratta dall'intervista fatta a Fausto Pagliara, founder di yourang AI, su What’s Next, il podcast su tecnologia e innovazione raccontati, con un tocco umano, da chi li vive ogni giorno. Guarda l'intervista completa: https://www.youtube.com/watch?v=nmsBT_Mzttc&t=147s #short",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/4vD8Z1k8H80",
+    "source": "YouTube – Raffaele Gaito",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Skydive insieme a Claude Code è INCREDIBILE",
+    "description": "Compra il mio corso base \"Crea un Agente AI con Claude Code\": https://www.raffaelegaito.com/claude-code-crea-agente-ai-corso-completo/?landing=true Compra il mio corso intermedio “Fai il passo successivo con Claude Code”…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=gE-jVD2av9A",
+    "source": "YouTube – Raffaele Gaito",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Nessuno Si Rende Conto Del Casino Che Sta Per Succedere",
+    "description": "🎁 Scopri cosa puoi delegare agli agenti AI nel tuo lavoro: https://spiegamelofacile.com/weekend-ai/masterclass Iscriviti gratis alla mia masterclass di 30 minuti e ricevi anche l’instant book di 52 pagine. Qui Monty e sul canale parlo di tecnologia, intelligenza artificiale, business…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=XlSXxoNlkho",
+    "source": "YouTube - Marco Montemagno",
+    "badge": "⭐"
+  },
+  {
     "date": "2026-12-22",
     "title": "Einsia AI's Navers Lab and 11 universities open-source ProgramBench Pro, a long-horizon black-box software replication benchmark; Claude Sonnet 5.5 tops at 69.1 but costs 15x more than GPT-6.1 Sol",
     "description": "Einsia AI's Navers Lab, with 11 universities including Tsinghua, Peking, Renmin, Shanghai Jiao Tong, UIUC, and UCL, open-sourced ProgramBench Pro, a benchmark that tests coding agents' ability to replicate 37 mature open-source software packages from scratch in an offline black-box setting within 8…",
@@ -51,6 +105,105 @@
     "category": "News",
     "link": "https://www.youtube.com/shorts/vR6b2BOU6oo",
     "source": "YouTube – Raffaele Gaito",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-22",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "category": "News",
+    "link": "https://openai.com/index/chatgpt-financial-services-updates",
+    "source": "OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Opening an OpenAI Office in Canada",
+    "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "category": "News",
+    "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "source": "OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐",
+    "description": "",
+    "category": "News",
+    "link": "https://tldr.tech/ai/2026-12-22",
+    "source": "TLDR AI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-22",
+    "title": "OpenAI mandates safety cases for inference research after Hugging Face incident",
+    "description": "OpenAI announced that, following the Hugging Face incident, all research jobs involving inference now require an approved safety case, enforced via its Control Room system. The policy applies to novel research workloads and marks a shift toward stricter internal oversight of AI research operations.",
+    "category": "News",
+    "link": "https://picx.dev/news/vxO7ve",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Google's Gemini Returns to Frontier-Level Performance",
+    "description": "A Hacker News discussion highlights that Google's Gemini model has regained frontier-level performance, according to community reports. The post suggests the model now competes with leading AI systems, though specific benchmarks or versions were not detailed in the discussion.",
+    "category": "News",
+    "link": "https://picx.dev/news/jfLXfb",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Berkeley Professor Uses ChatGPT Astra to Beat PhD Student to arXiv",
+    "description": "A Berkeley mathematics PhD student claims a same-department professor used ChatGPT Astra over a weekend to complete a proof she had spent over a year developing, submitting to arXiv about 19 hours before her. The incident, publicized by Caltech professor Lior Pachter, has sparked debate over…",
+    "category": "News",
+    "link": "https://picx.dev/news/J1wUtO",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Salesforce AI Agent Setup in Agentforce Builder (2026)",
+    "description": "Salesforce AI agents automate tasks through Agentforce in your organization. Understand what they do and determine whether to build one for your workflows.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/salesforce-ai-agent-setup-in-agentforce-builder-2026",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
+    "description": "Andoni Tsougarakis, Head of GTM Strategy at Hebbia, shares how his team tests AI agents that help deal teams work across financial filings, credit agreements, and data rooms. On the financial analysis tasks Hebbia tested, GPT-6.3 Astra reached the same answers in about five steps, compared with…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=LTjFyjJPhA0",
+    "source": "YouTube – OpenAI",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "What's new in ChatGPT for Financial Services",
+    "description": "The next generation of ChatGPT for Financial Services is here, powered by GPT-6.3 Astra. With stronger financial reasoning, more precise search, and expanded financial data, investment teams can discover opportunities, understand what’s driving performance, and bring their analysis into Excel and…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
+    "source": "YouTube – OpenAI",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "What happens when writing code gets easy?",
+    "description": "Before ChatGPT launched, the founders of Qodo were already asking what would happen when AI wrote most of our software. Co-founder and CPO Dedy Kredo shares why they bet on code quality becoming one of the biggest challenges in software development.",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/XBz1yGo2NH4",
+    "source": "YouTube – OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Se puoi costruire tutto con l'AI, scegli cosa evitare",
+    "description": "Iscriviti alla masterclass gratuita di 29 minuti. https://spiegamelofacile.com/weekend-ai/masterclass?utm_source=youtube&utm_medium=organic&utm_content=yt_k_rFoeg9CX4 Otto lavori pratici da affidare agli agenti di intelligenza artificiale. Quando gli agenti AI ti permettono di aggiungere mille…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/3ajhGQYory8",
+    "source": "YouTube - Marco Montemagno",
     "badge": ""
   },
   {
@@ -4291,114 +4444,6 @@
     "link": "https://zapier.com/blog/automate-ai-images",
     "source": "Zapier Blog",
     "badge": "🔁"
-  },
-  {
-    "date": "2026-11-22",
-    "title": "Magnific AI Pricing 2026: Plans and Credit Costs",
-    "description": "Magnific AI pricing differences come down to monthly credit allowance, not plan cost. Find which of the four plans matches your upscaling workflow.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/magnific-ai-pricing-2026-plans-and-credit-costs",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-22",
-    "title": "How to Run Inkling 2 Mini Locally for AI Workflows",
-    "description": "Inkling 2 Mini workflow setup requires specific configuration limits—skip one and the model fails. Identify the critical parameters to get it working.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/how-to-run-inkling-2-mini-locally-for-ai-workflows",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-22",
-    "title": "Set Up a Workday Slack Integration Without Code",
-    "description": "Workday Slack integration sends messages to channels when system events occur. Build these trigger workflows using no-code automation tools.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/set-up-a-workday-slack-integration-without-code",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-22",
-    "title": "Jina AI Workflow: How to Connect and Chain the APIs",
-    "description": "Jina AI workflow chains separate API endpoints for Search, Reader, and Embeddings. You'll see which endpoints to combine to create a working integration.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/how-to-use-jina-ai-in-a-workflow-with-one-api-key",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-22",
-    "title": "Chi subisce un danno da intelligenza artificiale ha diritto a un risarcimento",
-    "description": "#adv Clip estratta dall'intervista fatta ad Arturo Dell'Isola, avvocato e Vicepresidente di ASSEPRIM, su What’s Next, il podcast su tecnologia e innovazione raccontati, con un tocco umano, da chi li vive ogni giorno. Guarda l'intervista completa: https://www.youtube.com/watch?v=Wajam73Xyek #short",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/Ou1LgAGTi9E",
-    "source": "YouTube – Raffaele Gaito",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-22",
-    "title": "Licenziarsi Per Fare L’Imprenditore? Ecco Come",
-    "description": "🎁 Scopri cosa puoi delegare agli agenti AI nel tuo lavoro: https://spiegamelofacile.com/weekend-ai/masterclass Iscriviti gratis alla mia masterclass di 30 minuti e ricevi anche l’instant book di 52 pagine. Qui Monty e sul canale parlo di tecnologia, intelligenza artificiale, business…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=lB95WDUm2B0",
-    "source": "YouTube - Marco Montemagno",
-    "badge": "🔥"
-  },
-  {
-    "date": "2026-11-22",
-    "title": "La domanda giusta non è «l'intelligenza artificiale mi ruberà il lavoro?».",
-    "description": "La domanda giusta non è «l'intelligenza artificiale mi ruberà il lavoro?». La domanda giusta è: mi ruberà le scuse e mi lascerà nudo davanti al fatto che non ho nessuna idea e nessuna strategia? Se fai l'imprenditore lo sai già: tu hai la visione, i collaboratori mettono a terra le idee. Adesso…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/N3xtZ6IOPJ0",
-    "source": "YouTube - Marco Montemagno",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-11-22",
-    "title": "La scrittura passa dai contenuti al brand. Le regole cambiano.",
-    "description": "La scrittura passa dai contenuti al brand. Le regole cambiano. Perché scrivere con l'intelligenza artificiale (AI) cambia le regole del gioco? Secondo me passeremo sempre di più dall'idea di chi scrive contenuti all'idea di brand. Sembra strano, ma pensa a una grande azienda: nessuno si aspetta che…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/ExQHNT2JImA",
-    "source": "YouTube - Marco Montemagno",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-22",
-    "title": "Un agente sul tuo computer ne ha il controllo totale.",
-    "description": "Un agente sul tuo computer ne ha il controllo totale. Un agente è un programma di intelligenza artificiale (AI) che svolge compiti da solo, sul tuo computer. Se va fuori di testa, magari prende le tue foto e le spalma su internet. Esempi più seri: le cose della banca, le cose private, i documenti…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/P6yEpCpA0rg",
-    "source": "YouTube - Marco Montemagno",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-22",
-    "title": "Come il #1 al Mondo Usa DAVVERO I'AI (Senza Codice)",
-    "description": "Come usa DAVVERO l'AI un cofondatore di OpenAI? Andrej Karpathy, ex capo dell'intelligenza artificiale di Tesla e oggi in Anthropic, ha raccontato più volte come usa l'AI: ho messo in fila le sue 10 abitudini. Nessuna richiede di saper programmare e puoi copiarle da stasera. Dentro trovi perché non…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=qPBhWyy8u7o",
-    "source": "YouTube - Gabry Solutions",
-    "badge": "🔥"
-  },
-  {
-    "date": "2026-11-22",
-    "title": "Dai all'intelligenza artificiale (AI) la tua stella polare.",
-    "description": "Dai all'intelligenza artificiale (AI) la tua stella polare. Una missione chiara. Ognuno ha la sua: la mia, chissà, è diventare gran maestro di scacchi. Con la stella polare ogni decisione si confronta con l'obiettivo. Mi sto avvicinando, sì o no? Cosa posso fare oggi per avvicinarmi più…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/aG5SKAxNOik",
-    "source": "YouTube - Marco Montemagno",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-22",
-    "title": "Siamo molto più imperfetti di quello che pretendiamo di essere.",
-    "description": "Siamo molto più imperfetti di quello che pretendiamo di essere. Per questo, secondo me, le teorie sull'intelligenza artificiale (AI) che può o non può sostituire il lavoratore sono sbagliate: la paragonano al lavoratore ideale, non al lavoratore medio. L'asticella da superare non è alta e non è…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/FN0BDyJbHQ0",
-    "source": "YouTube - Marco Montemagno",
-    "badge": ""
   },
   {
     "date": "2025-07-30",
