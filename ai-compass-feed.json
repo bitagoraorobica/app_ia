@@ -1,5 +1,77 @@
 [
   {
+    "date": "2026-12-24",
+    "title": "OpenAI releases GPT-6.3 Astra and Skydive; open-source LLaVA-OneVision-2.5 combines efficient video understanding with fast reaction",
+    "description": "In mid-December, OpenAI released GPT-6.3 Astra, a vision model that cuts per-question cost on the LVBench benchmark from $5.11 to $0.26 while slightly improving accuracy, and Skydive, a ChatGPT desktop feature that processes the entire desktop as real-time video and completes clicks 17 to 26 times…",
+    "category": "News",
+    "link": "https://picx.dev/news/171shU",
+    "source": "PicX",
+    "badge": "🔥"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "China AI data firm's expert network finds top LLM pass rate only 12.4% on professional tasks",
+    "description": "Chinese AI training data startup 智能知识 (Zhineng Zhishi) built an expert network of 100,000 professionals to evaluate large models on real-world tasks, revealing a stark gap between benchmark scores and practical performance. In a financial valuation test with 49 scoring criteria, the best-performing…",
+    "category": "News",
+    "link": "https://picx.dev/news/JFThAR",
+    "source": "PicX",
+    "badge": "🔥"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Google Drive Integration: 3 Ways to Set It Up (2026)",
+    "description": "Google Drive integration has three paths: marketplace apps for simple workflows, automation platforms for cross-tool needs, or the Drive API for custom work.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/google-drive-integration-3-ways-to-set-it-up-2026",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "How to Set Up a Docusign Integration in 2026",
+    "description": "Docusign integration has three routes: start with the App Center connector, then use an automation platform for complex workflows, or build with the REST API.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/how-to-set-up-a-docusign-integration-in-2026",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Fathom Alternatives: 4 Best AI Notetakers (2026)",
+    "description": "Compare fathom alternatives to find which one solves your specific constraint—pricing, integrations, or workflows.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/fathom-alternatives-4-best-ai-notetakers-2026",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Le piramidi decisionali non sono pronte per l’AI agentica.",
+    "description": "Le piramidi decisionali non sono pronte per l’AI agentica. Se per dire “ok” a un agente che può lavorare tutta la notte servono 14 giorni di approvazioni tra capi, budget e sedi centrali, il collo di bottiglia non è la tecnologia: è la governance. È come guidare una Ferrari in seconda in mezzo al…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/YKwOpwIHA6s",
+    "source": "YouTube – Raffaele Gaito",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-24",
+    "title": "L'AI ha ufficialmente ucc*so la privacy",
+    "description": "Compra il mio corso base \"Crea un Agente AI con Claude Code\": https://www.raffaelegaito.com/claude-code-crea-agente-ai-corso-completo/?landing=true Compra il mio corso intermedio “Fai il passo successivo con Claude Code”…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=JIuzd9vgDMQ",
+    "source": "YouTube – Raffaele Gaito",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Paghiamo 20 euro per gli scarti mentre tengono il futuro chiuso",
+    "description": "Iscriviti alla masterclass gratuita di 29 minuti. https://spiegamelofacile.com/weekend-ai/masterclass?utm_source=youtube&utm_medium=organic&utm_content=yt_XlSXxoNlkho Otto lavori pratici da affidare agli agenti di intelligenza artificiale. Per 20 euro al mese ci lasciano gli scarti per fare i…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/-sIZpNaO5Ts",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
     "date": "2026-12-23",
     "title": "Physical Intelligence co-founder Sergey Levine discusses real-world robot learning in podcast",
     "description": "In a Dwarkesh Podcast interview, Physical Intelligence co-founder Sergey Levine discussed the importance of robots learning from real-world outcomes rather than solely from simulations, and touched on continual learning. Levine, also a UC Berkeley professor, highlighted this as a key and often…",
@@ -52,6 +124,60 @@
     "link": "https://www.youtube.com/watch?v=XlSXxoNlkho",
     "source": "YouTube - Marco Montemagno",
     "badge": "⭐"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "A Sonnet for Another Machine",
+    "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "category": "News",
+    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "source": "OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Sam Altman Proposes Federal AI Agency, Urges Limits on AI Capability",
+    "description": "OpenAI CEO Sam Altman publicly proposed a new federal agency for AI safety, arguing that AI models are now smarter than humans in some important ways and require federal government attention. He outlined principles including focusing on a 'handful of companies' and limiting 'how smart AI can be…",
+    "category": "News",
+    "link": "https://picx.dev/news/K0PCFj",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Freshservice AI Agent: How to Set Up Freddy AI (2026)",
+    "description": "Freshservice AI agent setup uses these configuration steps. After completing them, you'll deploy automation for support tickets and responses.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/freshservice-ai-agent-how-to-set-up-freddy-ai-2026",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "How to Set Up a Clay AI Agent With Claygent",
+    "description": "Clay AI Agent Claygent automates data gathering from web sources. You'll know how to set it up and run your first research workflow end-to-end.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/how-to-set-up-a-clay-ai-agent-with-claygent",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "What did you ship in 2026 that you’re most proud of?",
+    "description": "We passed the mic around our holiday party in San Francisco and asked four builders to brag a little. 🍕 Palona AI built a voice agent that answers calls for Chicago pizza chain Giordano’s. 💻 Theorem verified over 100 open-source projects for memory safety. 🌎 Accordance expanded its tax library to…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/HW7Z91FmVYU",
+    "source": "YouTube – OpenAI",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-23",
+    "title": "24 Superpoteri di ChatGPT che il 99% NON Conosce (Quasi Tutti Gratis)",
+    "description": "24 superpoteri di ChatGPT che il 99% NON conosce, quasi tutti gratis: i trucchi di ChatGPT da usare subito e da portarti nel 2027. Per ognuno ti mostro dove si trova, come si usa e se basta ChatGPT gratis o serve un abbonamento come ChatGPT Plus. 👉 TUTTI I PROMPT USATI NEL VIDEO…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=dgFXhmj5RYQ",
+    "source": "YouTube - Gabry Solutions",
+    "badge": "🔥"
   },
   {
     "date": "2026-12-22",
@@ -204,6 +330,24 @@
     "category": "News",
     "link": "https://www.youtube.com/shorts/3ajhGQYory8",
     "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Bloomberg: AI model costs drove Sierra, Harvey, Perplexity, Rogo to negative gross margins in 2026; first three now positive",
+    "description": "Bloomberg, citing sources and documents, reports that AI model costs pushed startups including Sierra, Harvey, Perplexity, and Rogo to negative gross margins in 2026. The first three have since turned positive, according to the report, which examines the balance sheets of several high-profile tech…",
+    "category": "News",
+    "link": "https://picx.dev/news/ywa3aG",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Vals builds 100M-parameter model Loch Ericht with 200 Codex agents in 73 hours, no training",
+    "description": "AI evaluation firm Vals detailed how it used 200 Codex agents running GPT-Ada to manually construct Loch Ericht, a 100M-parameter language model, over 73 hours without conventional training. The approach contrasts with standard weight optimization, highlighting an alternative method for model…",
+    "category": "News",
+    "link": "https://picx.dev/news/SvRZDz",
+    "source": "PicX",
     "badge": ""
   },
   {
@@ -4192,258 +4336,6 @@
     "link": "https://www.youtube.com/shorts/ssdc0FsQyQM",
     "source": "YouTube - Marco Montemagno",
     "badge": ""
-  },
-  {
-    "date": "2026-11-23",
-    "title": "Beyond Demographic Discrimination: Benchmarking Normative-Descriptive Calibration in LLMs",
-    "description": "arXiv:2611.26870v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly deployed in socially consequential settings, where they must distinguish between normative reasoning (what should happen) and descriptive reasoning (what is likely to happen). Most fairness benchmarks…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.26870",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-23",
-    "title": "AstronautBench: Measuring Agent Self-Improvement Across Episodes Through Knowledge, Evidence, and Progress",
-    "description": "arXiv:2611.26910v1 Announce Type: new Abstract: LLM agents are expected to improve themselves from their own experience across episodes, with fixed weights. Self-improvement in an embodied world cannot be read from one measure. Existing benchmarks measure task progress, world-knowledge question…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.26910",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-23",
-    "title": "CodeReviewBench: An Automated Benchmark for Evaluating the Software Factory",
-    "description": "arXiv:2611.26942v1 Announce Type: new Abstract: As AI agents ship more code with minimal human oversight, code review becomes the critical quality-control checkpoint -- but one without a reliable, objective verifier: review quality is nuanced and ultimately a judgment call by the PR author…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.26942",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-23",
-    "title": "Scalable Evaluation of Medical AI using Evidence-based Practice Recommendations",
-    "description": "arXiv:2611.27007v1 Announce Type: new Abstract: Rigorously evaluating medical artificial intelligence (AI) requires testing open-ended clinical management across diverse presentations and stages of care. However, existing benchmarks rely on manual expert authoring, limiting coverage across…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.27007",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-23",
-    "title": "Dynamic Token Merging for Efficient Vision-Language Models",
-    "description": "arXiv:2611.27064v1 Announce Type: new Abstract: Vision-language models (VLMs) represent each image with hundreds of visual tokens, which can make inference costly even when a prompt depends on only part of the image. Dynamic Token Merging (DTM), introduced in MrT5 for byte-level text encoders…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.27064",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-23",
-    "title": "AI-driven technique could help engineers design analog chips faster and with less expense",
-    "description": "The “SLIC” training method enables a small LLM to compete with much more resource-intensive models in complex circuit design tasks.",
-    "category": "News",
-    "link": "https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123",
-    "source": "MIT AI News",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-23",
-    "title": "Chinese Researchers Release AscendGYM Benchmark for Huawei NPU Kernel Optimization",
-    "description": "Researchers at the Shenzhen Loop Area Institute have built and released AscendGYM, a kernel optimization benchmark for Huawei's Ascend NPUs. The benchmark aims to facilitate AI-driven development of custom kernels for Huawei chips, which is critical given export controls limiting Chinese access to…",
-    "category": "News",
-    "link": "https://picx.dev/news/V0bcFU",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-23",
-    "title": "Bret Taylor Q&A: Sierra co-founder discusses AI call center agents and OpenAI chair role",
-    "description": "In a Q&A with Colossus, Bret Taylor discussed his career, co-founding Sierra, AI call center agents, and his role as OpenAI chair. The conversation covered his work with ex-Googlers and X's influence, among other topics.",
-    "category": "News",
-    "link": "https://picx.dev/news/YN3tjd",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-23",
-    "title": "Zhipu AI launches GLM-5.4, a 750B-parameter open-source flagship with Loop Transformer",
-    "description": "Zhipu AI (Z.ai) announced GLM-5.4, its first flagship model built on the Loop Transformer architecture, which reuses shared-weight layers in a loop to achieve deeper reasoning without increasing parameter count. The 750B-parameter model reportedly reaches intelligence levels comparable to 2T-3T…",
-    "category": "News",
-    "link": "https://picx.dev/news/iPAkA0",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-23",
-    "title": "UCLA AGI Lab Director Gu Quanquan Discusses Departure from ByteDance, New Protein Model NovaAtom-Lite",
-    "description": "In an interview with LatePost, UCLA AGI Lab director Gu Quanquan discussed his departure from ByteDance and his new company Geodesic Intelligence, which released NovaAtom-Lite, a full-atom structure prediction model that outperforms AlphaFold 3 and IsoDDE on the FoldBench benchmark in some aspects…",
-    "category": "News",
-    "link": "https://picx.dev/news/10TLdQ",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-23",
-    "title": "OpenAI releases MedChemBench drug chemistry benchmark; GPT-6.2 Astra scores 84.5%",
-    "description": "OpenAI introduced MedChemBench, a benchmark for drug chemistry that tests AI models' ability to read molecular structures, interpret experimental results, and select compounds for further testing. Based on 99 questions from published research, GPT-6.2 Astra scored 84.5% under the xhigh reasoning…",
-    "category": "News",
-    "link": "https://picx.dev/news/qT1hhG",
-    "source": "PicX",
-    "badge": "🔥"
-  },
-  {
-    "date": "2026-11-23",
-    "title": "Stream LLM Response From Workflow: 2026 Platform Guide",
-    "description": "Stream LLM response from workflow to relay tokens in real time rather than waiting for completion. Compare platform capabilities.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/stream-llm-response-from-workflow-2026-platform-guide",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-23",
-    "title": "How Franklin Templeton uses AI for investment research | OpenAI",
-    "description": "“Just delivering data is not enough.” Franklin Templeton’s Katrina Dudley explains how OpenAI is helping the firm connect information from compliance, risk and trading, then turn it into insights for portfolio managers. That gives analysts more time in the field, talking to private companies and…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/gAmjBqXNoFI",
-    "source": "YouTube – OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-23",
-    "title": "How Franklin Templeton uses AI for investment research | OpenAI",
-    "description": "“Just delivering data is not enough.” Franklin Templeton’s Katrina Dudley explains how OpenAI is helping the firm connect information from compliance, risk and trading, then turn it into insights for portfolio managers. That gives analysts more time in the field, talking to private companies and…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=PXKvR8ta22Q",
-    "source": "YouTube – OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-23",
-    "title": "Ecco perché Anthropic lancia prodotti per l'ufficio",
-    "description": "Compra il mio corso base \"Crea un Agente AI con Claude Code\": https://www.raffaelegaito.com/claude-code-crea-agente-ai-corso-completo/?landing=true Compra il mio corso intermedio “Fai il passo successivo con Claude Code”…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=eXEV5Cb1jgk",
-    "source": "YouTube – Raffaele Gaito",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-23",
-    "title": "Connected intelligence for in-house legal",
-    "description": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-    "category": "News",
-    "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-23",
-    "title": "Richpanel helps companies automate 50% of support in 30 days",
-    "description": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-    "category": "News",
-    "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-23",
-    "title": "Hacker News asks how LLMs should perceive computers",
-    "description": "A Hacker News discussion thread raises the question of how large language models should perceive a computer, touching on multimodal interfaces and tool use. The conversation explores potential design directions for LLM-computer interaction, though no concrete proposals or findings are reported.",
-    "category": "News",
-    "link": "https://picx.dev/news/paIQFj",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-23",
-    "title": "GPT-6.2 Astra and Claude Fable 5.2 nearly tied in hands-on test; Fable costs 5x more",
-    "description": "A hands-on comparison by The New Stack found OpenAI's GPT-6.2 Astra and Anthropic's Claude Fable 5.2 nearly tied on three custom accounting, coding, and data tasks, with Fable scoring 149 points versus Astra's 145. However, Fable used far more tokens and cost over five times as much as Astra.",
-    "category": "News",
-    "link": "https://picx.dev/news/V31M4D",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-23",
-    "title": "A guide to email automation with your AI agent and Zapier",
-    "description": "Your AI agent can already draft replies, summarize a long thread, and flag what's urgent. But when the chat ends, so does the help. Someone still has to save the attachment, log the new lead, and send the follow-up after the meeting. Now you can set up email automation from the AI tool you already…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/email-automation",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-23",
-    "title": "How to automate YouTube with your AI agent and Zapier",
-    "description": "Your AI agent already helps you brainstorm video ideas, tighten scripts, and write descriptions. But when the chat ends, so does the help. Someone still has to share the new video in Slack, log it in a spreadsheet, and dig through the comments. Now you can automate YouTube from the AI tool you…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/automate-youtube",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-23",
-    "title": "How to use Zapier for social media automation",
-    "description": "Your AI agent can brainstorm captions, reword a post for LinkedIn, and sum up what people are saying about your launch. Then the chat ends, and the posting, the replying, and the resharing are back on your plate. Now you can start social media automation from the AI tool you already use. Install…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/social-media-automation",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-23",
-    "title": "Google Sheets automation ideas to organize your work",
-    "description": "Your AI assistant is great at helping you write a formula, clean up a messy column, or summarize a tab. Then you close the chat, and the spreadsheet is still waiting on you to paste in last night's leads, log the new orders, and ping the team about the row someone just changed. Here's a way to hand…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/automate-google-sheets",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-23",
-    "title": "Investigating Linux Vulnerabilities with GPT-6 Cyber",
-    "description": "AI can help security teams move faster from finding vulnerabilities to getting fixes into the software people rely on. In one run, GPT-6 Cyber helped validate 948 Linux kernel vulnerabilities and generate candidate patches for human review. Cyber researcher Kyle Zeng sits down with Clint Gibler…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/w-ltt0Np2cY",
-    "source": "YouTube – OpenAI",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-11-23",
-    "title": "Investigating Linux Vulnerabilities with GPT-6 Cyber",
-    "description": "AI can help security teams move faster from finding vulnerabilities to getting fixes into the software people rely on. In one run, GPT-6 Cyber helped validate 948 Linux kernel vulnerabilities and generate candidate patches for human review. Cyber researcher Kyle Zeng sits down with Clint Gibler…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=MpsO8Ds8uyo",
-    "source": "YouTube – OpenAI",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-11-23",
-    "title": "La modernità che vedi davanti non è quella che c'è sotto.",
-    "description": "La modernità che vedi davanti non è quella che c'è sotto. Prenoti il volo con un semplice swipe, il gesto del dito sullo schermo, oppure lo chiedi al tuo agente, un programma di intelligenza artificiale (AI) che svolge compiti per te. Poi arrivo all'aeroporto di Milano e la macchinetta che…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/dD9TWauCqtI",
-    "source": "YouTube - Marco Montemagno",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-23",
-    "title": "How to automate Gmail with your AI agent and Zapier",
-    "description": "Your AI assistant is good at reading an inbox. It can summarize a long thread, draft a reply, and flag what needs your attention. Then you close the tab, and Gmail goes back to being a pile. The invoice is still sitting in an attachment, the new lead is still waiting on an answer, and nobody has…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/automate-gmail-with-zapier",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-23",
-    "title": "How to automate AI image generation with your AI agent and Zapier",
-    "description": "Your AI agent can already write a prompt, generate an image, and suggest ten variations. The trouble is that the image stays in the chat. Someone still has to download it, rename it, drop it into the brief, and send it to the person who asked. You can set all of that up from the AI tool you already…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/automate-ai-images",
-    "source": "Zapier Blog",
-    "badge": "🔁"
   },
   {
     "date": "2025-07-30",
