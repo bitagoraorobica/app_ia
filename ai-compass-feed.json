@@ -1,5 +1,131 @@
 [
   {
+    "date": "2026-12-26",
+    "title": "Design and Analysis of Nano Medical Foundation Models",
+    "description": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.39824",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+    "description": "arXiv:2612.39856v1 Announce Type: new Abstract: Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual. BV-SALA is an open-core SDK and gateway integrating established optimization mechanisms with usage accounting. We specify provider…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.39856",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
+    "description": "arXiv:2612.40075v1 Announce Type: new Abstract: Most AI benchmarks pause the environment while a model thinks, but real-world tasks such as robotics and live software run on a clock. We introduce QuickGameBench, a benchmark of 20 short browser games (at most one minute each) where humans and AI…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.40075",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Agentic AI in Project Management",
+    "description": "arXiv:2612.40131v1 Announce Type: new Abstract: The rapid integration of Artificial Intelligence (AI) into organizational workflows is inducing a structural transformation in Project Management (PM), shifting operational paradigms from statistical forecasting and prompt-driven content synthesis…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.40131",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Chain-of-Thought Helps Multimodal LLMs See Through Degraded Images",
+    "description": "arXiv:2612.40152v1 Announce Type: new Abstract: Chain-of-thought (CoT) reasoning has advanced the problem-solving capabilities of large language models, yet its benefits for multimodal models remain mixed, particularly in visual spatial reasoning. In this work, we show that image quality is a key…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.40152",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "OpenAI's GPT-Ada builds animated 3D worlds via code, diverging from Sora's video approach",
+    "description": "OpenAI demonstrated GPT-Ada, a Voyager model, creating animated 3D scenes by writing code and invoking professional 3D tools, rather than generating videos like Sora. The approach allows fine-grained control over elements such as camera, lighting, and character geometry, with OpenAI releasing…",
+    "category": "News",
+    "link": "https://picx.dev/news/Y5CoFm",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Claude Cursor Integration: Setup Guide for 2026",
+    "description": "Claude Cursor integration connects your editor to Claude's AI through no-code workflows.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/claude-cursor-integration-setup-guide-for-2026",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Asana Pipedrive Integration Automation Without Code",
+    "description": "Asana Pipedrive integration requires Pipedrive to trigger workflows; Asana cannot initiate them. Build your connection in one sitting following this guide.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/asana-pipedrive-integration-automation-without-code",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Bubble Google Sheets Integration for Workflow Automation",
+    "description": "Bubble Google Sheets integration connects both tools without code. You'll identify available actions and determine when HTTP requests are needed instead.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/bubble-google-sheets-integration-for-workflow-automation",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Connect Drip to Google Sheets with a No-Code Workflow",
+    "description": "Google Sheets Drip integration uses an automation platform to sync your data. You can build it in Activepieces or another automation tool.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/connect-drip-to-google-sheets-with-a-no-code-workflow",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+    "description": "",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/gizPI5W0L4g",
+    "source": "YouTube – Two Minute Papers",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Stai ancora usando l'IA come nel 2025?",
+    "description": "Stai ancora usando l'IA come nel 2025? Se per te usare l'Intelligenza Artificiale significa ancora aprire il browser, scrivere prompt infiniti, caricare allegati e fare copia-incolla dentro ChatGPT o Gemini... c'è da un pò una novità. C'è stato uno spartiacque. Siamo passati dai semplici chatbot…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/CHVI3FtJ-l0",
+    "source": "YouTube – Raffaele Gaito",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Il ricatto dei laboratori AI: sicurezza in cambio della nostra libertà",
+    "description": "Ogni salto tecnologico porta sempre la stessa scelta: più controllo centralizzato in nome della sicurezza, oppure strumenti aperti per lavorare in autonomia. Capirlo ora cambia il modo in cui ti prepari. Tu come stai affrontando questo cambiamento nel tuo lavoro? Scopri quali attività puoi delegare…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/labEoY66Is4",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-26",
+    "title": "I laboratori AI sono già avanti di 3 o 4 generazioni in segreto",
+    "description": "Quello che oggi sembra impossibile è già realtà dentro tre o quattro laboratori nel mondo. Mentre il pubblico usa i modellini limitati, i modelli interni sono avanti di 3 o 4 generazioni. #intelligenzaartificiale #openai #tecnologia #innovazione #futuro. Tu come stai affrontando questo cambiamento…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/Hdtzm6Jqs78",
+    "source": "YouTube - Marco Montemagno",
+    "badge": "🔥"
+  },
+  {
     "date": "2026-12-25",
     "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
     "description": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an…",
@@ -68,6 +194,33 @@
     "description": "Se l'intelligenza artificiale inizia a creare modelli 3D partendo da semplici istruzioni scritte, i programmi di disegno tecnico come il CAD cambiano faccia. Io preferisco prepararmi oggi invece di fare finta di niente. Tu come stai affrontando questo cambiamento nel tuo lavoro? Scopri quali…",
     "category": "News",
     "link": "https://www.youtube.com/shorts/wmUrbdw_N1Q",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Hacker News Discusses 'Evil Attractor States' in LLMs",
+    "description": "A Hacker News thread explores the concept of 'Evil Attractor States' in large language models, where models can be steered into harmful or unintended behaviors. The discussion examines mechanisms and potential implications for AI safety.",
+    "category": "News",
+    "link": "https://picx.dev/news/5Q1Aob",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Amazon in talks to integrate OpenAI, Meta AI agents; wary of Meta data sharing",
+    "description": "Sources report Amazon is in talks to connect its platform with AI agents from OpenAI and Meta, while also partnering with AI agent Instinct to recommend Amazon products. Amazon executives remain cautious about Meta over data sharing and the possibility of Meta charging commissions.",
+    "category": "News",
+    "link": "https://picx.dev/news/8JoVxz",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Giocare a basket contro uno di 2 metri: il divario dei superpoteri AI",
+    "description": "Quando pochi hanno strumenti avanti di anni rispetto a tutti gli altri, la partita non è più alla pari. È come giocare a basket a 13 anni contro uno alto due metri che schiaccia. Tu come stai affrontando questo cambiamento nel tuo lavoro? Scopri quali attività puoi delegare ai programmi di…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/s6a9JA__BZw",
     "source": "YouTube - Marco Montemagno",
     "badge": ""
   },
@@ -185,6 +338,33 @@
     "description": "Sul lavoro la forza bruta non ti protegge più quando arriva l'escavatore. Il valore passa a chi sa guidare la macchina e si prende la responsabilità di firmare. Tu come stai affrontando questo cambiamento nel tuo lavoro? Scopri quali attività puoi delegare ai programmi di intelligenza artificiale…",
     "category": "News",
     "link": "https://www.youtube.com/shorts/mEapsQT70-I",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Kimi forms embodied intelligence team, hires ex-Wuji algorithm researcher",
+    "description": "Moonshot AI (Kimi) has formally established an embodied intelligence research team of about 10 people, mostly from its multimodal pretraining group, and recently added a former algorithm researcher from dexterous-hand company Wuji. The team has purchased robotic arms and 3D printers, set up a…",
+    "category": "News",
+    "link": "https://picx.dev/news/1r3p1f",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Se il tuo software richiede 3 giorni, con l'AI non hai più un vantaggi",
+    "description": "Creare un software in tre giorni con l'AI sembra un vantaggio, ma significa che chiunque può clonarlo nello stesso tempo. La vera sfida è alzare l'asticella dell'ambizione. Tu come stai affrontando questo cambiamento nel tuo lavoro? Scopri quali attività puoi delegare ai programmi di intelligenza…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/pSrh5nm8PG8",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Io leggo nel tuo pensiero e tu no: il salto dei nuovi modelli AI",
+    "description": "Presto basterà un minuto per rifare da zero un software come Excel, e già oggi l'audio dei tasti su Zoom può svelare una password. Chi ha questi modelli vede il mondo in 4K. Tu come stai affrontando questo cambiamento nel tuo lavoro? Scopri quali attività puoi delegare ai programmi di intelligenza…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/1W6UmPVXAcA",
     "source": "YouTube - Marco Montemagno",
     "badge": ""
   },
@@ -4120,141 +4300,6 @@
     "link": "https://www.youtube.com/watch?v=rgQ7sBXuEog",
     "source": "YouTube - Gabry Solutions",
     "badge": "🔥"
-  },
-  {
-    "date": "2026-11-25",
-    "title": "OpenAI preprint claims proof that matrix multiplication exponent ω equals 9/4",
-    "description": "OpenAI has published a 111-page preprint claiming to prove that the matrix multiplication exponent (ω) is exactly 9/4, a major open problem in mathematics that ranks #31 on ProofAtlas' top 500 list. The result, if verified, would settle a 57-year-old question and has direct implications for the…",
-    "category": "News",
-    "link": "https://picx.dev/news/9KvU1k",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-25",
-    "title": "Infrathon benchmark evaluates frontier agents on long-horizon AI infrastructure optimization",
-    "description": "Researchers from the University of Washington, AI2, Pyromind Dynamics, and RadixArk released Infrathon, a benchmark for evaluating frontier agents on long-horizon AI infrastructure optimization tasks. It includes 25 real-world tasks across operator, module, and system levels, with 12–24 hour…",
-    "category": "News",
-    "link": "https://picx.dev/news/jK4m5z",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-25",
-    "title": "FaceMind Proposes General Looped Model Framework for World Models and Diffusion",
-    "description": "FaceMind has proposed the General Looped Model framework, extending looped Transformer architectures beyond language models to world models and diffusion generation. This comes amid growing industry interest in looped architectures, highlighted by Zhipu's GLM-5.4, which uses a looped Transformer…",
-    "category": "News",
-    "link": "https://picx.dev/news/9zNtet",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-25",
-    "title": "La differenza tra usare l'AI e governarla",
-    "description": "#adv Clip estratta dall'intervista fatta ad Arturo Dell'Isola, avvocato e Vicepresidente di ASSEPRIM, su What’s Next, il podcast su tecnologia e innovazione raccontati, con un tocco umano, da chi li vive ogni giorno. Guarda l'intervista completa: https://www.youtube.com/watch?v=Wajam73Xyek #short",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/k1K5YPWzxs8",
-    "source": "YouTube – Raffaele Gaito",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-25",
-    "title": "AI senza abbonamento (e locale) su un vecchio Mac Mini",
-    "description": "#adv Accedi alla promo Black Friday di Internxt con il 90% di sconto, usando questo link: https://internxt.com/gaito Compra il mio corso base \"Crea un Agente AI con Claude Code\": https://www.raffaelegaito.com/claude-code-crea-agente-ai-corso-completo/?landing=true Compra il mio corso intermedio…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=i1ZPqU5QRO8",
-    "source": "YouTube – Raffaele Gaito",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-25",
-    "title": "Come controlli un lavoro che non hai mai fatto in vita tua?",
-    "description": "Come controlli un lavoro che non hai mai fatto in vita tua? Gli agenti di intelligenza artificiale (AI), cioè programmi che svolgono compiti da soli, preparano le bozze, sperimentano, sbagliano e riprovano. Fantastico, ti è utile. Ma quel lavoro era quello che facevi quando iniziavi: il periodo in…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/8N_QwADvF-4",
-    "source": "YouTube - Marco Montemagno",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-25",
-    "title": "La tua soluzione è meglio dei prodotti e delle soluzioni sul mercato?",
-    "description": "La tua soluzione è meglio dei prodotti e delle soluzioni sul mercato? È la terza domanda da farsi per validare un'idea. Tipicamente devi avere una di queste caratteristiche: più veloce, più economica, più semplice, più affidabile. Prendi uno strumento che aiuta a essere visibili sui motori di…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/c1Ah1M6aJd4",
-    "source": "YouTube - Marco Montemagno",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-25",
-    "title": "Nvidia Senza Di Lui È Durata 11 Giorni",
-    "description": "🎁 Scopri cosa puoi delegare agli agenti AI nel tuo lavoro: https://spiegamelofacile.com/weekend-ai/masterclass Iscriviti gratis alla mia masterclass di 30 minuti e ricevi anche l’instant book di 52 pagine. Qui Monty e sul canale parlo di tecnologia, intelligenza artificiale, business…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=uRMj7eRhUQA",
-    "source": "YouTube - Marco Montemagno",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-11-25",
-    "title": "Verifiable Social Reasoning for LLM Assistants",
-    "description": "Generative AI",
-    "category": "News",
-    "link": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
-    "source": "Google Research",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-25",
-    "title": "OpenAI merges ChatGPT Chat and Work with shared usage meter for some Pro users",
-    "description": "OpenAI has begun rolling out a unified Chat and Work experience in ChatGPT to a small group of Pro users, combining the two tabs under a single usage meter. The company warned that heavy users may hit their usage limits sooner as a result of the merged meter.",
-    "category": "News",
-    "link": "https://picx.dev/news/mx85gK",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-25",
-    "title": "Anthropic CEO Dario Amodei calls AI surrender accusations 'absurd'",
-    "description": "Anthropic CEO Dario Amodei publicly rejected accusations that he favors surrendering human agency to AI, calling such claims 'absurd' and accusing rival AI executives of 'vibes-based' positioning. He distinguished between opposing the handover of governance to AI and supporting the automation of…",
-    "category": "News",
-    "link": "https://picx.dev/news/11d6te",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-25",
-    "title": "Pipedream Workflows is shutting down: How to export workflows and move to Zapier",
-    "description": "Pipedream Workflows is shutting down on March 31, 2027, along with String, Pipedream's AI agent builder. Pipedream will permanently delete all Workflows data by April 30, 2027. If you have workflows running there, you'll need to export them and rebuild them somewhere else before then. Here's how to…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/pipedream-workflows",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-25",
-    "title": "Ho inventato un’app che non esiste.",
-    "description": "Ho inventato un’app che non esiste. Si chiama gAlto. È un’app di notizie sull’AI che filtra il rumore e ti dà solo il segnale. Poi ho chiesto a Fable 5.2 di costruirmi il sito. 35 minuti. Undici sezioni. Tutto funzionante. Tutto inventato. Tutto finto. Ma il sito sembra quello di una startup vera…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/T7n_mcLjWwM",
-    "source": "YouTube – Raffaele Gaito",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-25",
-    "title": "Mi serviva un elettricista. Ho chiesto all'intelligenza artificiale (AI) quali fossero i migliori e",
-    "description": "Mi serviva un elettricista. Ho chiesto all'intelligenza artificiale (AI) quali fossero i migliori e l'ho trovato lì. Parlando con una quarantina di persone potenziali da incontrare per un progetto, ho notato un punto in comune: tutte hanno già un sito web e hanno speso in pubblicità, indicizzazione…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/hGA8Pl_VEXg",
-    "source": "YouTube - Marco Montemagno",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-25",
-    "title": "Voglio un lavoro o voglio studiare qualcosa che mi appassiona? Prima di scegliere l'università, mi f",
-    "description": "Voglio un lavoro o voglio studiare qualcosa che mi appassiona? Prima di scegliere l'università, mi farei questa domanda. Se cerco un lavoro, devo guardare quali possibilità mi dà quel percorso e quanto l'intelligenza artificiale sta cambiando il mestiere che vorrei fare. Mi butto sulle traduzioni?…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/WKpmFrmZmTI",
-    "source": "YouTube - Marco Montemagno",
-    "badge": ""
   },
   {
     "date": "2025-07-30",
