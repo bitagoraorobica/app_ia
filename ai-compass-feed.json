@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "CoCoder Study Shows More Coding Agents Can Degrade Performance",
+    "description": "Researchers from UT Austin and Oxford present CoCoder, a study on optimally dividing coding tasks among multiple AI agents, finding that adding more agents can degrade performance due to communication overhead and task coupling. The work references Brooks's Law from 1975 and contrasts with recent…",
+    "category": "News",
+    "link": "https://picx.dev/news/WfUjVq",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-28",
+    "title": "OpenAI Gmail Integration Without Code in Activepieces",
+    "description": "OpenAI Gmail integration connects your inbox to automated tasks. Create sorting, summarizing, and drafting workflows triggered by incoming email.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/openai-gmail-integration-no-code-setup-guide-2026",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Appiccicare l’AI su vecchi task",
+    "description": "Appiccicare l’AI su vecchi task è solo mettere un cerotto su un processo che già non funzionava. Parlando ogni giorno con aziende e professionisti, piccoli o grandi, in qualsiasi settore, vedo sempre lo stesso errore: partire dalla tecnologia invece che dai problemi, dai processi e dagli obiettivi…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/7IK7ICzhLJ8",
+    "source": "YouTube – Raffaele Gaito",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Anthropic ha appena confermato una cosa inquietante",
+    "description": "Compra il mio corso base \"Crea un Agente AI con Claude Code\": https://www.raffaelegaito.com/claude-code-crea-agente-ai-corso-completo/?landing=true Compra il mio corso intermedio “Fai il passo successivo con Claude Code”…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=zP9auvIlHi8",
+    "source": "YouTube – Raffaele Gaito",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Perché un solo agente AI non basta: lavorare con 1500 insieme",
+    "description": "Il vero cambio di passo non è usare un solo assistente AI, ma coordinarne centinaia sullo stesso obiettivo da angolazioni diverse. Così anche una campagna pubblicitaria diventa più rapida da testare. Su quale attività vorresti più teste AI al lavoro? Il video completo…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/L5VFb_iGDz8",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Supermercati, Revolut e tribunali fermi: quanto siamo fragili",
+    "description": "Supermercati bloccati, Revolut ferma a Londra e udienze rinviate nei tribunali perché manca la connessione: ormai ogni giorno un pezzo di vita quotidiana si inceppa. Qual è l'ultimo disservizio digitale che ti ha bloccato? Il video completo: https://www.youtube.com/watch?v=RLPHQHMhGms Scopri quali…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/RN044eysghY",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
     "date": "2026-12-27",
     "title": "Tsinghua and Manifold AI unveil Phycoder robot foundation model and SPARK RL framework",
     "description": "Tsinghua University and Manifold AI introduced Phycoder, an embodied foundation model based on Qwen3.8-27B, along with the SPARK reinforcement learning framework. In evaluations covering 40 robot manipulation tasks, Phycoder achieved a 75.0% success rate with about 3,070 equivalent H100 GPU hours…",
@@ -68,6 +122,24 @@
     "description": "Passare da due contenuti a trenta o cinquanta al giorno su LinkedIn sembra impensabile se fai tutto a mano. Bastano pochi giorni dedicati a imparare i programmi di intelligenza artificiale che lavorano in autonomia per cambiare ritmo. Tu come stai affrontando questo cambiamento nel tuo lavoro?…",
     "category": "News",
     "link": "https://www.youtube.com/shorts/IO-vNOMCA44",
+    "source": "YouTube - Marco Montemagno",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Il NUOVO Google Gemini è Assurdo (Imparalo in 17 Minuti)",
+    "description": "Il nuovo Google Gemini è assurdo, nel bene e nel male. In questo tutorial in italiano ti mostro come usare Gemini dentro Google Antigravity, l'app per computer ripensata anche per chi non programma: come impostarla, quale modello scegliere e cosa spegnere subito. Si parte da una cosa che pochi…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=jUCRlhm6N1o",
+    "source": "YouTube - Gabry Solutions",
+    "badge": "🔥"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Il Prossimo Padel Esiste Già E Nessuno Lo Sa Ancora",
+    "description": "Se vuoi candidarti a Monty da Te questo è il form: https://forms.gle/AGkV54k4UxY1afev9 In questo episodio di Monty da Te, il nostro ospite, co-fondatore di Pinpong a Milano, vorrebbe rendere il ping pong davvero pop e trasformare la sua passione in un lavoro, ma oggi porta avanti il progetto con…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=o7CEMhKPyuA",
     "source": "YouTube - Marco Montemagno",
     "badge": "⭐"
   },
@@ -213,6 +285,15 @@
     "category": "News",
     "link": "https://www.youtube.com/shorts/slQ6nvt1OsM",
     "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-26",
+    "title": "OpenAI engineer: GPT-6.3 Astra-generated code beats neural nets on ImageNet, Atari, MuJoCo, Go",
+    "description": "OpenAI research engineer Jiayi Weng published a blog post reporting that GPT-6.2 Astra and GPT-6.3 Astra generated programs that outperform neural networks on image recognition, reinforcement learning, Atari, and Go, without using neural networks or gradient descent. The code achieved 66.0% Top-1…",
+    "category": "News",
+    "link": "https://picx.dev/news/lJwXzy",
+    "source": "PicX",
     "badge": ""
   },
   {
@@ -4209,96 +4290,6 @@
     "category": "News",
     "link": "https://www.youtube.com/shorts/0wWTRSqCcck",
     "source": "YouTube – Raffaele Gaito",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-27",
-    "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
-    "description": "arXiv:2611.33165v1 Announce Type: new Abstract: AI systems are increasingly capable of producing machine-checked Lean proofs of advanced mathematical results. Real mathematical formalization, however, is not isolated theorem proving: it requires building the definitions and intermediate lemmas that…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.33165",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-27",
-    "title": "General-Purpose Decision Models for AI Configuration Tuning",
-    "description": "arXiv:2611.33190v1 Announce Type: new Abstract: AI configuration tuning searches for settings that improve the performance of AI systems under a limited budget. Existing tuners use different sampling and search policies, making the choice of decision strategy central to both tuning quality and…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.33190",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-27",
-    "title": "Confidence scores for gated automation of large language models",
-    "description": "arXiv:2611.33394v1 Announce Type: new Abstract: AI agents built on large language models (LLMs) demonstrate strong capabilities in automated decision-making. However, LLMs may produce incorrect answers with high confidence, limiting their applicability in decisions that affect individuals and…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.33394",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-27",
-    "title": "Partial Routing: Trace-Tuned Delegation for Resource-Efficient Agentic Workflows",
-    "description": "arXiv:2611.33402v1 Announce Type: new Abstract: AI models vary enormously in capability and price. Model routing exploits this by sending easier tasks to cheaper models. However, a single agentic task often combines easy and difficult subtasks, making one model choice for the entire task…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.33402",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-27",
-    "title": "PeerReveal: Learning to Generalize in AI Peer Review Detection",
-    "description": "arXiv:2611.33555v1 Announce Type: new Abstract: Can we distinguish fully AI-generated reviews from those using AI only to rewrite human judgement? Furthermore, can we do so reliably when reviews are generated from diverse AI models and workflows across scientific domains? To this end, we introduce…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.33555",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-11-27",
-    "title": "La scuola ai tempi dell'intelligenza artificiale [Andrea Muzii]",
-    "description": "#adv Usa il link https://hostinger.com/gaitopod e inserisci il coupon GAITOPOD per avere il 10% di sconto su Hostinger Compra il mio corso base \"Crea un Agente AI con Claude Code\": https://www.raffaelegaito.com/claude-code-crea-agente-ai-corso-completo/?landing=true Compra il mio corso intermedio…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=1loqIzqiDNk",
-    "source": "YouTube – Raffaele Gaito",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-11-27",
-    "title": "Non stare dietro a ogni agente: parla con un solo assistente.",
-    "description": "Non stare dietro a ogni agente: parla con un solo assistente. Gli agenti di intelligenza artificiale (AI) sono programmi che svolgono un compito ben preciso, per esempio controllare i blog. Ottimi strumenti. Ma non posso preoccuparmi di tutti gli agenti e di tutti i processi: vado fuori di testa…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/oXZRheMxk2s",
-    "source": "YouTube - Marco Montemagno",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-27",
-    "title": "Come Costruire DAVVERO Un'App Con L'AI (Passo Passo)",
-    "description": "Utilizza il codice MONTY per avere uno sconto su Hostinger: ⁠https://www.hostinger.com/montystartup Se vuoi vedere gli altri prodotti scontati con il Black Friday: https://www.hostinger.com/montybf Questo video è supported by Hostinger ⁠#adv 🎁 Scopri cosa puoi delegare agli agenti AI nel tuo…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=vo74dcjtPLE",
-    "source": "YouTube - Marco Montemagno",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-11-27",
-    "title": "How Fault Tolerance Supports Reliable AI Workflows",
-    "description": "Fault tolerance can keep a failed API call from derailing an AI workflow. Learn how to plan recovery without repeating actions that already succeeded.",
-    "category": "Automation",
-    "link": "https://blog.n8n.io/fault-tolerance/",
-    "source": "n8n Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-11-27",
-    "title": "Fare la demo al volo è facile. Fare sul serio è un'altra storia.",
-    "description": "Fare la demo al volo è facile. Fare sul serio è un'altra storia. Chiedere il codice all'intelligenza artificiale (AI), il cosiddetto vibe coding, o usare agenti AI, cioè programmi che svolgono compiti da soli: se vuoi giocare, è una roba semplice. Se vuoi una cosa seria, che funziona bene e magari…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/Pi-PhQezoBM",
-    "source": "YouTube - Marco Montemagno",
     "badge": ""
   },
   {
