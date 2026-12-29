@@ -1,5 +1,68 @@
 [
   {
+    "date": "2026-12-29",
+    "title": "Best AI Agents for Business in 2026, by Use Case",
+    "description": "Best AI agents for business fit different workflows. Pick a built-in agent for single-app tasks or a workflow-based agent for multi-app approvals.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/best-ai-agents-for-business-in-2026-by-use-case",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Best AI Agents for Real Estate Teams, Compared",
+    "description": "An AI agent for real estate automates tasks like replying to leads. See 5 options and which one fits your workflow.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/best-ai-agents-for-real-estate-teams-compared",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Free AI Agent Builder: 4 Tools Compared in 2026",
+    "description": "Free AI agent builders fit different needs. This comparison of Zapier, Dify, n8n, and Activepieces helps you find which suits your business best.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/free-ai-agent-builder-4-tools-compared-in-2026",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Agentic Automation: What It Is and How It Works (2026)",
+    "description": "Agentic automation uses AI to pursue goals independently, though success depends on the scenario. See where systems work and their real limitations.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/agentic-automation-what-it-is-and-how-it-works-2026",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "AI Email Agent Tools Compared: 4 Best Picks (2026)",
+    "description": "An AI email agent varies by scope: some work inside your mailbox, others trigger actions in other apps. This guide shows which tool fits your workflow.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/ai-email-agent-tools-compared-4-best-picks-2026",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Andiamoci A Prendere Il 2027",
+    "description": "🎁 Scopri cosa puoi delegare agli agenti AI nel tuo lavoro: https://spiegamelofacile.com/weekend-ai/masterclass Iscriviti gratis alla mia masterclass di 30 minuti e ricevi anche l’instant book di 52 pagine. Qui Monty e sul canale parlo di tecnologia, intelligenza artificiale, business…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=PNhrYBVfGe8",
+    "source": "YouTube - Marco Montemagno",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Perché studiare i comandi per l'IA è già superato",
+    "description": "L'intelligenza artificiale impara a capirci molto più in fretta di quanto noi impariamo formule complicate per darle ordini. Oggi basta spiegarsi bene in italiano chiaro. Quanto tempo stai dedicando allo strumento invece che al problema da risolvere? Il video completo…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/5Mh-p8juP-U",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
     "date": "2026-12-28",
     "title": "CoCoder Study Shows More Coding Agents Can Degrade Performance",
     "description": "Researchers from UT Austin and Oxford present CoCoder, a study on optimally dividing coding tasks among multiple AI agents, finding that adding more agents can degrade performance due to communication overhead and task coupling. The work references Brooks's Law from 1975 and contrasts with recent…",
@@ -50,6 +113,33 @@
     "description": "Supermercati bloccati, Revolut ferma a Londra e udienze rinviate nei tribunali perché manca la connessione: ormai ogni giorno un pezzo di vita quotidiana si inceppa. Qual è l'ultimo disservizio digitale che ti ha bloccato? Il video completo: https://www.youtube.com/watch?v=RLPHQHMhGms Scopri quali…",
     "category": "News",
     "link": "https://www.youtube.com/shorts/RN044eysghY",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-28",
+    "title": "OpenAI adds iPhone/iPad app previews to Codex Cloud, no Xcode setup needed",
+    "description": "OpenAI has added real-time interactive previews for iPhone and iPad apps to Codex Cloud, allowing users to describe and prototype apps in ChatGPT on mobile or desktop without setting up Xcode. The preview runs in a browser via a private link, but compiling, signing, and installing the native app…",
+    "category": "News",
+    "link": "https://picx.dev/news/9jqSrU",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-28",
+    "title": "MiniMax engineer details Bunny AI assistant architecture supporting 20 parallel tasks",
+    "description": "MiniMax Code engineer ShiJie Xie published a technical article detailing the architecture of Bunny, an AI work assistant built into MiniMax Code. Bunny manages up to 20 independent tasks within a single long-lived main conversation, removing the 'new chat' button and using an event-driven…",
+    "category": "News",
+    "link": "https://picx.dev/news/PFQRSx",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-28",
+    "title": "La differenza tra chi vince e chi si blocca: correggere gli errori",
+    "description": "Sbagliare capita a tutti, nello sport come nel lavoro. La vera differenza sta nel tempo che passa tra l'errore e il momento in cui torni lucido senza cercare scuse. Quanto tempo perdi di solito dopo uno sbaglio? Il video completo: https://www.youtube.com/watch?v=6oQwoJMgRME Scopri quali attività…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/J1_s1Sb7Ryw",
     "source": "YouTube - Marco Montemagno",
     "badge": ""
   },
@@ -4282,15 +4372,6 @@
     "link": "https://www.youtube.com/shorts/FeZ8h5Lc30I",
     "source": "YouTube - Marco Montemagno",
     "badge": "⭐"
-  },
-  {
-    "date": "2026-11-28",
-    "title": "ChatGPT ci fa perdere l’abilità di scrivere?",
-    "description": "Clip estratta dall'intervista fatta ad Andrea Muzii su What’s Next, il podcast su tecnologia e innovazione raccontati, con un tocco umano, da chi li vive ogni giorno. Guarda l'intervista completa: https://www.youtube.com/watch?v=1loqIzqiDNk #short",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/0wWTRSqCcck",
-    "source": "YouTube – Raffaele Gaito",
-    "badge": ""
   },
   {
     "date": "2025-07-30",
