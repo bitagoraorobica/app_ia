@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-30",
+    "title": "Oracle borrows $15.7B from Broadcom to buy OpenAI's custom Jalapeño chips",
+    "description": "According to filings and sources cited by The Information, Oracle has arranged to borrow $15.7 billion from Broadcom to fund the purchase of OpenAI's custom-designed data center chips, known as Jalapeño, which were developed in collaboration with Broadcom. The deal highlights the deepening…",
+    "category": "News",
+    "link": "https://picx.dev/news/sKwDJb",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Alibaba releases Qwen-Audio-4 series; TTS tops global synthesis ranking",
+    "description": "On December 30, Alibaba released the Qwen-Audio-4 series, comprising three specialized models for real-time interaction (Live), text-to-speech (TTS), and speech recognition (ASR). The TTS model topped the Artificial Analysis speech synthesis leaderboard globally, while the ASR model supports 153…",
+    "category": "News",
+    "link": "https://picx.dev/news/cF1Can",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
     "date": "2026-12-29",
     "title": "Best AI Agents for Business in 2026, by Use Case",
     "description": "Best AI agents for business fit different workflows. Pick a built-in agent for single-app tasks or a workflow-based agent for multi-app approvals.",
@@ -61,6 +79,15 @@
     "link": "https://www.youtube.com/shorts/5Mh-p8juP-U",
     "source": "YouTube - Marco Montemagno",
     "badge": ""
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Claude Code GRATIS e Senza Limiti (Gira sul Tuo Computer)",
+    "description": "Claude Code GRATIS e Senza Limiti (Gira sul Tuo Computer) e Claude Code gratis e senza limiti: ti faccio vedere come farlo girare sul tuo computer con Ollama, senza abbonamento e senza il messaggio «limite raggiunto». In più trovi altre due strade gratuite: FreeLLMAPI e OpenCode. 🎁 File gratuito…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=vDXyoeFaUQo",
+    "source": "YouTube - Gabry Solutions",
+    "badge": "🔥"
   },
   {
     "date": "2026-12-28",
@@ -141,6 +168,15 @@
     "category": "News",
     "link": "https://www.youtube.com/shorts/J1_s1Sb7Ryw",
     "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Sand.ai Open-Sources MAGI-2, 480B-Parameter Video Model with 27B Active",
+    "description": "Sand.ai officially open-sourced the weights and inference code for its flagship video generation model MAGI-2 on December 29, 2026. The base model has 480 billion parameters with about 27 billion activated per inference, supports multimodal reference and synchronized audio-video generation, and its…",
+    "category": "News",
+    "link": "https://picx.dev/news/9SGYqs",
+    "source": "PicX",
     "badge": ""
   },
   {
@@ -4317,60 +4353,6 @@
     "category": "News",
     "link": "https://picx.dev/news/ALnz0J",
     "source": "PicX",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-11-29",
-    "title": "DeepSeek-commissioned evaluation finds V4 Pro has limited self-replication, deception ability",
-    "description": "Chinese AI startup DeepSeek commissioned a third-party evaluation by Chinese AI safety consultancy Concordia AI to assess its flagship model V4 Pro. The evaluation found the model showed limited ability to self-replicate or deceive its creators.",
-    "category": "News",
-    "link": "https://picx.dev/news/MC5JcI",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-29",
-    "title": "Un grande no nello studio con l'AI",
-    "description": "Clip estratta dall'intervista fatta ad Andrea Muzii su What’s Next, il podcast su tecnologia e innovazione raccontati, con un tocco umano, da chi li vive ogni giorno. Guarda l'intervista completa: https://www.youtube.com/watch?v=1loqIzqiDNk #short",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/dkqnrtEhytI",
-    "source": "YouTube – Raffaele Gaito",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-29",
-    "title": "Come Farti Conoscere Online Partendo Da Zero",
-    "description": "Se vuoi candidarti a Monty da Te questo è il form: https://forms.gle/AGkV54k4UxY1afev9 In questo episodio di Monty da Te, Sara, insegnante di canto da 22 anni, cantante e presentatrice di quiz, vuole far conoscere Revoice, il suo studio sui Navigli a Milano, ma con i social non è mai andata…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=xqEtgIJUKt0",
-    "source": "YouTube - Marco Montemagno",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-11-29",
-    "title": "Indian AI coding startup Rocket shuts down after funding round canceled",
-    "description": "Rocket, an Indian AI coding startup backed by Accel and Salesforce Ventures, is shutting down after investors canceled a planned funding round, leaving the company with only months of runway. The startup, which competed with Lovable and Replit, announced its closure.",
-    "category": "News",
-    "link": "https://picx.dev/news/kpWGdY",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-29",
-    "title": "Claude Code: Il Tuo Primo Agente AI che Lavora Mentre DORMI (Senza Codice)",
-    "description": "Come creare il tuo primo agente AI con Claude Code in 20 minuti, senza scrivere una riga di codice. Guida per principianti in 5 livelli, aggiornata a novembre 2026: alla fine avrai un agente che lavora per te, anche di notte mentre dormi. 🎁 IN REGALO: il prompt «Il Selezionatore» per creare…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=Oh150KLDpbI",
-    "source": "YouTube - Gabry Solutions",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-29",
-    "title": "Un assistente personale vero non può essere di una grande azienda tecnologica.",
-    "description": "Un assistente personale vero non può essere di una grande azienda tecnologica. Con gli agenti di intelligenza artificiale (AI) non parliamo più di uno strumento come Word: lì va benissimo. Un assistente vero, non a parole, fa cose per te e con te. E per quello hai bisogno di fidarti. Io di OpenAI…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/FeZ8h5Lc30I",
-    "source": "YouTube - Marco Montemagno",
     "badge": "⭐"
   },
   {
