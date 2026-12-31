@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "CMU's Latent Space Programming lets LLMs edit model internals at inference, boosting MiniMax-H3 from 39.8% to 64.9%",
+    "description": "Carnegie Mellon University researchers introduced Latent Space Programming (LSP), a technique that lets a large language model write code to intervene in another model's internal intermediate states during inference, without modifying weights or fine-tuning. On the Physics-IQ Verified benchmark's…",
+    "category": "News",
+    "link": "https://picx.dev/news/s56IQ9",
+    "source": "PicX",
+    "badge": "⭐"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Così ti convinci di non essere capace",
+    "description": "Stessa classe, stesso ultimo esercizio. Chi ha appena affrontato due esercizi impossibili va peggio degli altri. Ci si convince molto in fretta di non essere capaci. Si chiama incapacità appresa. Se ultimamente ti va tutto storto, prima di dire «non sono portato» controlla il contesto. Forse ti…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/KyqC1uOe-UI",
+    "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
     "date": "2026-12-30",
     "title": "Oracle borrows $15.7B from Broadcom to buy OpenAI's custom Jalapeño chips",
     "description": "According to filings and sources cited by The Information, Oracle has arranged to borrow $15.7 billion from Broadcom to fund the purchase of OpenAI's custom-designed data center chips, known as Jalapeño, which were developed in collaboration with Broadcom. The deal highlights the deepening…",
@@ -15,6 +33,24 @@
     "category": "News",
     "link": "https://picx.dev/news/cF1Can",
     "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Visual Guide Explains How LLMs Work for Technical Audience",
+    "description": "A new visual and intuitive guide explains the inner workings of large language models (LLMs) for a general technical audience. The guide uses diagrams and plain-language explanations to demystify concepts like tokenization, attention, and transformer architecture. It aims to make LLM mechanics…",
+    "category": "News",
+    "link": "https://picx.dev/news/vK3ABm",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Ho Chiesto a ChatGPT di CANCELLARE le Mie Tracce dal Web",
+    "description": "Ho Chiesto a ChatGPT di CANCELLARE le Mie Tracce dal Web e Come cancellare le proprie tracce dal web e rimuovere i dati personali da Internet usando ChatGPT? Con questa sequenza di 4 prompt — abbinata alla modalità Work di ChatGPT — puoi individuare i data broker che espongono le tue informazioni…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/VtXJt175K4g",
+    "source": "YouTube - Gabry Solutions",
     "badge": ""
   },
   {
@@ -4318,42 +4354,6 @@
     "link": "https://zapier.com/blog/agent-built-zaps",
     "source": "Zapier Blog",
     "badge": "🔁"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Apple signs licensing deals with news publishers to improve Siri AI responses",
-    "description": "Apple announced commercial partnerships with several news publishers, including the Associated Press, BBC, and CNN, to enhance Siri AI responses with licensed reporting. The agreements allow Siri AI to include past and real-time reporting from global and local publications, following similar moves…",
-    "category": "News",
-    "link": "https://picx.dev/news/xtL8Jz",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-30",
-    "title": "WorldLeague benchmark tests AI robots in simulation; NUS researchers find proprietary models still struggle",
-    "description": "Researchers at the National University of Singapore introduced WorldLeague, a benchmark for evaluating AI systems' ability to operate robots in simulation. The benchmark includes 60 simulated robot tasks across three categories—WorldSeek, WorldShape, and World—and initial results show that today's…",
-    "category": "News",
-    "link": "https://picx.dev/news/dTnmte",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-30",
-    "title": "People must remain in control of the future",
-    "description": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-    "category": "News",
-    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-11-30",
-    "title": "OpenAI model identifies unknown sketchbook artist in 20 minutes, historian says",
-    "description": "Historian Mark Humphries used OpenAI's latest model, ChatGPT 6.2 Astra, to identify the unknown artist behind a sketchbook depicting colonial Canada in 20 minutes, a finding he verified. Humphries said the breakthrough shows AI's potential in non-deterministic fields and compared it to the state of…",
-    "category": "News",
-    "link": "https://picx.dev/news/ALnz0J",
-    "source": "PicX",
-    "badge": "⭐"
   },
   {
     "date": "2025-07-30",
