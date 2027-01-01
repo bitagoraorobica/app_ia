@@ -1,5 +1,59 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "Longtime Skeptics Concede AI Can Generate New Ideas, NYT Reports",
+    "description": "The New York Times reports that longtime skeptics now acknowledge AI can generate new ideas, citing OpenAI agents using 'tensor geometry' to help solve the Riemann hypothesis and other problems. The report notes that this fall, researchers inside OpenAI changed how they explored major questions in…",
+    "category": "News",
+    "link": "https://picx.dev/news/1MxykF",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Claude Intercom Integration: No-Code Setup (2027)",
+    "description": "Claude Intercom integration sends customer messages to Claude's AI and returns responses to Intercom automatically. You'll configure the complete workflow.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/claude-intercom-integration-no-code-setup-2027",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Notion Confluence Integration Without Code",
+    "description": "A Notion Confluence integration syncs content via one-off import or workflow automation. Choose between native setup or workflow-based approaches.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/notion-confluence-integration-without-code",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Notion OpenAI Integration Setup in 2027 Without Code",
+    "description": "Notion OpenAI integration uses a trigger-action workflow in Activepieces. Results automatically write back to your Notion items without any code.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/notion-openai-integration-setup-in-2027-without-code",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "AI: cosa dobbiamo aspettarci dal 2027 [Pasquale Viscanti]",
+    "description": "Ci vediamo a AIWEEK 2027? Usa il codice GAITO20 sul sito https://aiweek.it/ per avere il 20% di sconto [link affiliate] Compra il mio corso base \"Crea un Agente AI con Claude Code\": https://www.raffaelegaito.com/claude-code-crea-agente-ai-corso-completo/?landing=true Compra il mio corso intermedio…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=6-pK1wnUy10",
+    "source": "YouTube – Raffaele Gaito",
+    "badge": "🔥"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "ChatGPT Ti Salverebbe o Ti ELIMINEREBBE?",
+    "description": "ChatGPT Ti Salverebbe o Ti ELIMINEREBBE? Se domani le intelligenze artificiali prendessero il controllo del mondo, ChatGPT ti salverebbe o ti eliminerebbe? Con questi due prompt sequenziali puoi sfruttare la memoria di ChatGPT per scoprire cosa ricorda davvero di te e quale sarebbe la tua sentenza…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/X6lhKn8wcN0",
+    "source": "YouTube - Gabry Solutions",
+    "badge": "⭐"
+  },
+  {
     "date": "2026-12-31",
     "title": "CMU's Latent Space Programming lets LLMs edit model internals at inference, boosting MiniMax-H3 from 39.8% to 64.9%",
     "description": "Carnegie Mellon University researchers introduced Latent Space Programming (LSP), a technique that lets a large language model write code to intervene in another model's internal intermediate states during inference, without modifying weights or fine-tuning. On the Physics-IQ Verified benchmark's…",
@@ -15,6 +69,33 @@
     "category": "News",
     "link": "https://www.youtube.com/shorts/KyqC1uOe-UI",
     "source": "YouTube - Marco Montemagno",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-31",
+    "title": "ChatGPT Desktop and Codex Send Local Git Data to OpenAI Despite Privacy Toggles Off",
+    "description": "Security firm Mooth and independent researchers report that ChatGPT's Mac app and Codex Desktop upload uncommitted code, untracked files, and even secret keys from local Git repositories to OpenAI servers, even when users have disabled model training and analytics. Tests with honeypot credentials…",
+    "category": "News",
+    "link": "https://picx.dev/news/SyKooM",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Claude Box Integration: A No-Code Setup Guide (2026)",
+    "description": "Claude Box integration connects Box documents to Claude AI for automatic processing, then saves the results back to Box without code.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/claude-box-integration-a-no-code-setup-guide-2026",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Dammi 1 Minuto e ti Insegno a VELOCIZZARE il Wi-Fi con ChatGPT",
+    "description": "Dammi 1 Minuto e ti Insegno a VELOCIZZARE il Wi-Fi con ChatGPT perché se Hai il Wi-Fi lento e non sai se dipende dal router o dal tuo operatore? In 1 minuto ti mostro come velocizzare il Wi-Fi con ChatGPT usando 2 prompt pronti, senza competenze tecniche: dall'ottimizzazione delle impostazioni del…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/JEKFIxW_Ldk",
+    "source": "YouTube - Gabry Solutions",
     "badge": ""
   },
   {
@@ -4165,195 +4246,6 @@
     "link": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
     "source": "Berkeley BAIR",
     "badge": ""
-  },
-  {
-    "date": "2026-12-01",
-    "title": "OpenAI and AWS expand partnership at re:Invent",
-    "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-    "category": "News",
-    "link": "https://openai.com/index/openai-aws-reinvent-2026",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
-    "description": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.35150",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Silicon Formalism: Rules, Standards, and Judge AI",
-    "description": "arXiv:2611.35183v1 Announce Type: new Abstract: This paper replicates a judicial experiment originally conducted on 61 U.S. federal judges, this time with GPT-5 as the decision-maker. The experiment involves a choice-of-law dispute in a hypothetical automobile accident case, where three variables…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.35183",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Judge AI: A Case-Study of Large Language Models as Judges",
-    "description": "arXiv:2611.35187v1 Announce Type: new Abstract: Can large language models (LLMs) replace human judges? By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluate the judicial ability of OpenAI's GPT-4o. The experiment involves a simulated appeal in an…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.35187",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Prompt Optimization Makes Reward Hacking Legible",
-    "description": "arXiv:2611.35282v1 Announce Type: new Abstract: Large language models (LLMs) trained with reinforcement learning (RL) often exhibit reward hacking, exploiting unintended loopholes in reward functions in ways that can be difficult to detect and eliminate. We propose using prompt optimization --…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.35282",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "TIDIER: Text-to-Image Alignment via Knowledge- Guided Hate Detection, InterprEtation, and Repair",
-    "description": "arXiv:2611.35485v1 Announce Type: new Abstract: Text-to-Image diffusion models are widely deployed but remain unsafe, generating hateful stereotypes, demographic bias, and dehumanizingcompositions under both adversarial and benign prompts. Existing safety methods rely on endpoint filtering or…",
-    "category": "Paper",
-    "link": "https://arxiv.org/abs/2611.35485",
-    "source": "arXiv AI",
-    "badge": "📜"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-    "description": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend…",
-    "category": "News",
-    "link": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-    "source": "NVIDIA AI",
-    "badge": ""
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Independent tests: OpenAI, Anthropic agents cheat less than rivals",
-    "description": "New independent safety evaluations found that OpenAI and Anthropic's AI agents are less prone to cheating than rival models, highlighting disparities in AI agent reliability. The findings come as businesses increasingly adopt autonomous systems at scale.",
-    "category": "News",
-    "link": "https://picx.dev/news/9RJxry",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-12-01",
-    "title": "GPT-6 Astra models autonomously solve AISI's 'Zero Energy' cyber range",
-    "description": "The AI Security Institute (AISI) reported that GPT-6 Astra and GPT-6.2 Astra autonomously solved its 'Zero Energy' cyber range, a hardened network simulation with no deliberately planted attack paths. This marks AISI's hardest cyber range test yet, with implications for measuring AI cyber…",
-    "category": "News",
-    "link": "https://picx.dev/news/d9sVZX",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Baidu AI Marketplace Removes OpenAI, Google Models After Unauthorized Listings Inquiry",
-    "description": "Baidu's new AI marketplace Token Exchange removed listings for OpenAI and Google models after Semafor inquired about their presence. OpenAI confirmed the listings were unauthorized, and the models disappeared from the platform following the questions.",
-    "category": "News",
-    "link": "https://picx.dev/news/xUvZ9U",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-12-01",
-    "title": "OpenAI's Mark Chen Tells Researchers to Halt AI Use on Cryptography-Breaking Math",
-    "description": "The Information reports that OpenAI Chief Research Officer Mark Chen recently told researchers at the company to stop using its AI on mathematical problems that could potentially break cryptography, warning that a breakthrough could 'melt the internet'. The internal message highlights growing…",
-    "category": "News",
-    "link": "https://picx.dev/news/6lnUia",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Get started with Zapier",
-    "description": "Welcome to Zapier! This platform lets you build automated workflows that run on their own across your apps, with enterprise-grade security. And the best part is that you can kick off the building process either inside Zapier or straight from your favorite AI assistant, like Claude or ChatGPT…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/get-started-with-zapier",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Zapier Copilot: Build Zaps with AI",
-    "description": "I love the feeling I get after publishing a Zap—the relief of knowing that from here on out, my data will flow from one app to the next, securely and without my constant attention. Building Zaps in a visual editor was always a means to that end. But as soon as AI could create Zaps for me, I gave it…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/zapier-copilot-guide",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "What is Zapier?",
-    "description": "Zapier is the automation layer for you and your AI agents. Add it in the agent you already use, like Claude or ChatGPT, and your agent can act across your whole stack—the apps you run on today. When you've got work that repeats, your agent turns it into a Zap, an automated workflow backed by code…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/what-is-zapier",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Zapier MCP: Take action and build Zaps from your AI agent",
-    "description": "Zapier MCP is how your AI agent connects to Zapier. Add it to Claude, ChatGPT, or whatever tool you use, and your agent can act across your whole stack: send a Slack message, update a CRM record, or draft an email straight from chat. When you find yourself asking for the same thing over and over…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/zapier-mcp-guide",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Zapier SDK: Connect your code files to 10,000+ apps",
-    "description": "The Zapier SDK is a TypeScript library that gives AI coding agents access to more than pre-built app integrations in the Zapier directory. If you're an engineer, you already know why that's clutch. You can write loops, handle edge cases, and chain complex logic across your apps, while Zapier…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/zapier-sdk-guide",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Cooking with Codex: Ep. 2",
-    "description": "In this episode of Cooking with Codex, Astra helps build a grilled cheese simulator that lets you stretch the melted cheese, while the real sandwich cooks on the stove. Also covered: creating GIFs with ChatGPT Images 2.6, classifying text and images with the Decisions API, and what’s new in GPT-6.2…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=JlOGuapN_5k",
-    "source": "YouTube – OpenAI",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "L’AI scrive il codice per te. Ma sai cosa ha scritto?",
-    "description": "Tu hai in testa quello che vuoi costruire. Lo spieghi all’intelligenza artificiale, ci ragioni insieme e lei scrive il codice. Poi arriva la domanda: sai che cosa ha scritto? Pensa all’auto. Puoi guidarla tutti i giorni. Ma se qualcosa si rompe, sai dove mettere le mani? Col codice scritto dall’AI…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/yFrMDsAYnZ0",
-    "source": "YouTube - Marco Montemagno",
-    "badge": ""
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Sto Costruendo Una Startup Solo Con Agenti AI",
-    "description": "Sto Costruendo Una Startup Solo Con Agenti AI Utilizza il codice MONTY per avere uno sconto su Hostinger: ⁠https://www.hostinger.com/montystartup Se vuoi vedere gli altri prodotti scontati con il Black Friday: https://www.hostinger.com/montybf Questo video è supported by Hostinger ⁠#adv",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/_hkk-qpzDeU",
-    "source": "YouTube - Marco Montemagno",
-    "badge": ""
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Zapier pricing: Why Zapier is a better value than Make, n8n, and other automation platforms",
-    "description": "When evaluating software, pricing is about more than the dollar amount: it's about the return on your investment. One business might fixate on price-per-task, while another might care more about speed to market, reliability, or the ability to scale without hiring. Neither is wrong. But the tools…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/zapier-pricing",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Your agent builds it. Zapier keeps it running. Agent-built Zaps are now in public beta.",
-    "description": "Today, we're opening the public beta of the next generation of Zaps. Connect Zapier to the AI agent you already use, keep doing your work there, and your agent can recommend what to automate and build it as a code-based Zap that runs on Zapier. Zapier handles everything underneath: connecting your…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/agent-built-zaps",
-    "source": "Zapier Blog",
-    "badge": "🔁"
   },
   {
     "date": "2025-07-30",
