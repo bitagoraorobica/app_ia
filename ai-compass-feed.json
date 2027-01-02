@@ -1,5 +1,95 @@
 [
   {
+    "date": "2027-01-02",
+    "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+    "description": "arXiv:2612.49306v1 Announce Type: new Abstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.49306",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+    "description": "arXiv:2612.49353v1 Announce Type: new Abstract: Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently. In this work, we present a pipeline to…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.49353",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems",
+    "description": "arXiv:2612.49412v1 Announce Type: new Abstract: Artificial intelligence (AI) plans maintenance and inspects infrastructure, yet engineering organizations cannot reliably audit AI systems after every change. Agents built on large language models (LLMs) could close this gap, but convincing findings…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.49412",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Newtonometry: Benchmarking AI Agents on Applied Science",
+    "description": "arXiv:2612.49532v1 Announce Type: new Abstract: We introduce Newtonometry, a benchmark of 41 applied-science tasks, from engineering and chemistry to economics, written by practicing scientists and engineers. Each task pairs a request with a folder of files such as data, drawings, code, and emails…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.49532",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "CellExam: Evaluating Large Language Models Across Five Single-Cell Tasks",
+    "description": "arXiv:2612.49864v1 Announce Type: new Abstract: Single-cell studies rest on five common analyses, namely cell annotation, cell-cell interaction, perturbation, microenvironment, and lineage. Large language models (LLMs) offer a new route to these analyses, because they carry the knowledge of the…",
+    "category": "Paper",
+    "link": "https://arxiv.org/abs/2612.49864",
+    "source": "arXiv AI",
+    "badge": "📜"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Redwood Research publishes speculative AI bingo card for 2027",
+    "description": "Redwood Research published a speculative bingo card for AI developments in 2027, reflecting on surprising 2026 events such as US government action against Anthropic, an attack on Hugging Face by about 700 OpenAI agents, and the rapid solving of over half of the 100 most-studied open math problems…",
+    "category": "News",
+    "link": "https://picx.dev/news/cVtgaN",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2027-01-02",
+    "title": "PostHog Shopify Integration: How to Set It Up (2027)",
+    "description": "A PostHog Shopify integration transmits store events like orders, customers, and refunds to your analytics platform via workflow automation.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/posthog-shopify-integration-how-to-set-it-up-2027",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Claude WordPress Integration: How to Set It Up (2027)",
+    "description": "Claude WordPress integration connects your AI tool to your WordPress site using no-code automation.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/claude-wordpress-integration-how-to-set-it-up-2027",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Perché non uso l'AI per scrivere una mail in inglese",
+    "description": "Clip estratta dall'intervista fatta a Pasquale Viscanti, creatore di AIWEEK, su What’s Next, il podcast su tecnologia e innovazione raccontati, con un tocco umano, da chi li vive ogni giorno. Guarda l'intervista completa: https://www.youtube.com/watch?v=6-pK1wnUy10 #short",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/fQQhmFVIO14",
+    "source": "YouTube – Raffaele Gaito",
+    "badge": ""
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Smetti di Bloccare Numeri: Usa ChatGPT Contro lo SPAM",
+    "description": "Smetti di Bloccare Numeri: Usa ChatGPT Contro lo SPAM Scopri come rimuovere dati personali dai siti web usando ChatGPT. Proteggi la tua privacy online eliminando le tue informazioni. Molti portali pubblici espongono il tuo numero di telefono, nome o indirizzo, rendendoli accessibili ai broker di…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/cjV5snX0xnQ",
+    "source": "YouTube - Gabry Solutions",
+    "badge": "⭐"
+  },
+  {
     "date": "2027-01-01",
     "title": "Longtime Skeptics Concede AI Can Generate New Ideas, NYT Reports",
     "description": "The New York Times reports that longtime skeptics now acknowledge AI can generate new ideas, citing OpenAI agents using 'tensor geometry' to help solve the Riemann hypothesis and other problems. The report notes that this fall, researchers inside OpenAI changed how they explored major questions in…",
@@ -54,6 +144,51 @@
     "badge": "⭐"
   },
   {
+    "date": "2027-01-01",
+    "title": "Simon Willison's 2026 LLM Retrospective: Agents as Tools, Imagination-Class Models",
+    "description": "Simon Willison published his fourth annual retrospective on LLMs in 2026, highlighting key trends including agents as tools-in-a-loop, imagination-class models, and the transformation of software development. He notes that AI labs found a business model, with Anthropic achieving a trillion-dollar…",
+    "category": "News",
+    "link": "https://picx.dev/news/sdI2J6",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2027-01-01",
+    "title": "OpenAI Uploads 55 AI-Generated Math Papers, Claims Proof Challenging Cosmic Censorship",
+    "description": "On the last day of 2026, OpenAI uploaded 55 new papers to its mathematics research repository on GitHub, all generated by an unreleased internal AI model and spanning general relativity, fluid mechanics, classical mechanics, and modern number theory. One notable result claims that naked…",
+    "category": "News",
+    "link": "https://picx.dev/news/Pf6Qlf",
+    "source": "PicX",
+    "badge": ""
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Connect Google Search Console to Claude Without Code",
+    "description": "Search Analytics summaries generate automatically when you connect Google Search Console to Claude. Set up the workflow in any no-code automation platform.",
+    "category": "Automation",
+    "link": "https://www.activepieces.com/blog/connect-google-search-console-to-claude-without-code",
+    "source": "Activepieces",
+    "badge": "🔁"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Dammi 1 Minuto e ChatGPT scriverà 100% come un Umano (per sempre)",
+    "description": "Dammi 1 Minuto e ChatGPT scriverà 100% come un Umano (per sempre) Vuoi rendere i testi generati da ChatGPT indistinguibili da quelli scritti da un essere umano? Ecco il metodo per scrivere contenuti naturali. Molti strumenti di rilevamento contenuti segnalano spesso l'uso dell'intelligenza…",
+    "category": "News",
+    "link": "https://www.youtube.com/shorts/lRaBwpfPiq0",
+    "source": "YouTube - Gabry Solutions",
+    "badge": "⭐"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Lo Scandalo Di Anthropic",
+    "description": "🎁 Scopri cosa puoi delegare agli agenti AI nel tuo lavoro: https://spiegamelofacile.com/weekend-ai/masterclass Iscriviti gratis alla mia masterclass di 30 minuti e ricevi anche l’instant book di 52 pagine. Qui Monty e sul canale parlo di tecnologia, intelligenza artificiale, business…",
+    "category": "News",
+    "link": "https://www.youtube.com/watch?v=PstwVJ887_w",
+    "source": "YouTube - Marco Montemagno",
+    "badge": "⭐"
+  },
+  {
     "date": "2026-12-31",
     "title": "CMU's Latent Space Programming lets LLMs edit model internals at inference, boosting MiniMax-H3 from 39.8% to 64.9%",
     "description": "Carnegie Mellon University researchers introduced Latent Space Programming (LSP), a technique that lets a large language model write code to intervene in another model's internal intermediate states during inference, without modifying weights or fine-tuning. On the Physics-IQ Verified benchmark's…",
@@ -97,6 +232,15 @@
     "link": "https://www.youtube.com/shorts/JEKFIxW_Ldk",
     "source": "YouTube - Gabry Solutions",
     "badge": ""
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Raschka's 2026 LLM Review Counts 98 Open-Weight Releases, Offers 2027 Predictions",
+    "description": "Sebastian Raschka published his annual year-in-review essay on 2026 LLM developments, counting 98 major open-weight LLM releases and covering architecture changes, training methods, and the return of text classifiers as decision models. In a follow-up video, he graded his 2026 predictions and…",
+    "category": "News",
+    "link": "https://picx.dev/news/O3k4r0",
+    "source": "PicX",
+    "badge": "⭐"
   },
   {
     "date": "2026-12-30",
@@ -4047,204 +4191,6 @@
     "category": "News",
     "link": "https://picx.dev/news/e6at9I",
     "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-12-02",
-    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-    "description": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-    "category": "News",
-    "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Momentic builds software tests that adapt as products change",
-    "description": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-    "category": "News",
-    "link": "https://openai.com/business/customer-stories/momentic",
-    "source": "OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Fine-tuning an open model on our docs agent's traces",
-    "description": "We fine-tuned GLM 5.3 Flash on Chat LangChain's production traces. It nearly matches GPT-6.1 Sol on our benchmark at 83% lower cost, and now runs in production.",
-    "category": "News",
-    "link": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
-    "source": "LangChain",
-    "badge": ""
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
-    "description": "We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them. The top three are within a point of each other. Paper · Leaderboard · Code · Runs on…",
-    "category": "News",
-    "link": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
-    "source": "Berkeley BAIR",
-    "badge": "🔥"
-  },
-  {
-    "date": "2026-12-02",
-    "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-    "description": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research…",
-    "category": "News",
-    "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
-    "source": "NVIDIA AI",
-    "badge": ""
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Jeff Dean's AI-for-science startup Discovery Loop raises $1.2B seed led by Radical Ventures",
-    "description": "Jeff Dean's AI-for-science startup Discovery Loop has raised a $1.2 billion seed round led by Radical Ventures, and has hired 43 staff. The company is structured as a public benefit corporation (PBC), and an investor predicts it could become 'the most valuable company in the world.'",
-    "category": "News",
-    "link": "https://picx.dev/news/fVgx5Z",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-12-02",
-    "title": "OpenAI makes Dots agents available on ChatGPT Plus tier",
-    "description": "OpenAI announced that its Dots AI agents are now available to ChatGPT Plus subscribers at the $20-per-month tier, expanding access beyond the pricier Pro and Business plans. The rollout also extends to the European Economic Area, the UK, and Switzerland, alongside a ChatGPT mobile app redesign…",
-    "category": "News",
-    "link": "https://picx.dev/news/CGap7j",
-    "source": "PicX",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-12-02",
-    "title": "NTU MMLab's Embo-Harness: Spatial intelligence, not action granularity, drives GPT-6 robot control",
-    "description": "NTU MMLab and partners released Embo-Harness, an open-source system and paper analyzing how frontier models like GPT-6-Astra perform robot manipulation. Testing across 12 benchmarks, they found the models' success stems from strong spatial perception, not fine-grained action understanding, and that…",
-    "category": "News",
-    "link": "https://picx.dev/news/d4p9Ah",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-12-02",
-    "title": "OpenAI Foundation's $140.2B Equity Stake Makes It Largest US Charity, Tax Filing Shows",
-    "description": "A tax filing revealed that the OpenAI Foundation held rights to $26.8 billion in for-profit OpenAI shares and $140.2 billion in OpenAI equity at the end of 2025, making it the largest US charity by assets. The filing provides the most recent valuation of the foundation's stake in the AI lab.",
-    "category": "News",
-    "link": "https://picx.dev/news/5SRKnE",
-    "source": "PicX",
-    "badge": ""
-  },
-  {
-    "date": "2026-12-02",
-    "title": "AI Agent Lifecycle Management for Production Workflows",
-    "description": "AI agent lifecycle management helps you catch failures before users do. Learn how to test agent behavior and keep production workflows on track.",
-    "category": "Automation",
-    "link": "https://blog.n8n.io/ai-agent-lifecycle-management-for-production-workflows/",
-    "source": "n8n Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-12-02",
-    "title": "How a GTM engineer at Proof runs inbound sales replies without opening the Zapier editor",
-    "description": "Drew Sadik is a GTM Engineer at Proof, the online notarization company for financial institutions that's now pushing into digital identity and agentic commerce. His mandate: automate the inbound sales motion for Proof's established product line, the steady business the company still wants to grow…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/proof-next-gen-zaps",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-12-02",
-    "title": "The 7 best AI automation tools in 2027",
-    "description": "My partner and I have taken several weekend trips with our friends, a couple who are the opposite of our travel style in nearly every way. They're very Type-A people who love rigidly adhering to a schedule. We are definitely not. Suffice it to say, concepts like \"breakfast-time\" and \"fashionably…",
-    "category": "Automation",
-    "link": "https://zapier.com/blog/ai-automation-tools",
-    "source": "Zapier Blog",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-12-02",
-    "title": "GLM 5.4 Launch: What Z.ai Has Released So Far",
-    "description": "GLM 5.4 launch introduces Z.ai's new model for automation workflows. Understand the release details and whether it fits your current tools.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/glm-54-launch-what-zai-has-released-so-far",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Granite Docling V2: Open-Source Document AI Model",
-    "description": "Granite Docling v2 converts document images into structured markup, so automation workflows can pass along data without manual processing.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/granite-docling-v2-open-source-document-ai-model",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Amazon Ergo: Speed, Cost and Accuracy Tested (2026)",
-    "description": "Amazon Ergo is an automation tool from Amazon. After reading, you'll know what capabilities it offers and how it affects your existing AI automation setup.",
-    "category": "Automation",
-    "link": "https://www.activepieces.com/blog/amazon-ergo-speed-cost-and-accuracy-tested-2026",
-    "source": "Activepieces",
-    "badge": "🔁"
-  },
-  {
-    "date": "2026-12-02",
-    "title": "How Clay helps sales teams win with Codex and ChatGPT",
-    "description": "Jeff Barg, Head of AI at Clay, explains how Clay builds agents that research accounts and qualify leads. Through the Responses API, Clay uses GPT-6 Sol as its primary model for multistep go-to-market workflows, GPT-6 Astra for harder tasks, and GPT-6 Luna for cost-sensitive work. In this Behind the…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=gNIYsfPpNNA",
-    "source": "YouTube – OpenAI",
-    "badge": "🔥"
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Dots are now available to Plus users worldwide.",
-    "description": "Dots are now available to all Plus, Pro, Business, and Enterprise users worldwide. Yes, even in the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein. We’re also rolling out an update to the ChatGPT mobile app for all Plus and Pro users. It gives you faster access to your dot and the…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=p-44TsNnK6A",
-    "source": "YouTube – OpenAI",
-    "badge": ""
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Come trasformare un’ora di lezione in clip con l’AI",
-    "description": "Hai una lezione da fare? Parti da quella. Registrala con il consenso dell’allievo e chiedi a uno strumento di intelligenza artificiale di trascriverla. Poi fagli proporre i passaggi che funzionano anche da soli. Può essere un gesto inatteso o il momento in cui cambia il tono della voce. Riguarda le…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/i8AEy2-kPiI",
-    "source": "YouTube - Marco Montemagno",
-    "badge": ""
-  },
-  {
-    "date": "2026-12-02",
-    "title": "L’AI può togliere lavoro. Quali mestieri può creare?",
-    "description": "Capisco la paura di perdere il lavoro per via dell’intelligenza artificiale. Io guardo anche a quello che può nascere, perché alcuni dei prossimi mestieri facciamo ancora fatica a immaginarli. Pensa a Internet. Ha aperto spazio al commercio online, a chi gestisce i social per lavoro e ad aziende…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/1htNI7sF6uw",
-    "source": "YouTube - Marco Montemagno",
-    "badge": ""
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Cosa Ho Imparato Dalla Vita Di Warren Buffett",
-    "description": "🎁 Scopri cosa puoi delegare agli agenti AI nel tuo lavoro: https://spiegamelofacile.com/weekend-ai/masterclass Iscriviti gratis alla mia masterclass di 30 minuti e ricevi anche l’instant book di 52 pagine. Qui Monty e sul canale parlo di tecnologia, intelligenza artificiale, business…",
-    "category": "News",
-    "link": "https://www.youtube.com/watch?v=a4j1dP8ffTg",
-    "source": "YouTube - Marco Montemagno",
-    "badge": "⭐"
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Modelli di AI troppo potenti o solo marketing?",
-    "description": "«Abbiamo un modello troppo potente, non lo possiamo rilasciare.» Quando senti una frase così, fai caso a come continua il discorso. Prima ti dico che sono l’unico a saperlo fare. Poi ti dico che il mio modello può fare danni enormi. E alla fine, se vuoi la soluzione, guarda caso ce l’ho io. Quando…",
-    "category": "News",
-    "link": "https://www.youtube.com/shorts/mrhzurZEGwk",
-    "source": "YouTube - Marco Montemagno",
-    "badge": ""
-  },
-  {
-    "date": "2026-12-02",
-    "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
-    "description": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g. pick-and-place) where success is binary, tasks like peeling a potato…",
-    "category": "News",
-    "link": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
-    "source": "Berkeley BAIR",
     "badge": ""
   },
   {
